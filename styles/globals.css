@@ -1,5 +1,18 @@
 @import "tailwindcss";
 
+@theme inline {
+  /* Custom colours */
+  --color-bootstrapDark: #212529;
+  --color-yellow: #ffff00;
+
+  /* Custom fonts */
+  --font-rubik: var(--font-rubik);
+  --font-geistMono: var(--font-source-code-pro);
+
+  /* Legacy screen width */
+  --container-screen-xl: 1280px;
+}
+
 :root {
   --background: #ffffff;
   --foreground: #171717;

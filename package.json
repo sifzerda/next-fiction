@@ -36,14 +36,14 @@
     "zustand": "^5.0.5"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4",
+    "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "22.10.2",
     "@types/react": "^19.0.1",
     "@types/react-dom": "^19.0.2",
     "eslint": "^10.0.3",
-    "postcss": "^8",
+    "postcss": "^8.5.32",
     "prisma": "^7.5.0",
-    "tailwindcss": "^4",
+    "tailwindcss": "^4.3.5",
     "ts-node": "^10.9.2",
     "typescript": "^5.7.2"
   }

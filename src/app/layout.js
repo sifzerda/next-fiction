@@ -1,3 +1,5 @@
+// app/layout.js
+
 import {
   Rubik,
   Source_Code_Pro,

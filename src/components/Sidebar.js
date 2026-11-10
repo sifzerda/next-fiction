@@ -48,10 +48,10 @@ function Sidebar() {
   `}
     >
       <nav className="w-full flex flex-col h-full">
-        <h2 className="flex items-center gap-2 text-yellow text-lg font-semibold ml-3 mr-3 mb-1 mt-1 sm:mt-12 sm:text-left">
-          <span className="flex-grow h-px bg-yellow"></span>
-          <span>Index</span>
-          <span className="flex-grow h-px bg-yellow"></span>
+        <h2 className="flex items-center gap-2 text-yellow! text-lg font-semibold ml-3 mr-3 mb-1 mt-1 sm:mt-12 sm:text-left">
+          <span className="grow h-px bg-yellow"></span>
+          Index
+          <span className="grow h-px bg-yellow"></span>
         </h2>
 
         {/* custom tailwind scrollbar */}
@@ -64,7 +64,7 @@ function Sidebar() {
                 <Link
                   href={href}
                   className={`
-                block w-full px-2 py-[1.6px] rounded-sm text-sm
+                block w-full px-2 py-[1.6px] rounded-sm text-sm text-white
                 hover:bg-white hover:text-bootstrapDark transition
                 ${pathname === href ? "font-semibold text-white uppercase" : ""}
               `}
