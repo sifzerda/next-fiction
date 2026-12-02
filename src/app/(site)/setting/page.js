@@ -1,9 +1,12 @@
-// src/app/secondaryCharacters.js
+// src/app/(site)/setting/page.js
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
 import FootnoteRef from '../../../components/FootnoteRef';
 import settingBanner from '../../assets/settingbanner.jpg';
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/setting");
 
 function Setting() {
   return (

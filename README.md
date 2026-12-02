@@ -66,23 +66,7 @@ User authentication with JWTs allow users to create an account, which stores use
 
 ## Footnotes and Tooltips
 
-New Footnotes can be added by pasting right after a reference/quote (no space) and filling in the full citation. Paste before </ p>  to preserve formatting.: 
-
-```bash
-<FootnoteRef text={`AUTHOR,\nBook Title.`} /> 
-```
-
-New film citations can be added by pasting:
-
-```bash
-<FootnoteRef text={<><em>Film Title</em>, Production Studio, (Release Date).</>} />
-```
-
-New Tooltips can be added by pasting after the word with footnote:
-
-```bash
-<Tooltip number={1} text="Inner Tooltip text." />
-```
+New topics need to be added to // src/utils/articles.mjs categories for search indexing purposes.
 
 # Support <a name="support"></a>
 

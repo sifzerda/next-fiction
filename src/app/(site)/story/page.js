@@ -1,10 +1,13 @@
-// src/app/story.js
+// src/app/(site)/story/page.js
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
 import FootnoteRef from '../../../components/FootnoteRef';
 import storyBanner from '../../assets/storybanner.png';
 import Image from "next/image";
 import Link from "next/link";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/story");
 
 function Story() {
   return (

@@ -1,9 +1,12 @@
-// src/app/secondaryCharacters.js
+// src/app/(site)/marketing.js
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
 import FootnoteRef from '../../../components/FootnoteRef';
 import marketingBanner from '../../assets/marketingbanner.png';
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/marketing");
 
 function Marketing() {
   return (

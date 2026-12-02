@@ -1,9 +1,12 @@
-// src/app/suspense.js
+// src/app/(site)/suspense/page.js
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
 import FootnoteRef from '../../../components/FootnoteRef';
 import suspenseBanner from '../../assets/suspensebanner.png'; // Adjust the path as necessary
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/suspense");
 
 function Suspense() {
   return (

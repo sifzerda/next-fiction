@@ -1,10 +1,13 @@
-// src/app/theLastWords.js
+// src/app/(site)/theLastWords/page.js
 import Link from "next/link";
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
 import FootnoteRef from '../../../components/FootnoteRef';
 import lastWordsBanner from '../../assets/lastwordsbanner.jpg'; // Adjust the path as necessary
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/theLastWords");
 
 function TheLastWords() {
   return (

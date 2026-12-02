@@ -1,5 +1,6 @@
 // src/app/layout.js
 
+import { SITE } from "../utils/site.mjs";
 import localFont from "next/font/local";
 import "../../styles/globals.css";
 
@@ -34,8 +35,17 @@ const rockSalt = localFont({
 });
 
 export const metadata = {
-  title: "Fiction Map",
-  description: "Tips and Techniques for Fiction Writing"
+  metadataBase: new URL(SITE.url),
+  title: {
+    default: SITE.name,
+    template: `%s | ${SITE.name}`
+  },
+  description: SITE.description,
+  openGraph: {
+    siteName: SITE.name,
+    type: "website",
+    locale: "en_AU"
+  }
 };
 
 export default function RootLayout({ children }) {

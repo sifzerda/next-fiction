@@ -1,9 +1,11 @@
-// src/app/secondaryCharacters.js
+// src/app/(site)/secondaryCharacters/page.js
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
-//import FootnoteRef from '../../../components/FootnoteRef';
 import secoBanner from '../../assets/secobanner.png';
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/secondaryCharacters");
 
 function SecondaryCharacters() {
   return (

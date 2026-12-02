@@ -1,9 +1,12 @@
-// src/app/subtext.js
+// src/app/(site)/subtext/page.js
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
 import FootnoteRef from '../../../components/FootnoteRef';
 import subtextBanner from '../../assets/subtextbanner.jpg';
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/subtext");
 
 function Subtext() {
   return (

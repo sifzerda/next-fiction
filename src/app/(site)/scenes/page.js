@@ -1,10 +1,13 @@
-// src/app/scenes.js
+// src/app/(site)/scenes.js
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
 import FootnoteRef from '../../../components/FootnoteRef';
 import Tooltip from '../../../components/Tooltip';
 import scenesBanner from '../../assets/scenesbanner.jpg';
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/scenes");
 
 function Scenes() {
   return (

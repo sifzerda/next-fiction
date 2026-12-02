@@ -1,9 +1,12 @@
-// src/app/writingDevices.js
+// src/app/(site)/writingDevices/page.js
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
 import FootnoteRef from '../../../components/FootnoteRef';
 import writingDevicesBanner from '../../assets/writingdevices.png'; // Adjust the path as necessary
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/writingDevices");
 
 function WritersDevices() {
   return (

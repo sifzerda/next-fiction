@@ -1,4 +1,4 @@
-// src/app/plot.js
+// src/app/(site)/plot.js
 import Link from "next/link";
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
@@ -8,6 +8,9 @@ import Image from "next/image";
 import threeRt from '../../assets/3rt.jpg';
 import crossArrow from '../../assets/crossarrow.jpg';
 import chiasticStructure from '../../assets/chiasticStructure1.png';
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/plot");
 
 function Plot() {
   return (

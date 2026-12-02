@@ -1,4 +1,4 @@
-// src/app/description.js
+// src/app/(site)/description.js
 import Link from 'next/link';
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
@@ -6,6 +6,9 @@ import FootnoteRef from '../../../components/FootnoteRef';
 import Tooltip from '../../../components/Tooltip';
 import descBanner from '../../assets/descbanner.jpg'; // Adjust the path as necessary
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/description");
 
 function Description() {
   return (

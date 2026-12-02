@@ -1,9 +1,12 @@
-// src/app/themes.js
+// src/app/(site)/themes/page.js
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
 import FootnoteRef from '../../../components/FootnoteRef';
 import themesBanner from '../../assets/themesbanner.jpg';
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/themes");
 
 function Themes() {
   return (

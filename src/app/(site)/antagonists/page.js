@@ -1,9 +1,12 @@
-// src/app/antagonists.js
+// src/app/(site)/antagonists.js
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
 import FootnoteRef from '../../../components/FootnoteRef';
 import antagBanner from '../../assets/antagBanner.jpg';
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/antagonists");
 
 function Antagonists() {
   return (

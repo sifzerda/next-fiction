@@ -1,4 +1,4 @@
-// src/app/theNextWords.js
+// src/app/(site)/theNextWords/page.js
 import Link from "next/link";
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
@@ -7,6 +7,9 @@ import nextWordsBanner from '../../assets/nextwordsbanner.png'; // Adjust the pa
 import itComesAtNight from '../../assets/itcomesatnight.jpg';
 import deimos from '../../assets/Deimos.jpg';
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/theNextWords");
 
 function TheNextWords() {
   return (

@@ -1,9 +1,11 @@
-// src/app/herojourney.js
+// src/app/(site)/herojourney.js
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
-//import FootnoteRef from '../../../components/FootnoteRef';
 import hjBanner from '../../assets/hjbanner.jpg';
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/herojourney");
 
 function HeroJourney() {
   return (

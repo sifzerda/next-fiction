@@ -1,10 +1,13 @@
-// src/app/conflict.js
+// src/app/(site)/conflict.js
 import Link from "next/link";
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
 import FootnoteRef from '../../../components/FootnoteRef';
 import conflictBanner from '../../assets/conflictbanner.jpg';
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/conflict");
 
 function Conflict() {
   return (

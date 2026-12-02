@@ -1,4 +1,4 @@
-// src/app/signup/page.js
+// src/app/(site)/signup/page.js
 "use client";
 
 import { useState } from "react";

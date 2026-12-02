@@ -3,6 +3,7 @@
 import { useSearchParams, useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import { TOPICS } from "../../../utils/articles.mjs";
 
 let pagefindPromise;
 const searchCache = new Map();
@@ -32,21 +33,41 @@ function loadPagefind() {
   return pagefindPromise;
 }
 
-function searchArticles(query) {
+function searchArticles(query, topic) {
   const term = query.trim();
-  const searchTerm = /^\p{L}+$/u.test(term) ? `"${term}"` : term;
-  if (searchCache.has(searchTerm)) {
-    const cached = searchCache.get(searchTerm);
-    searchCache.delete(searchTerm);
-    searchCache.set(searchTerm, cached);
+  const cacheKey = JSON.stringify([term, topic]);
+
+  if (searchCache.has(cacheKey)) {
+    const cached = searchCache.get(cacheKey);
+    searchCache.delete(cacheKey);
+    searchCache.set(cacheKey, cached);
     return cached;
   }
-  const pending = loadPagefind().then(pagefind => pagefind.search(searchTerm)).then(({ results }) => results).catch(error => {
-    if (searchCache.get(searchTerm) === pending) searchCache.delete(searchTerm);
+
+  const pending = loadPagefind().then(async pagefind => {
+    const options = topic ? { filters: { topic } } : {};
+
+    // Validate single-word searches to prevent irrelevant prefix matches.
+    if (/^\p{L}+$/u.test(term)) {
+      const exact = await pagefind.search(`"${term}"`, options);
+
+      if (!exact.results.length) return [];
+    }
+
+    // Use normal search for relevance ranking and multiple section matches.
+    const { results } = await pagefind.search(term, options);
+    return results;
+  }).catch(error => {
+    if (searchCache.get(cacheKey) === pending) searchCache.delete(cacheKey);
     throw error;
   });
-  searchCache.set(searchTerm, pending);
-  if (searchCache.size > CACHE_LIMIT) searchCache.delete(searchCache.keys().next().value);
+
+  searchCache.set(cacheKey, pending);
+
+  if (searchCache.size > CACHE_LIMIT) {
+    searchCache.delete(searchCache.keys().next().value);
+  }
+
   return pending;
 }
 
@@ -90,28 +111,30 @@ export default function SearchResultsPage() {
   const searchParams = useSearchParams();
   const router = useRouter();
   const query = searchParams.get("q") || "";
+  const requestedTopic = searchParams.get("topic") || "";
+  const topic = Object.hasOwn(TOPICS, requestedTopic) ? requestedTopic : "";
   const pageParam = parseInt(searchParams.get("page") || "1", 10);
   const [search, setSearch] = useState(null);
   const [attempt, setAttempt] = useState(0);
   const [details, setDetails] = useState(null);
   const validQuery = query.trim().length >= 2;
-  const currentSearch = search?.query === query ? search : null;
+  const currentSearch = search?.query === query && search?.topic === topic ? search : null;
   const allResults = currentSearch?.results ?? [];
 
   useEffect(() => {
     if (!validQuery) return;
     let active = true;
     async function runSearch() {
-      const results = await searchArticles(query);
-      if (active) setSearch({ query, results });
+      const results = await searchArticles(query, topic);
+      if (active) setSearch({ query, topic, results });
     }
 
     runSearch().catch(error => {
       console.error("Pagefind search failed:", error);
-      if (active) setSearch({ query, error: true, results: [] });
+      if (active) setSearch({ query, topic, error: true, results: [] });
     });
     return () => { active = false; };
-  }, [query, validQuery, attempt]);
+  }, [query, topic, validQuery, attempt]);
 
   const totalResults = allResults.length;
   const totalPages = Math.ceil(totalResults / resultsPerPage);
@@ -138,6 +161,14 @@ export default function SearchResultsPage() {
     setAttempt(value => value + 1);
   }
 
+  function changeTopic(value) {
+    const params = new URLSearchParams(searchParams);
+    if (value) params.set("topic", value);
+    else params.delete("topic");
+    params.delete("page");
+    router.push(`?${params.toString()}`, { scroll: false });
+  }
+
   function goToPage(newPage) {
     const params = new URLSearchParams(searchParams);
     params.set("page", newPage.toString());
@@ -151,6 +182,13 @@ export default function SearchResultsPage() {
         <h1 className="font-geistMono uppercase text-xl text-yellow font-semibold mb-2 text-center">
           Search
         </h1>
+        <div className="flex justify-center items-center gap-2 mb-3 text-sm">
+          <label htmlFor="search-topic">Topic:</label>
+          <select id="search-topic" value={topic} onChange={event => changeTopic(event.target.value)} className="bg-white text-black rounded px-2 py-1">
+            <option value="">All topics</option>
+            {Object.keys(TOPICS).map(name => <option key={name} value={name}>{name}</option>)}
+          </select>
+        </div>
         {query.trim().length < 2 ? (
           <p className="text-sm italic text-center">Please enter a longer search query.</p>
         ) : !currentSearch || (totalResults > 0 && !visibleDetails) ? (
@@ -165,7 +203,7 @@ export default function SearchResultsPage() {
         ) : (
           <p className="text-sm italic text-center">
             Showing {paginatedResults.length} of {totalResults} result
-            {totalResults !== 1 && "s"} for "{query}" (Page {currentPage} of {totalPages})
+            {totalResults !== 1 && "s"} for "{query}" (Page {currentPage} of {totalPages}){topic && ` — ${topic}`}
           </p>
         )}
 
@@ -177,7 +215,7 @@ export default function SearchResultsPage() {
               onClick={() => goToPage(Math.max(currentPage - 1, 1))}
               disabled={currentPage === 1}
               className="uppercase border border-llBlue px-2 py-1 rounded hover:text-yellow hover:border-yellow transition text-llBlue text-sm disabled:opacity-50 disabled:cursor-not-allowed">
-              🡠
+              {"\u2190"}
             </button>
             <span className="text-white self-center text-sm">
               Page {currentPage} of {totalPages}
@@ -187,7 +225,7 @@ export default function SearchResultsPage() {
               onClick={() => goToPage(Math.min(currentPage + 1, totalPages))}
               disabled={currentPage === totalPages}
               className="uppercase border border-llBlue px-2 py-1 rounded hover:text-yellow hover:border-yellow transition text-llBlue text-sm disabled:opacity-50 disabled:cursor-not-allowed">
-              🡢
+              {"\u2192"}
             </button>
           </div>
         )}
@@ -208,7 +246,7 @@ export default function SearchResultsPage() {
                   {match.meta?.title || match.url}
                 </Link>
               </h2>
-              <MatchingSections key={JSON.stringify([query, match.url])} match={match} />
+              <MatchingSections key={JSON.stringify([query, topic, match.url])} match={match} />
             </article>
           );
         })}

@@ -1,9 +1,12 @@
-// src/app/premise.js
+// src/app/(site)/premise.js
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
 import FootnoteRef from '../../../components/FootnoteRef';
 import premiseBanner from '../../assets/premisebanner.jpg';
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/premise");
 
 function Premise() {
   return (

@@ -1,9 +1,12 @@
-// src/app/mainCharacters.js
+// src/app/(site)/mainCharacters.js
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
 import FootnoteRef from '../../../components/FootnoteRef';
 import mainCharBanner from '../../assets/maincharbanner.png';
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/mainCharacters");
 
 function MainCharacters() {
   return (

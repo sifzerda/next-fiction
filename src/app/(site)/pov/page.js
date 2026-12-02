@@ -1,9 +1,12 @@
-// src/app/pov.js
+// src/app/(site)/pov.js
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
 import FootnoteRef from '../../../components/FootnoteRef';
 import povBanner from '../../assets/povbanner.jpg';
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/pov");
 
 function POV() {
   return (

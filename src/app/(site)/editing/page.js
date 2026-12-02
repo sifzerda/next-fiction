@@ -1,9 +1,12 @@
-// src/app/editing.js
+// src/app/(site)/editing.js
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
 import FootnoteRef from '../../../components/FootnoteRef';
 import editingBanner from '../../assets/editingBanner.jpg'; // Adjust the path as necessary
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/editing");
 
 function Editing() {
   return (
