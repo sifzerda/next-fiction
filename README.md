@@ -142,16 +142,6 @@ npx playwright test --debug
 
 //============================================================//
 
-Calendar stuff:
-
-npm install @fullcalendar/react @fullcalendar/daygrid @fullcalendar/interaction
-npm install react-big-calendar date-fns
-npm install react-big-calendar react-dnd react-dnd-html5-backend date-fns
-Code is in /scenes/page.js.
-npm install fuse.js
-
-//===========================================================//
-
 intertext links:
 
 SEARCH:
