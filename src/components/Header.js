@@ -4,16 +4,17 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import SearchBar from "./SearchBar";
-import searchIndex from "../../public/searchIndex.json"; // Adjust the path as necessary
 
 function Header() {
   const pathname = usePathname();
   const [isLoggedIn, setIsLoggedIn] = useState(false);
 
   useEffect(() => {
-    const token = localStorage.getItem("token");
-    setIsLoggedIn(!!token);
-  }, []);
+    const syncLogin = () => setIsLoggedIn(!!localStorage.getItem("token"));
+    syncLogin();
+    window.addEventListener("storage", syncLogin);
+    return () => window.removeEventListener("storage", syncLogin);
+  }, [pathname]);
 
   const handleLogout = () => {
     localStorage.removeItem("token");
@@ -52,7 +53,7 @@ function Header() {
 
         {/* Responsive: full width up to md, wider on md+ and lg+ */}
         <div className="w-full max-w-[300px] sm:max-w-[310px] md:max-w-[420px] lg:max-w-[500px] h-8 overflow-hidden">
-          <SearchBar data={searchIndex} />
+          <SearchBar />
         </div>
       </div>
 
@@ -91,7 +92,7 @@ function Header() {
 
       {/* Search bar below nav on mobile */}
       <div className="px-6 py-4 sm:hidden">
-        <SearchBar data={searchIndex} />
+        <SearchBar />
       </div>
     </header>
   );
