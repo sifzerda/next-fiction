@@ -38,6 +38,7 @@
     "@types/react": "^19.0.1",
     "@types/react-dom": "^19.0.2",
     "eslint": "^10.0.3",
+    "pagefind": "^1.6.0",
     "postcss": "^8.5.32",
     "prisma": "^7.5.0",
     "tailwindcss": "^4.3.5",
