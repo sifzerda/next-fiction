@@ -52,13 +52,13 @@ function Story() {
 
           <h2 id="post-what-is-a-story">1.2 What is a Story?</h2>
 
-          <h3>1.2.2 The Opposite of Expectation</h3>
+          <h3 id="1-2-2-the-opposite-of-expectation">1.2.2 The Opposite of Expectation</h3>
 
           <p>A story is an event where the opposite of expectation happens, and the more dramatic the contrast,
             the more interesting the story. This rule applies, not only to stories as a whole, but parts of stories: Acts, chapters, paragraphs, even
             single sentences. A single unexpected sentence can kick off a story.</p>
 
-          <h3>1.2.3 	More than a Series of Events</h3>
+          <h3 id="1-2-3-more-than-a-series-of-events">1.2.3 	More than a Series of Events</h3>
 
           <p>A story is not simply a random series of events. A series of events becomes a 'story' when there is some
             extra element —an overarching unifying factor— which transforms the events into a new thing in itself, with a whole greater than the sum of its
@@ -96,7 +96,7 @@ function Story() {
             find out she likes him back. All of the details are used to communicate this. More than pure chronological content, self-contained meaningfulness is the indicator of a story.
           </p>
 
-          <h3>1.2.4 	An Explosion</h3>
+          <h3 id="1-2-4-an-explosion">1.2.4 	An Explosion</h3>
           <p>Burnett and Burnett
             <FootnoteRef number={2} text={`HALLIE BURNETT AND WHIT BURNETT,\nFiction Writer's Handbook.`} />
             say that all stories have an explosion, “...in which all parts of the whole are expelled...”
@@ -104,7 +104,7 @@ function Story() {
             in others, muted and delayed. It may occur at the beginning, middle or end, or the fuse may be lit early and the explosion happen later, but by the end there must be some kind of resolution or meaning
             created, a sense of something new created from the previous, subverted status quo.</p>
 
-          <h3>1.2.5 	Difference Between 'Story' and 'Idea'</h3>
+          <h3 id="1-2-5-difference-between-story-and-idea">1.2.5 	Difference Between 'Story' and 'Idea'</h3>
 
           <p>Bob Mayer
             <FootnoteRef number={3} text={`BOB MAYER,\nFiction Writer's Toolkit.`} />
@@ -112,7 +112,7 @@ function Story() {
             Different writers can come up with the same idea, but tell different stories. Some good ideas cannot be made into good stories. Conversely, some bad ideas can be made into good stories (you may have
             heard a critic/reviewer say something like, 'in the hands of another writer, this idea would not have worked...')</p>
 
-          <h3>1.2.6 	Difference between 'Story' and 'Plot'</h3>
+          <h3 id="1-2-6-difference-between-story-and-plot">1.2.6 	Difference between 'Story' and 'Plot'</h3>
 
           <p>You start with an idea, figure out a story, and then work on the plot.</p>
           <p>The terms 'story' and 'plot' are often used interchangeably, but don't mean the same things. The same stories tend to get told and retold, but they always have different plots.</p>
@@ -182,7 +182,7 @@ function Story() {
             <li>Descent into the underworld (The Orphic Myth);</li>
           </ol>
 
-          <h3>1.3.1 Rise or Fall?</h3>
+          <h3 id="1-3-1-rise-or-fall">1.3.1 Rise or Fall?</h3>
 
           <p>This raises the question; should your story (more importantly, your protagonist)
             rise or fall?</p>
@@ -228,7 +228,7 @@ function Story() {
           <hr /> {/* ---------------------------------------------------------*/}
 
           <h2 id="post-myths-and-misconceptions">1.5 Myths and Misconceptions</h2>
-          <h3>1.5.1 Write What You Know</h3>
+          <h3 id="1-5-1-write-what-you-know">1.5.1 Write What You Know</h3>
           <p>Writers are commonly instructed to 'Write what [they] know.' But, as Alice LaPlante says, this can be limiting.
             <FootnoteRef number={9} text={`ALICE LaPLANTE,\nThe Making of a Story: A Norton Guide to Creative Writing.`} />
             <i>"Write about what you don't know about what you know," </i> Eudora Welty suggests. Take what you know and create a mystery from it; you might see your accountant
@@ -240,12 +240,12 @@ function Story() {
             <FootnoteRef number={10} text={`ROBERT MCKEE,\nStory: Substance, Structure, Style and the Principles of Screenwriting.`} />
             calls 'the personal story,' — basically a fictionalized diary entry.</p>
 
-          <h3>1.5.2 	Don't Take Ideas from Other Writers</h3>
+          <h3 id="1-5-2-don-t-take-ideas-from-other-writers">1.5.2 	Don't Take Ideas from Other Writers</h3>
           <p>Anyone who gives a blanket proscription against 'stealing' ideas (it's not really 'borrowing' if you never give them back) is out of touch with writing practice.
             99% of fiction writers are readers of other fiction writers, or 'fans', and hence get their ideas from someone else. However, some forms of 'copying' (or more politically correct: 'drawing inspiration')
             are more permissible than others:</p>
 
-          <h5>(1) Steal More</h5>
+          <h5 id="1-steal-more">(1) Steal More</h5>
 
           <p>If your 'stealing' is easily found out, ironically you're probably not stealing enough. There's a saying: <i>“If you steal from one person it's plagiarism, steal from many, it's research.”</i>
             Just by reading many different authors on the same idea, or better, across many different kinds of ideas or themes, is going to enrichen your 'idea base', and when it comes to writing your own, the 'cross-fertilisation' of ideas
@@ -264,22 +264,22 @@ function Story() {
             </p>
           </div>
 
-          <h5>(2) Steal Further Back</h5>
+          <h5 id="2-steal-further-back">(2) Steal Further Back</h5>
           <p>There's a variation on the above: <i>"If we steal thoughts from the moderns, it will be cried down as plagiarism; if from the ancients, it will cried up as erudition"</i>
             <FootnoteRef number={13} text={`REVEREND CHARLES CALEB COLTON.`} />
             So if you want to take from 'Dracula', don't stop with Dracula itself, but read the origin myths and real life historical background which gave rise to the story.</p>
 
-          <h5>(3) Aim Lower</h5>
+          <h5 id="3-aim-lower">(3) Aim Lower</h5>
           <p>Writers are most tempted to steal from the most widely-known, or idolized, 'untouchable' works. For instance, in fantasy, Lord of the Rings. Hypocritically, the writer believes the work cannot be improved. If you cannot improve the original work,
             then why are you trying to get published? What will the public get from your work that Lord of the Rings did not already give them?</p>
           <p>In contrast, do you remember a time you've read a book and thought 'How did that turn out so bad? That could've been really good.' Those are the books you want to steal from. You want to rewrite the book the way you think it should've gone. Even if the story is well
             known, this form of copying is more permissible because you are making active changes to the story.</p>
 
-          <h3>1.5.3 Slavishly adhere to good spelling and grammar</h3>
+          <h3 id="1-5-3-slavishly-adhere-to-good-spelling-and-grammar">1.5.3 Slavishly adhere to good spelling and grammar</h3>
           <p>I refer to this misconception later on, but for now I'll just say this is untrue. You should adhere to conventional grammar and spelling unless your story starts to not make sense if you don't. 'Flowers for Algernon' by Daniel Keyes is a clear example, so much that the story would have been nonsensical
             if perfect grammar had been used from the start.</p>
 
-          <h3>1.5.4 Show don't Tell</h3>
+          <h3 id="1-5-4-show-don-t-tell">1.5.4 Show don't Tell</h3>
           <p>As a basic rule, description which 'shows' should be prioritized before description which 'tells'. But there are exceptions, such as:</p>
           <ol>
             <li>To designate a passage of time separating critical 'showing' scenes;</li>
@@ -288,12 +288,12 @@ function Story() {
             <li>To describe the character acting on autopilot (e.g. driving for a long period of time without much cognizance of surroundings);</li>
           </ol>
 
-          <h3>1.5.5 	Characters are collections of assorted personality traits</h3>
+          <h3 id="1-5-5-characters-are-collections-of-assorted-personality-traits">1.5.5 	Characters are collections of assorted personality traits</h3>
           <p>There is writing advice which instructs that characters are basically a bunch of personality traits, as close to real people you know as possible. This is not a helpful way of thinking about character construction.</p>
           <p>Characters are not meant to be 'real people on paper';  nor are they meant to be a collection of personality traits you think up one rainy day. Characters are motivation. You create characters out of necessity — because you need
             a character to do some particular thing in the story. They are not there, like so much human wallpaper at a high flying party, to stand around looking attractive and telling jokes and blending into the environment. Characters are instruments.</p>
 
-          <h3>1.5.6 	Verisimilitude, not Truth</h3>
+          <h3 id="1-5-6-verisimilitude-not-truth">1.5.6 	Verisimilitude, not Truth</h3>
           <p>It's no defence to a charge that your story is unbelievable or boring or poorly structured or nonsensical to say 'but it was like that in real life.' Lots of things, all kinds of things, happen in real life, and most of them aren't story-worthy.
             Stories aren't real life like characters aren't real people.</p>
 
@@ -440,8 +440,10 @@ function Story() {
 
           <h1 id="post-story-comments" className="text-base text-llBlue bg-bootstrapDark p-3">Leave a Comment</h1>
 
-          <CommentForm />
-          <CommentList />
+          <div data-pagefind-ignore className="contents">
+            <CommentForm />
+            <CommentList />
+          </div>
 
           {/* Back to Top Link */}
           <div className="mt-6 text-right">

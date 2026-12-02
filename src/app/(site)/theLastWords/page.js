@@ -41,11 +41,11 @@ function TheLastWords() {
 
           <p>In order to know what an ending is supposed to do, you need to know what an ending is.</p>
 
-          <h3>19.1.1 	Memory</h3>
+          <h3 id="19-1-1-memory">19.1.1 	Memory</h3>
           <p>The beginning of a story presumes ‘tabula rasa,' i.e. you don't need any foreknowledge for it to work. By contrast, an ending requires the foreknowledge of the plot. </p>
           <p>Your ending will be pointless if your reader approaches it ‘blank slate'. This may happen because you didn't work in enough information throughout the course of your story to ‘remind' your reader why the ending makes sense. Sometimes a story will try to short circuit this problem by inserting a flashback at the ending to do the work, but this is ‘cheating' and should be avoided.  </p>
 
-          <h3>19.1.2 	Meaningfulness</h3>
+          <h3 id="19-1-2-meaningfulness">19.1.2 	Meaningfulness</h3>
           <p>Remember a story is not just a series of events (see chapter 1: Story), there is some overall meaningfulness which makes the events transcend mere miscellaneous factual information and become self-contained. </p>
           <p>Aristotle's quote at the start of this chapter illustrates this: ‘inevitable' such that you could not remove the ending without damaging the whole work.  </p>
 
@@ -63,7 +63,7 @@ function TheLastWords() {
           <p>This is not referring to the words that come at the end of the sentences and paragraphs, but sentences and paragraphs throughout your writing.</p>
           <p>An issue raised in one scene can be ‘ended' or concluded in another scene. To do this, the sentences/paragraphs should reflect each other somehow. Make use of techniques such as:</p>
 
-          <h3>19.1.1 	Repetition  </h3>
+          <h3 id="19-1-1-repetition">19.1.1 	Repetition  </h3>
           <p>Repeating key words (particularly when they appear nowhere else in the story) can be a good way to flag an ending.</p>
           <p>See
             <Link href="/theNextWords#post-purposeful-repetition" className="text-yellow-400 underline hover:text-yellow-300">
@@ -71,7 +71,7 @@ function TheLastWords() {
             </Link>
             .</p> this should link to theNextWords page section on Purposeful Repetition
 
-          <h3>19.1.2 	Callback </h3>
+          <h3 id="19-1-2-callback">19.1.2 	Callback </h3>
           <p>A callback is any reference to previous information. This may include a character remembering something (better that they encounter something in-story that causes them to remember), or a full on flashback. The first time the information comes in, it may be left unconcluded until you callback to it in a later scene, e.g.</p>
           <div className="custom-box">
             <p className="italic">The air siren split through the sky, like the first time it had played when I'd arrived in the compound and Charlie's dead eyes had stared straight through me: “It's not real today. One day it will be.”</p>
@@ -105,8 +105,10 @@ function TheLastWords() {
           <hr /> {/* ---------------------------------------------------------*/}
           <h1 id="post-last-comments" className="text-base text-llBlue bg-bootstrapDark p-4">Leave a Comment</h1>
 
-          <CommentForm />
-          <CommentList />
+          <div data-pagefind-ignore className="contents">
+            <CommentForm />
+            <CommentList />
+          </div>
 
           {/* Back to Top Link */}
           <div className="mt-6 text-right">

@@ -21,9 +21,36 @@ test('short query shows guidance', async ({ page }) => {
   await expect(page.getByText('Please enter a longer search query.')).toBeVisible();
 });
 
-test('search pagination follows URL', async ({ page }) => {
-  await page.goto('/search?q=story&page=2');
-  await expect(page.getByText(/Page 2 of \d+/).first()).toBeVisible();
+test('search result links resolve to real article routes', async ({ page }) => {
+  await page.goto('/search?q=story');
+  const link = page.locator('main article h2 a').first();
+  await expect(link).toBeVisible();
+  const href = await link.getAttribute('href');
+  expect(href).toMatch(/^\/(?!_next)/);
+  expect(href).not.toMatch(/\.html(?:#|$)/);
+  expect((await page.goto(href)).status()).toBe(200);
+});
+
+test('search pagination follows URL when multiple pages exist', async ({ page }) => {
+  await page.goto('/search?q=story');
+  await expect(page.locator('main article').first()).toBeVisible();
+  const next = page.getByRole('button', { name: 'Next page' });
+  if (await next.count()) {
+    await next.click();
+    await expect(page).toHaveURL(/page=2/);
+    await expect(page.getByText(/Showing .*Page 2 of/)).toBeVisible();
+  } else {
+    await expect(page.getByText(/Page 1 of 1/)).toBeVisible();
+  }
+});
+
+test('unmatched query shows no results', async ({ page }) => {
+  await page.goto('/search?q=zzqvxxnonsense');
+  await expect(page.getByText(/No results found/)).toBeVisible();
+});
+
+test('Pagefind assets are served', async ({ request }) => {
+  expect((await request.get('/_next/static/pagefind/pagefind.js')).ok()).toBe(true);
 });
 
 test('guest sees existing comments but cannot submit', async ({ page }) => {

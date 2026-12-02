@@ -59,13 +59,13 @@ function Dialogue() {
             <FootnoteRef number={2} text={`SOL STEIN,\nHow To Grow A Novel.`} /></p>
           <p>Here's an example of word-cutting:</p>
 
-          <h4>A. Verbose Example:</h4>
+          <h4 id="a-verbose-example">A. Verbose Example:</h4>
           <ul className="bullets">
             <li>Character A: “But you said that Joe would visit on Thursday.”</li>
             <li>Character B: “No, I didn't. I said that Joe would visit on Wednesday.”</li>
           </ul>
 
-          <h4>B. Abridged Example:</h4>
+          <h4 id="b-abridged-example">B. Abridged Example:</h4>
           <ul className="bullets">
             <li>Character A: “But you said that Joe would visit on Thursday.”</li>
             <li>Character B: “Wednesday.”</li>
@@ -73,7 +73,7 @@ function Dialogue() {
 
           <p>Example A shows 'echoing', which is how people speak in real life, but makes bad dialogue. Every word repeated is wasted. Example B says everything A does, and in less words.</p>
 
-          <h3>12.2.1 	When to not abridge</h3>
+          <h3 id="12-2-1-when-to-not-abridge">12.2.1 	When to not abridge</h3>
 
           <p>Rarely, echoing might serve a function that would be lost if words were cut — this may be where Character B's dialogue is intended to be condescending and being explicit is effectively talking down to Character A. Cutting words is only a general rule and whichever style you go with will be a circumstance-based judgment. </p>
           <p>For instance, look at this example as an exception to the cutting words rule:</p>
@@ -91,20 +91,20 @@ function Dialogue() {
             <FootnoteRef number={3} text={`SOL STEIN,\nHow To Grow A Novel.`} />
             is the return of the ball somewhere else than where it is expected. Oblique dialogue is more interesting and dynamic. It turns ‘words' into a ‘character', fleshes out characters, makes them sound as if their hiding things, and therefore makes the reader want to learn more about them. </p>
 
-          <h3>12.3.1 	Dialectical Dialogue / 'Dodgem' Dialogue</h3>
+          <h3 id="12-3-1-dialectical-dialogue-dodgem-dialogue">12.3.1 	Dialectical Dialogue / 'Dodgem' Dialogue</h3>
           <p>Dodgem dialogue is my technique for making dialogue 'jump' out at the reader. Normally, (bad) dialogue is written like a casual car ride, when it should be written like a dodgem car ride. This is related to combining conflict with dialogue (see 10.4 below). Sol Stein refers to a similar concept called 'oblique dialogue'.</p>
           <p>Stein says good dialogue is “confrontational” and “thrives on surprise and indirection,” and “raises more questions than it answers.”</p>
           <p>Dialogue that jumps out isn't necessarily 'oblique' — oblique dialogue suggests more than is actually said and elicits further interest. Dialogue that skirts around moves outside the bounds of expectation or social convention or expected phrasing. By eschewing polite expectations, you make the dialogue immediate and
             get out of the 'wallflower' stages of new social interaction as quickly as possible; polite, bland, forgettable and everything a character is not. Characters may sound as if they're presuming certain information possessed by the other character, and to the reader, it may have a sense that you're being sucked into
             a conversation midway through — this is what gives it dynamism.</p>
 
-          <h4>Bad Dialogue:</h4>
+          <h4 id="bad-dialogue">Bad Dialogue:</h4>
           <ul className="bullets">
             <li>Character A: "How are you today?"</li>
             <li>Character B: “Good, thank you. And you?”</li>
           </ul>
 
-          <h4>More Bad Dialogue:</h4>
+          <h4 id="more-bad-dialogue">More Bad Dialogue:</h4>
           <ul className="bullets">
             <li>One evening Ethel asked, "Katie, would you like to come to the barnyard?"</li>
             <li>"Yes, I would," I answered.
@@ -112,19 +112,19 @@ function Dialogue() {
             </li>
           </ul>
 
-          <h4>Good Dialogue Example #1</h4>
+          <h4 id="good-dialogue-example-1">Good Dialogue Example #1</h4>
           <ul className="bullets">
             <li>Character A: “How are you today?”</li>
             <li>Character B: “No, no, I'm good.”</li>
           </ul>
 
-          <h4>Good Dialogue Example #2</h4>
+          <h4 id="good-dialogue-example-2">Good Dialogue Example #2</h4>
           <ul className="bullets">
             <li>Character A: “How are you today?”</li>
             <li>Character B: “Ever woken up and you think, it's not enough?”</li>
           </ul>
 
-          <h4>Good Dialogue Example  #3</h4>
+          <h4 id="good-dialogue-example-3">Good Dialogue Example  #3</h4>
           <ul className="bullets">
             <li>Character A: “How are you today?”</li>
             <li>Character B: “The horse fell down the well. Terrible.”</li>
@@ -134,14 +134,14 @@ function Dialogue() {
             <FootnoteRef number={5} text={`SOL STEIN,\nHow To Grow A Novel.`} />
           </p>
 
-          <h4>Bad Dialogue:</h4>
+          <h4 id="bad-dialogue-2">Bad Dialogue:</h4>
           <ul className="bullets">
             <li>She: How are you?”</li>
             <li>He: I am fine.</li>
             <li>She: How's the family?</li>
           </ul>
 
-          <h4>Oblique (Good) Dialogue:</h4>
+          <h4 id="oblique-good-dialogue">Oblique (Good) Dialogue:</h4>
           <ul className="bullets">
             <li>She: Hello there! How are you?</li>
             <li>He: On my way to jail.</li>
@@ -149,7 +149,7 @@ function Dialogue() {
             <li>He: It's done.</li>
           </ul>
 
-          <h4>Oblique (Good) Dialogue:</h4>
+          <h4 id="oblique-good-dialogue-2">Oblique (Good) Dialogue:</h4>
           <ul className="bullets">
             <li>She: It's marvelous outside. The leaves are changing color.</li>
             <li>He: I'm reading the paper.</li>
@@ -260,13 +260,13 @@ function Dialogue() {
           <p>In acting they use Practical Aesthetics; knowing what the character's goal is and moving towards it against obstacles. You can use this in writing dialogue; your characters are always talking about their goals, and attempting to steer the conversation back to their goals, while attempts by other characters to derail are quickly shrugged off (obstacles). </p>
           <p>Sol Stein says provides several ways to create tension:</p>
 
-          <h4>Strong emotion: </h4>
+          <h4 id="strong-emotion">Strong emotion: </h4>
           <p><i>“Character most reveals itself in dialogue under stress,”</i> and <i>“when angry,”</i> as “[s]<i>tressed characters will blurt things out that they never meant to say.”</i></p>
-          <h4>The use of impatience</h4>
+          <h4 id="the-use-of-impatience">The use of impatience</h4>
           <p>Characters have multiple important things they have to do, or have brief windows of time in which to get things done;</p>
-          <h4>Adding Misunderstandings:</h4>
+          <h4 id="adding-misunderstandings">Adding Misunderstandings:</h4>
           <p>Information asymmetry, characters have reach different understandings, or arrive at different conclusions;</p>
-          <h4>Clashing Intentions:</h4>
+          <h4 id="clashing-intentions">Clashing Intentions:</h4>
           <p>Characters find themselves in undesirable or unfamiliar positions, talking about things or to people they don't feel comfortable with, people from a different social background, or who don't respect or challenge them, etc.</p>
 
           <hr /> {/* ---------------------------------------------------------*/}
@@ -275,7 +275,7 @@ function Dialogue() {
           <p>Introducing even more complexity: Information asymmetry.</p>
           <p>This is a term I've borrowed from economics, but the general concept is useful for writing purposes. In the context of fiction, information asymmetry is where different characters possess significant differences in information.</p>
 
-          <h4>Example #1</h4>
+          <h4 id="example-1">Example #1</h4>
           <div className="custom-box">
             <p className='indent-8 mb-2'>Two friends, A and B, are talking on the phone about a third person, C. A knows B is infatuated with C, and tries to arrange a date between them by going out as a threesome, and then ducking out at the last minute (leaving B and C alone together). B knows he/she likes C (i.e. as a friend), but doesn't know he/she loves C (or self-denial). B also doesn't know that C is standing right next to A during the phone call, and the phone is on loudspeaker. C likes B but doesn't know how B feels about them. </p>
           </div>
@@ -317,12 +317,12 @@ function Dialogue() {
 
           <p>The rule for conveying both of these bits of information is: economy.</p>
 
-          <h3>12.8.1 	Who has spoken</h3>
+          <h3 id="12-8-1-who-has-spoken">12.8.1 	Who has spoken</h3>
           <p>Generally, once you've identified the speaker the first time, you don't need to keep identifying them every time they speak. If your dialogue volleys back and forth and sounds natural, the reader will figure it out. You might experiment with this by taking all dialogue tags out of a paragraph of dialogue, and then reinserting as few as possible until your dialogue can be accurately attributed to the characters (slight guesswork or deduction by the reader is absolutely permissible). If you need to keep repeating which character is which, it suggests your banter is messy and you should aim to reorganise it.</p>
-          <h3>12.8.2 	Form of speech</h3>
+          <h3 id="12-8-2-form-of-speech">12.8.2 	Form of speech</h3>
           <p>The same rule applies to describing the form of speech — multiplied by ten. Do it as little as possible without compromising coherence. Try the above exercise with dialogue, taking speech descriptions out, but rather than reinsert them, see if you can alter the dialogue itself to emphasise how something is being said.</p>
 
-          <h4>What does 'said' mean and what does it do?</h4>
+          <h4 id="what-does-said-mean-and-what-does-it-do">What does 'said' mean and what does it do?</h4>
           <p>Now you know how often to describe speech (rarely). But if it's imperative that you use a descriptive word, which word do you use? </p>
           <p>Poor writing has a habit of relying on words other than 'said'. It's as if the writer is too afraid to economise descriptive speech, and compromises by trying to make each instance sound distinct. And that's even worse than just using a 'said' a lot.</p>
           <p>Let's establish the basics: 'Said' (including tense-based variants: 'says', 'saying', 'will say' etc) means a character has uttered speech. That's all. It doesn't say how speech was conveyed. 'Said' is unique because it's transparent – you don't notice it, the eye's not consciously drawn to it. Not so with other 'non-said' (NS) alternatives (exclaimed, yelled, gushed, etc).</p>
@@ -391,12 +391,12 @@ function Dialogue() {
           <p>It goes against human psychology for people to voice that possibility in front of the victim, and with emphasis. Lay people err on the side of optimism (or denial) and don't tend to assume someone will die from an injury until the person actually dies in front of them. It would also panic the woman to say this out loud.</p>
           <p>In general where people make this mistake, there are two possible scenarios, and neither of them need a bad happening to be spelled out:</p>
 
-          <h4>The bad event is a mere future possibility</h4>:
+          <h4 id="the-bad-event-is-a-mere-future-possibility">The bad event is a mere future possibility</h4>:
           <p>People tend to avoid acknowledging the bad outcome, and hope for the good;</p>
 
           <p>For example, a man doesn't go out to the casino and tell his wife, “I'm going to play the slots and I might lose.” (he says, “I feel lucky.”) And you don't tell your friend, “My uncle is recovering in hospital from a heart attack. But he could still die.” (you say “He seems to be doing okay at the moment.”)</p>
 
-          <h4>The bad event is actually happening: </h4>
+          <h4 id="the-bad-event-is-actually-happening">The bad event is actually happening: </h4>
           <p>Then it's redundant for people to say so;  </p>
           <p>They will react to the situation as it unfolds, and then afterwards may report on the bad outcome (when they have no choice but to accept that it's happened). Even then, people are likely to still try to reinterpret the event as less bad than it was (e.g. “I lost at the slots. But not that much.” Or “My uncle passed away. He didn't suffer.”)</p>
           <p>But a caveat: sometimes people do point out bad things and dramatise them. But usually they have some ulterior reason for doing so. For instance, consider why someone might say, “I lost my life savings on the slots,” as opposed to, “I didn't lose that much,” Or “My uncle spent his last moments in agonizing pain,” as opposed to, “my uncle passed away”. If there is a genuine reason for your character to talk like this, it may add character depth and pathos.</p>
@@ -517,7 +517,7 @@ function Dialogue() {
             </i></p>
           </div>
 
-          <h3>12.14.1 	Positive and Negative Rhetorical Questions</h3>
+          <h3 id="12-14-1-positive-and-negative-rhetorical-questions">12.14.1 	Positive and Negative Rhetorical Questions</h3>
 
           <p>A 'positive' rhetorical question is one which has an affirmative answer. The hypothetical it poses is true, or implied to be.
             An negative rhetorical question is the opposite; the hypothetical is untrue.</p>
@@ -541,8 +541,10 @@ function Dialogue() {
           <hr /> {/* ---------------------------------------------------------*/}
           <h1 id="post-dialogue-comments" className="text-base text-llBlue bg-bootstrapDark p-4">Leave a Comment</h1>
 
-          <CommentForm />
-          <CommentList />
+          <div data-pagefind-ignore className="contents">
+            <CommentForm />
+            <CommentList />
+          </div>
 
           {/* Back to Top Link */}
           <div className="mt-6 text-right">

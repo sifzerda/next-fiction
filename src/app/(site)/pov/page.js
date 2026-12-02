@@ -61,7 +61,7 @@ function POV() {
 
           <p>I tend to think that a Third Person POV story is a story more about events, whereas a First Person POV story is a story more about a person, i.e. the personality who experienced events.</p>
 
-          <h3>14.1.1 	First Person Supporting Character</h3>
+          <h3 id="14-1-1-first-person-supporting-character">14.1.1 	First Person Supporting Character</h3>
           <p>A secondary character describes the protagonist, e.g.</p>
 
           <div className="custom-box">
@@ -95,7 +95,7 @@ function POV() {
           <p>The main character is described by the narrator, who is not themselves a character. This is the main POV, and should be your default if you don't know which POV to choose (you can always change it later, anyway). Use it unless you have a really good reason not to.</p>
           <p>There are three kinds of 3rd person POV:</p>
 
-          <h3>14.3.1 	Third Person Limited</h3>
+          <h3 id="14-3-1-third-person-limited">14.3.1 	Third Person Limited</h3>
           <p>This is where the narrator's knowledge is restricted to your main character. The narrator can read the mind of the main character (if that) but no one else.</p>
 
           <div className="custom-box">
@@ -104,7 +104,7 @@ function POV() {
 
           <p>This perspective can be used to show a protagonist how they really are, not how they see themselves.</p>
 
-          <h3>14.3.2 	Third Person Omniscient </h3>
+          <h3 id="14-3-2-third-person-omniscient">14.3.2 	Third Person Omniscient </h3>
           <p>This perspective can be used to show a protagonist how they really are, not how they see themselves.</p>
 
           <div className="custom-box">
@@ -114,7 +114,7 @@ function POV() {
           <p>This perspective is quite common because, not only does it have access to every character's mind, but it doesn't require access to any character's mind. A description such as, “It was raining that morning,” can be used before any character is identified.  </p>
           <p>Also notice the above example switches POVs in the same paragraph, from Kevin to the mother. Sometimes a POV will change chapter to chapter, so each chapter follows a different character. If you do this, you should aim to set the POV from the character who is most affected by the events in that scene, or has the most at stake. Interpret this rule loosely – it's largely how you define ‘affected' – in a scene where a character gets hit by a car, the character who is hit is most affected, but I think the scene would be more interesting from the POV of an observer, or the driver, because the victim's perception will be so limited from the point of impact. </p>
 
-          <h3>14.3.3 	Third Person Supporting Character </h3>
+          <h3 id="14-3-3-third-person-supporting-character">14.3.3 	Third Person Supporting Character </h3>
           <p>Theoretically, you could also have a supporting character written in third person, e.g. </p>
 
           <div className="custom-box">
@@ -128,10 +128,10 @@ function POV() {
           <p>You may have multiple, equally interesting characters who all have different knowledge about their situation, or you want to show two or more different sides to a situation, or otherwise want more freedom and scope to describe the story. For any of these reasons, you may have multiple narrators coming into the story at different points. They may give an account of entirely new events, or give their account events previously described by another narrator. </p>
           <p>A couple of rules:</p>
 
-          <h3>14.4.1 	Separate POVs by Chapter</h3>
+          <h3 id="14-4-1-separate-povs-by-chapter">14.4.1 	Separate POVs by Chapter</h3>
           <p>The introduction of a new narrator should mark the beginning of a chapter, for clarity. Once a narrator has been introduced, however, you can then shift back to them back in mid-chapter or mid-scene.</p>
 
-          <h3>14.4.2 	POV consistency</h3>
+          <h3 id="14-4-2-pov-consistency">14.4.2 	POV consistency</h3>
           <p>You can change the narrator, but don't change the type of POV mid-story. For instance, if your first narrator speaks in first person, and you want a second narrator, they must also speak in first person. Doing otherwise is annoying and confusing, but also raises unfortunate implications, like that your characters are less than equal, or one has more/less insight than the other, or one's thoughts and feelings are more important than the others, etc. </p>
 
           <hr /> {/* ---------------------------------------------------------*/}
@@ -192,8 +192,10 @@ function POV() {
           <hr /> {/* ---------------------------------------------------------*/}
           <h1 id="post-pov-comments" className="text-base text-llBlue bg-bootstrapDark p-4">Leave a Comment</h1>
 
-          <CommentForm />
-          <CommentList />
+          <div data-pagefind-ignore className="contents">
+            <CommentForm />
+            <CommentList />
+          </div>
 
           {/* ------------------------------------------------- footnotes --------------------------------------------- */}
 

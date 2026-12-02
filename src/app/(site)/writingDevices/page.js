@@ -66,31 +66,31 @@ function WritersDevices() {
           <p>This refers to denying the development of an idea. This doesn't mean concluding an idea by going outside the audience's expectations, it means actively choking the idea and preventing any further development at all.</p>
           <p>Example: Really overused blocking is where an event was just a dream, or worse; the whole story was a dream. In effect, everything shown contained in the dream can be entirely severed from the plot (if you were recounting the plot to someone, you wouldn't mention the dream as if it was part of the plot). Therefore it's like it didn't even happen at all (literally, it did not actually happen).</p>
 
-          <h3>20.3.1 Examples of Blocked Promises: </h3>
-          <h5>The 'Warning'</h5>
+          <h3 id="20-3-1-examples-of-blocked-promises">20.3.1 Examples of Blocked Promises: </h3>
+          <h5 id="the-warning">The 'Warning'</h5>
           <p className="indent-8 mb-2">X: “Where are you heading?”</p>
           <p className="indent-8 mb-2">Y: “I'm staying in Slains Hotel tonight.”</p>
           <p className="indent-8 mb-2">X: “Don't you know it's haunted? Don't you stay in that place, I'm telling you, bad things will happen.” </p>
 
-          <h6>Corrected version #1:</h6>
+          <h6 id="corrected-version-1">Corrected version #1:</h6>
           <p className="indent-8 mb-2">X: “Where are you heading?”</p>
           <p className="indent-8 mb-2">Y: “I'm going camping on Fog Mountain.”</p>
           <p className="indent-8 mb-2">X: “Yeah? I know the place. Weren't you up there last year?”</p>
           <p className="indent-8 mb-2">Y: “No, never been.”</p>
           <p className="indent-8 mb-2">X: “You sure? I could swear I remember you coming up. Or someone who looked just like you. Said you'd never come back.”</p>
 
-          <h6>Corrected version #2:</h6>
+          <h6 id="corrected-version-2">Corrected version #2:</h6>
           <p className="indent-8 mb-2">X: “Where are you heading?”</p>
           <p className="indent-8 mb-2">Y: “I'm going diving in Deadwood Lake.”</p>
           <p className="indent-8 mb-2">X: “Sounds like fun. I shuttle between Elmville and Mapledale regularly. Always pass the lake. But I've never stopped there. Not once. Never seen anyone swimming either. It's interesting. You enjoy yourself.”</p>
 
-          <h5>'Fortune Telling'</h5>
+          <h5 id="fortune-telling">'Fortune Telling'</h5>
           <div className="quote-box">
             <p className="indent-8 mb-1">Tommy slid a Dunhill out of the packet, lit up and took a drag, all the while not knowing that he had less than six hours to live.
               <FootnoteRef number={3} text={`STEPHEN KING,\nCarrie.`} /></p>
           </div>
 
-          <h5>'Cryptic Gobbledygook'</h5>
+          <h5 id="cryptic-gobbledygook">'Cryptic Gobbledygook'</h5>
           <div className="quote-box">
             <p className="indent-8 mb-2">“The Mother,” Marie said. </p>
             <p className="indent-8 mb-2">“What?”  </p>
@@ -122,18 +122,18 @@ function WritersDevices() {
 
           <h2 id="post-setting-the-story">20.6: Setting the Story</h2>
 
-          <h3>20.6.1 Setting the Story: The Microcosm</h3>
+          <h3 id="20-6-1-setting-the-story-the-microcosm">20.6.1 Setting the Story: The Microcosm</h3>
           <p>One methodical way of starting a story (as opposed to starting anywhere you like) is to dedicate the first chapter to some miniature episode in the main characters lives, which acts as a microcosm of the main story/themes. Clever intros can even subtly spoil the whole story, if you read into them correctly on a second read. This first chapter should be somewhat dislocated (but not entirely remote) from the plot (thus, an ‘episode'). It should promptly introduce all the main characters, and table the main issue/conflicts, without resolution. A good ‘microcosm' intro may be provocative, quirky or interesting or controversial, and grab the reader. They're also economic because they quickly sieve out the disinterested readers: if you don't like the intro, you won't like the rest.</p>
 
-          <h4>Example: </h4>
+          <h4 id="example">Example: </h4>
           <div className="custom-box">
             <p>The Invitation (2015): although a film, there is a good example. The main characters accidently hit a fox with the car, and have to euthanize it. This doesn't directly relate to the plot, but does reduce the entire conflict in the film, being: when is it acceptable – if at all – to assist a miserable or suffering person to suicide?</p>
           </div>
 
-          <h3>20.6.2 Setting the Story: The Question</h3>
+          <h3 id="20-6-2-setting-the-story-the-question">20.6.2 Setting the Story: The Question</h3>
           <p>Another - similar - way to start a story is to pose a question or raise an issue which isn't properly realised or answered by the reader until they have all the details of the story. The question or issue can once again be put to the reader at the very end of the story, with new significance. The advantage of this method is that it deals with both start and end in one swoop.</p>
 
-          <h4>Example:</h4>
+          <h4 id="example-2">Example:</h4>
           <div className="custom-box">
             <p>In The Events At Poroth Farm
               <FootnoteRef number={5} text={`T.E.D. Klein,\nThe Events At Poroth Farm.`} />
@@ -145,16 +145,16 @@ function WritersDevices() {
           <h2 id="post-self-awareness">20.7: Self-Awareness</h2>
           <p>Characters referencing writing devices in-story, e.g. 'that's so meta'. On a sliding scale of '1' (least self-aware) to '3' (most self-aware), it includes: </p>
 
-          <h5>Parody</h5>
+          <h5 id="parody">Parody</h5>
           <p>Playfully borrowing and making fun of ideas from other works;</p>
 
-          <h5>Textuality</h5>
+          <h5 id="textuality">Textuality</h5>
           <p>In-story references to other texts, implying the story is another such text, even if the characters aren't aware of it (ft: neverending story See Michael Ende's 'The Neverending Story' for an example of this done very well)</p>
 
-          <h5>Meta-textuality</h5>
+          <h5 id="meta-textuality">Meta-textuality</h5>
           <p>AKA 'Meta'. Characters interpret plot events through a lens of 'genre-savviness', even if they aren't aware they are in such a genre.</p>
 
-          <h5>Breaking the Fourth Wall</h5>
+          <h5 id="breaking-the-fourth-wall">Breaking the Fourth Wall</h5>
           <p>This is the most extreme version, where characters are aware they are in a story, and make direct reference to the fact, or the reader themselves.</p>
 
           <p>Good writing uses writing devices to construct an illusion of reality. Drawing attention to these devices threatens that illusion. </p>
@@ -166,24 +166,24 @@ function WritersDevices() {
           <hr /> {/* ---------------------------------------------------------*/}
 
           <h2 id="post-irony">20.8: Irony</h2>
-          <h3>20.8.1 What Is Irony?</h3>
+          <h3 id="20-8-1-what-is-irony">20.8.1 What Is Irony?</h3>
           <p>The common understanding of irony is reality contradicting expectation; one thing is predicted, the opposite happens, and there is an odd or amusing lack of sync in the sequence of events. For a brief moment, the universal narrative is incoherent.</p>
           <p>On a deeper level, irony in reality communicates cosmic blindness. A rational mind can comprehend what ‘should' have happened, which the larger universe was blind to. </p>
           <p>Unlike the cosmic order, you - the author - are not blind, and unlike the universe, your story is entirely governed by a single intention. Yet, stories have irony because the art is modelled off reality. But irony in reality doesn't have a ‘point'; it's the result of blind, coincidental accident, an unusual but statistical inevitability according to the laws of probability. Conversely, narrative irony exists only to serve a particular point; it's calculated for a specific end. </p>
           <p>...You might say this is ironic?</p>
 
-          <h3>20.8.2 Difference between Irony and Coincidence</h3>
+          <h3 id="20-8-2-difference-between-irony-and-coincidence">20.8.2 Difference between Irony and Coincidence</h3>
           <p>This is an understandable confusion because the two concepts are so alike. Generally, Irony is characterised by the contrast of opposites, whereas coincidence is characterised by the comparison of similarity or relatedness. Something may fall short of being ironic, but may be a coincidence. </p>
           <p>Compare:</p>
           <p>If a prisoner on death row is pardoned and goes free on the day he was going to be executed, it's merely a coincidence that the release date and execution date are <strong>the same</strong>. Contrast if the pardon comes one minute after the prisoner is executed, it's ironic that the prisoner was supposed to be released, but <strong>the opposite</strong> happened; he was executed.</p>
           <p>If someone with a fear of flying takes a plane ride and the plane crashes, it is an (unfortunate) coincidence that the passenger's fear and the actual event, are <strong>the same</strong>. Contrast if the plane ride was advised by the person's psychologist for the purpose of curing the phobia through fear exposure. Then it's ironic that the event was supposed to reinforce that air travel is relatively safe, but <strong>the opposite</strong> happened; there was a plane crash. </p>
 
-          <h5>When to Use Coincidence:</h5>
+          <h5 id="when-to-use-coincidence">When to Use Coincidence:</h5>
           <p>As stated above, story creates meaning out of a series of events. Coincidence is the opposite; events or circumstances thrown together by pure chance. If your story is pure coincidence, there is no meaning to be derived. However, like irony, coincidence happens in real, so the artform must incorporate it sometimes for a degree of realism.</p>
           <p>If you are going to rely on coincidence to set up events, use it early, and build meaning out of it later. Don't use coincidences past the halfway mark of your story, and above all, don't end on a coincidence (this is called a ‘Deus Ex Machina').  The meaning in a story should expand and develop throughout the story, until you reach the end, where the meaning of everything becomes clear. If there is a big coincidence at the end, it detracts from the meaningfulness.</p>
           <p>As the story progresses, events should rely less and less on chance, and increasingly on character's actions and intentions.</p>
 
-          <h3>20.8.3 Purposes of Irony</h3>
+          <h3 id="20-8-3-purposes-of-irony">20.8.3 Purposes of Irony</h3>
           <p>Irony may serve to:</p>
 
           <ul className="bullets">
@@ -200,10 +200,10 @@ function WritersDevices() {
             <li>To suggest that something is more complicated than it outwardly looks;</li>
           </ul>
 
-          <h3>20.8.4 	Kinds of Irony</h3>
+          <h3 id="20-8-4-kinds-of-irony">20.8.4 	Kinds of Irony</h3>
           <p>There are multiple kinds of irony, namely:</p>
 
-          <h5>I. Verbal Irony:</h5>
+          <h5 id="i-verbal-irony">I. Verbal Irony:</h5>
           <p>This is irony that comes out in dialogue; a speaker's intention is the opposite of what they are saying. For example, when it's raining and someone says “Nice weather.” </p>
           <p>Arguably, it's also ‘verbal' irony when a waiter drops and breaks a plate, and the chef claps in applause (sarcastically).</p>
           <p>Here is a written example of verbal irony:</p>
@@ -215,11 +215,11 @@ function WritersDevices() {
             </p>
           </div>
 
-          <h5> II. Situational Irony</h5>
+          <h5 id="ii-situational-irony"> II. Situational Irony</h5>
           <p>This is where the result of a situation is the opposite of what you'd expect. For example, in O. Henry's <i>The Gift of the Magi</i>, a husband sells his watch to buy his wife a hair comb, while his wife sells her hair to buy her husband a watch chain.</p>
           <p>In the film <i>Ruthless People</i>, a woman is kidnapped but gives her basement prison a makeover; installing a spa, and while confined there, exercises and eats healthy, and loses weight. As a result, she is grateful to her kidnappers; so grateful in fact that when they tell her they're going to let her go because her husband won't pay the ransom, she promises to get it for them.</p>
 
-          <h5>III. Dramatic Irony</h5>
+          <h5 id="iii-dramatic-irony">III. Dramatic Irony</h5>
           <p>This is where the audience or reader knows a critical piece of information – unknown by a character – which dramatically alters their perception of a situation. This is basically situational irony, except the reader has knowledge which allows them to perceive the irony of the situation before it actually happens.</p>
           <p>For example, in Romeo and Juliet, we know Juliet's intention to fake her death, where Romeo – failing to get the message – does not. This creates tragic irony when Romeo mistakes her for actually being dead, and kills himself.</p>
           <p>As Robert McKee
@@ -254,34 +254,34 @@ function WritersDevices() {
           <p>The whole point of poetry is to generate creative connections through restricted verse. When you see awful poetry it's likely because the poet didn't apply constraints to their writing, they just wrote whatever came to mind.</p>
           <p>Some examples of constraints include:</p>
 
-          <h4>Mandated vocabulary:</h4>
+          <h4 id="mandated-vocabulary">Mandated vocabulary:</h4>
           <p>Avoid using a particular word/s or otherwise limits the word use in some way;</p>
 
-          <h4>Lipogram:</h4>
+          <h4 id="lipogram">Lipogram:</h4>
           <p>Avoid using a particular letter of the alphabet, particularly more common letters;</p>
-          <h4>Rhopalism:</h4>
+          <h4 id="rhopalism">Rhopalism:</h4>
           <p>A sentence in which in successive word is one letter longer;</p>
-          <h4>Abecedarius:</h4>
+          <h4 id="abecedarius">Abecedarius:</h4>
           <p>A kind of acrostic poem where successive lines begin with successive letters of the alphabet;</p>
-          <h4>Palindrome:</h4>
+          <h4 id="palindrome">Palindrome:</h4>
           <p>Using words and even full sentences which read the same backwards as forwards;</p>
-          <h4>Tautogram:</h4>
+          <h4 id="tautogram">Tautogram:</h4>
           <p>All the words in a sentence or phrase begin with the same letter;</p>
-          <h4>Pangram:</h4>
+          <h4 id="pangram">Pangram:</h4>
           <p>A sentence that contains every letter of the alphabet (e.g. “the quick brown fox jumps over the lazy dog”);</p>
-          <h4>Pilish:</h4>
+          <h4 id="pilish">Pilish:</h4>
           <p>The number of letters in each successive word is equal to the successive decimal places of pi, 3.14159265359...</p>
-          <h4>Repetition:</h4>
+          <h4 id="repetition">Repetition:</h4>
           <p>Finding ways to work the same word or phrase into a story, multiple times</p>
-          <h4>Aliteration:</h4>
+          <h4 id="aliteration">Aliteration:</h4>
           <p>Relying on a certain letter to start words;</p>
-          <h4>First letter acronyms:</h4>
+          <h4 id="first-letter-acronyms">First letter acronyms:</h4>
           <p>The first letter of each sentence in a paragraph/s must spell out a sentence;</p>
-          <h4>Concrete instead of abstract descriptions:</h4>
+          <h4 id="concrete-instead-of-abstract-descriptions">Concrete instead of abstract descriptions:</h4>
           <p>(e.g. ‘smile', but not ‘happy');</p>
-          <h4>Double entendres:</h4>
+          <h4 id="double-entendres">Double entendres:</h4>
           <p>Phrases that hold two simultaneous meanings, commonly with sexual undertones;</p>
-          <h4>Straining metaphors:</h4>
+          <h4 id="straining-metaphors">Straining metaphors:</h4>
           <p>Making the description of one thing sound like and evoke something entirely different.</p>
 
           <hr /> {/* ---------------------------------------------------------*/}
@@ -305,7 +305,7 @@ function WritersDevices() {
             <FootnoteRef number={8} text={`SOL STEIN,\nStein On Writing.`} />
             for application in romance scene/s. You aim to fill in the dialogue below which both conveys that the characters are in love, but are having a quarrel (without outright stating it). The more creatively you can suggest these pieces of information, the better. Try to work the dialogue into an imagined scene, setting or event. Here's a hint: the characters don't have to be talking directly at each other (could be making an observation or statement).</p>
 
-          <h5>Lovers' Quarrel in Ten Brief Exchanges:</h5>
+          <h5 id="lovers-quarrel-in-ten-brief-exchanges">Lovers' Quarrel in Ten Brief Exchanges:</h5>
           <div className="custom-box">
             <p className='indent-8 mb-2'>He:</p>
             <p className='indent-8 mb-2'>She:</p>
@@ -336,7 +336,7 @@ function WritersDevices() {
 
           <hr /> {/* ---------------------------------------------------------*/}
 
-          <h2 className="blog-write-what-you-love">20.16: Write What You Love</h2>
+          <h2 id="20-16-write-what-you-love" className="blog-write-what-you-love">20.16: Write What You Love</h2>
           <p>This is a tip from Stephen King; ask yourself, “Am I Having Fun?”
             <FootnoteRef number={9} text={`STEPHEN KING,\nChapter 1: Everything You Need To Know About Writing Successfully — in Ten Minutes, The Writer's Handbook 1988.`} />
             The answer needn't always be ‘yes.' But if it's never ‘yes,' then you have a problem. Go back to writing what you really enjoy.</p>
@@ -346,8 +346,10 @@ function WritersDevices() {
           <hr /> {/* ---------------------------------------------------------*/}
           <h1 id="post-wd-comments" className="text-base text-llBlue bg-bootstrapDark p-4">Leave a Comment</h1>
 
-          <CommentForm />
-          <CommentList />
+          <div data-pagefind-ignore className="contents">
+            <CommentForm />
+            <CommentList />
+          </div>
 
           {/* Back to Top Link */}
           <div className="mt-6 text-right">

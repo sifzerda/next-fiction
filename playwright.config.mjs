@@ -19,9 +19,9 @@ export default defineConfig({
   reporter: [['list'], ['html', { open: 'never' }]],
   use: { ...devices['Desktop Chrome'], baseURL: 'http://127.0.0.1:3100', trace: 'retain-on-failure', screenshot: 'only-on-failure' },
   webServer: {
-    command: 'npm run dev -- --hostname 127.0.0.1 --port 3100',
-    url: 'http://127.0.0.1:3100',
-    timeout: 180_000,
+    command: 'npm run build && npm run start -- --port 3100',
+    url: 'http://localhost:3100',
+    timeout: 600000,
     reuseExistingServer: false,
     env: { DATABASE_URL: integration ? database : 'postgresql://unused:unused@127.0.0.1:1/unused', JWT_SECRET: 'fiction-map-local-test-secret-not-for-production' },
   },

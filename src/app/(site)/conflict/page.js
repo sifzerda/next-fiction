@@ -64,13 +64,13 @@ function Conflict() {
             <FootnoteRef number={2} text={`ROBERT MCKEE,\nStory: Style, Structure, Substance, and the Principles of Screenwriting.`} />
             You can distinguish these by whether it involves individuals or entities:</p>
 
-          <h3>5.3.1 	Inner Conflicts</h3>
+          <h3 id="5-3-1-inner-conflicts">5.3.1 	Inner Conflicts</h3>
           <p>These involve the minds and selves of characters; struggles not articulated to or involving other characters. There is one individual involved: the character themselves, but there is no conflict between separate individuals.</p>
 
-          <h3>5.3.2 	Personal Conflicts</h3>
+          <h3 id="5-3-2-personal-conflicts">5.3.2 	Personal Conflicts</h3>
           <p>These are conflicts involving a second person, struggles involving friends, immediate family, lover, colleagues, etc. Involves at least two individuals: the character and another character. May involve more, but note every major participant must be a separate individual (i.e. stand for themselves and their own beliefs).</p>
 
-          <h3>5.3.3 	Extra-Personal Conflicts</h3>
+          <h3 id="5-3-3-extra-personal-conflicts">5.3.3 	Extra-Personal Conflicts</h3>
           <p>These are conflicts involving the character and a larger body, including families, organisations, societal groups, systems, governments, nations, races and species. There may be many people involved, however, they are not individuals but agents for an entity - they stand for/represent a larger belief or group.</p>
 
           <hr /> {/* ---------------------------------------------------------*/}
@@ -96,11 +96,11 @@ function Conflict() {
 
           <p>Ostensibly this scene is merely about a father telling his daughter what a term means. But it's got that everyone-at-the-table-goes-dead-silent quality because it goes to the critical conflict of the story; the exposure of the innocent children to the racial hatred of the town.</p>
 
-          <h3>5.4.1 	Conflict of Interest</h3>
+          <h3 id="5-4-1-conflict-of-interest">5.4.1 	Conflict of Interest</h3>
           <p>You tend to see conflict defined generally as where the protagonist faces an obstacle in pursuance of the plot goal. The classical manifestation of conflict is where the protagonist is opposed by the antagonist, which is resolved by a fight. But alternatively, a character may find themselves in conflict by a scenario where two opportunities are open to them; one consistent with their personal desires (e.g. sticking by the love interest), and the other consistent with their moral values (e.g. sticking by the best friend). There is no antagonist in this situation (though there will be antagonistic forces influencing the protagonist's choice), although the love interest or friend may subsequently become the antagonist, if they are spurned by the protagonist.</p>
           <p>In this sense we should conceive of conflict more broadly, not as an obstacle or force of antagonism, or fight, but as a zero sum game situation where the protagonist has multiple interests but must make a decision which will foreclose at least one of them. Applied in the classic sense, the protagonist may (1) oppose the villain; or (b) do nothing. The conflict is not necessarily the obstacle posed by the antagonist (or anything to do with the antagonist); it's that the protagonist must give something up. All conflict comes down to being in a situation where, by making a decision, you stand to lose something, and that makes the decision difficult.</p>
 
-          <h3>5.4.2 	Promise a Difficult Decision</h3>
+          <h3 id="5-4-2-promise-a-difficult-decision">5.4.2 	Promise a Difficult Decision</h3>
           <p>You don't need to write in a fight scene to make conflict. You may merely pose a zero-sum-game choice to the protagonist. The problem with doing that is you require the protagonist to choose; and once the choice is made, the conflict dissipates. The conflict is stronger before the protagonist makes the choice. So consider inserting conflict through subtext and promise, which may then eventually culminate and get resolved by a confrontation. And the purpose of this subtext and promise is to remind your reader that there will be a confrontation.</p>
           <p>The decision may play out in different ways. One, the protagonist may anguish over the inevitable decision long before it happens. An example of this is in The Jungle Book,
             <FootnoteRef number={4} text={`RUDYARD KIPLING,\nThe Jungle Book.`} />
@@ -115,49 +115,49 @@ function Conflict() {
             <FootnoteRef number={6} text={`ROBERT MEREDITH AND JOHN FITZGERALD,\nStructuring Your Novel: From Basic Idea to Finished Manuscript (Everyday Handbook).`} />
           </p>
 
-          <h3>5.5.1 	Conflict with Environment</h3>
+          <h3 id="5-5-1-conflict-with-environment">5.5.1 	Conflict with Environment</h3>
           <p>Step One: Place the protagonist in conflict with his own environment or the environment of others. There are different ways to do this:</p>
 
-           <h5>I. Changing the View</h5>
+           <h5 id="i-changing-the-view">I. Changing the View</h5>
           <p>A change within the environment that affects the protagonist can put the protagonist in conflict with the environment. This may be a physical (i.e. geographical) change, or it may be a psychological change (a character inherits the family home after his/her parents die). The environmental shift may be mundane or predictable, and something everyone goes through but the conflict comes from the new/different environment requiring a different set of behaviour or responsibilities or coping mechanisms from the character. For instance, a character who was dependent may need to learnt to be independent.</p>
 
-           <h5>II. Uprooting</h5>
+           <h5 id="ii-uprooting">II. Uprooting</h5>
           <p>Uprooting a protagonist from one environment and placing him in a strange environment can put him into conflict with the environment. A character finds themselves in a new environment inadvertently, unpredictably, or by accident, and with little to no preparation, and the new environment may be abnormal, for instance, shipwrecking on a deserted island. The conflict comes not only from the requirement for the character to drastically change their behaviour, as above, but also from the environment itself, which may pose novel and unusual obstacles, such as on a deserted island, the scarcity of drinking water, or shelter.</p>
 
-           <h5>III.	Environment vs Environment</h5>
+           <h5 id="iii-environment-vs-environment">III.	Environment vs Environment</h5>
           <p>Placing a protagonist in an environment that is in conflict with another environment puts the protagonist in conflict with the environment of others. An obvious example is a story set during wartime, but can apply anywhere groups of people are in organised conflict with each other. If the protagonist takes a side (even accidentally) it will default the other side to his antagonists.</p>
 
-           <h5>IV.	Things could be better</h5>
+           <h5 id="iv-things-could-be-better">IV.	Things could be better</h5>
           <p>Placing a protagonist in an environment he wants to change can put the protagonist in conflict with the environment. This is where the character doesn't like things about the environment he finds himself in -- it doesn't necessarily require an environment change. An example might be where a peasant protagonist lives in a poverty-stricken land, or a character lives under a despotic totalitarian regime.</p>
 
-           <h5>V.	Greener Grass</h5>
+           <h5 id="v-greener-grass">V.	Greener Grass</h5>
           <p>Giving a protagonist an environment to conquer puts the protagonist in conflict with the environment. This is where a protagonist envies something about a different environment, and tries to obtain it for himself. For instance, a poor protagonist who moves to a wealthier place in an attempt to make life better for himself. This is distinct from 'Things could be better' as the battle is not focused on protagonist's former home, but on the envied environment.</p>
 
-           <h5>VI.	I want more</h5>
+           <h5 id="vi-i-want-more">VI.	I want more</h5>
           <p>Placing a protagonist in an environment from which he wants to escape puts the protagonist in conflict with the environment. This is like 'Greener Grass' except the protagonist hasn't left home. There might not be anything wrong with an environment except incompatibility with the protagonist's character; it's boring, predictable, uninspiring, unenlightened, uncaring, etc.</p>
 
-           <h5>VII.	The outsider</h5>
+           <h5 id="vii-the-outsider">VII.	The outsider</h5>
           <p>Placing a protagonist in an environment in which he is not wanted puts the protagonist in conflict with the environment. The conflict here is not necessarily that the protagonit doesn't like his home, rather it's that he likes and wants to be liked and accepted as a part of it. The non-acceptance of the character may be due to his lack of having proved himself, or because of prejudices against him.</p>
 
-           <h5>VIII.	Fish out of water</h5>
+           <h5 id="viii-fish-out-of-water">VIII.	Fish out of water</h5>
           <p>Placing a protagonist in an environment for which he is unsuited by character puts the protagonist in conflict with the environment. The conflict comes from the environment being the kind of place where a certain type of person thrives or habituates, and the protagonist's contrast to that kind of person.</p>
 
-           <h5>IX.	Hired or Fired</h5>
+           <h5 id="ix-hired-or-fired">IX.	Hired or Fired</h5>
           <p>A change in the status quo of the protagonist within the environment can put the protagonist in conflict with the environment. The character might gain or lose status or esteem, bringing that character into conflict with those around him.</p>
 
-           <h5>X.	Change of Office</h5>
+           <h5 id="x-change-of-office">X.	Change of Office</h5>
           <p>A change in the status quo of an environment can put the protagonist in conflict with the environment. This is like 'Hired or Fired' but it's a group/s that changes status, not an individual. It may be that the government or ruling power changes hands, and it may be a group the protagonist himself is a member of, or not (as long as the group has an effect on the protagonist's life).</p>
 
-          <h3>5.5.2 	Applying the Conflict to the Protagonist</h3>
+          <h3 id="5-5-2-applying-the-conflict-to-the-protagonist">5.5.2 	Applying the Conflict to the Protagonist</h3>
           <p>Step Two: You must flesh out why it's the protagonist who acts in the face of the conflict and not another. To do this, give the protagonist a chief motivating force with a tangible objective.</p>
 
-           <h5>I.	Chief Motivating Force</h5>
+           <h5 id="i-chief-motivating-force">I.	Chief Motivating Force</h5>
           <p>When the conflict arises, the protagonist's reaction results in a determination to do something about it. Their planned action/s is the 'chief motivating force.'</p>
 
-           <h5>II.	Tangible Objective</h5>
+           <h5 id="ii-tangible-objective">II.	Tangible Objective</h5>
           <p>The objective is what the protagonist ultimately wants to get out of the chief motivating force. What is the force going to give them personally, selfishly? Here, 'tangible' means a condition or circumstance which can be realised in the mind. In other words, can the objective be converted into a mental picture, an actual concrete set of circumstances? If not, it is too abstract and needs to be specified.</p>
 
-           <h5>III.	Examples</h5>
+           <h5 id="iii-examples">III.	Examples</h5>
 
           <ol className="text-xs m-0 p-0 ml-3">
             <li>Chief Motivating Force: Escape prison; Tangible Objective: Get revenge on corrupt head of police force.</li>
@@ -165,12 +165,12 @@ function Conflict() {
             <li>Chief Motivating Force: Disprove existence of ghosts in a haunted house; Tangible Objective: Get over death of close relative. </li>
           </ol>
 
-          <h3>5.5.3 	Exaggerating the Protagonist's Reaction</h3>
+          <h3 id="5-5-3-exaggerating-the-protagonist-s-reaction">5.5.3 	Exaggerating the Protagonist's Reaction</h3>
           <p>Step Three: The conflict cannot be developed or sustained unless you exaggerate the protagonist's reaction to the stimulus of the environment.</p>
           <p>In real life, people can fail to respond to conflicts. Your protagonist cannot, because this would be boring. It's better to make the conflict particularly urgent or critical, rather than make the protagonist someone particularly susceptible to overreaction (readers may find the latter unconvincing or annoying).</p>
           <p>It's possible to do both; see Jack Torrence in The Shining or Eleanor Vance in The Haunting of Hill House. However, it is harder, as you should justify why the character is the way they are, to make them more relatable. People don't want to identify with a nervous wreck or someone on the brink of collapse, but they will identify with circumstances that would cause them to hypothetically behave in such a way (the difference between a character who is abusive, and a character who is abusive because their father was even more abusive).</p>
 
-          <h3>5.5.4 	Exaggerating the Conflict</h3>
+          <h3 id="5-5-4-exaggerating-the-conflict">5.5.4 	Exaggerating the Conflict</h3>
           <p>Step Four: Like you exaggerate the protagonist's reaction, you sustain the conflict by exaggerating it, as well.</p>
           <p>You can do this by making the conflict bigger in vertical or horizontal scope. Making it bigger in vertical scope means increasing the impact of a single conflict. In saying this, the protagonist should stand to gain or lose something of value upon the resolution of the conflict (whichever way it goes).</p>
           <p>Increasing horizontal scope means creating additional complications to face the protagonist on the road to addressing the conflict. The complications should not be random; they should arise from the protagonist's actions in addressing the conflict. i.e. one thing leads to another, or there is an antagonistic pushback or reaction to the protagonist's push.</p>
@@ -185,8 +185,10 @@ function Conflict() {
           <hr /> {/* ---------------------------------------------------------*/}
           <h1 id="post-conflict-comments" className="text-base text-llBlue bg-bootstrapDark p-4">Leave a Comment</h1>
 
-          <CommentForm />
-          <CommentList />
+          <div data-pagefind-ignore className="contents">
+            <CommentForm />
+            <CommentList />
+          </div>
 
           {/* ------------------------------------------------- end --------------------------------------------- */}
 
