@@ -2,7 +2,39 @@
 
 import { useSearchParams, useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
-import Fuse from "fuse.js";
+let indexPromise;
+let fusePromise;
+
+function loadIndex() {
+  if (!indexPromise) {
+    indexPromise = fetch("/searchIndex.json").then((response) => {
+      if (!response.ok) throw new Error(`Search index: ${response.status}`);
+      return response.json();
+    }).catch((error) => {
+      indexPromise = undefined;
+      throw error;
+    });
+  }
+  return indexPromise;
+}
+
+function loadFuse() {
+  if (!fusePromise) {
+    fusePromise = Promise.all([loadIndex(), import("fuse.js")]).then(([data, { default: Fuse }]) => new Fuse(data, {
+      keys: [{ name: "title", weight: 0.7 }, { name: "content", weight: 0.3 }],
+      threshold: 0.2,
+      distance: 100,
+      ignoreLocation: true,
+      includeMatches: true,
+      minMatchCharLength: 3,
+      useExtendedSearch: true,
+    })).catch((error) => {
+      fusePromise = undefined;
+      throw error;
+    });
+  }
+  return fusePromise;
+}
 import Link from "next/link";
 
 // Highlight matched substrings
@@ -57,8 +89,8 @@ function createSnippet(text, start, end, snippetLength = 100) {
       break;
     }
   }
-  const snippet = text.slice(snippetStart, snippetEnd).trim();
-  return { snippet, offset: snippetStart };
+  const raw = text.slice(snippetStart, snippetEnd);
+  return { snippet: raw.trim(), offset: snippetStart + raw.length - raw.trimStart().length };
 }
 
 export default function SearchResultsPage() {
@@ -66,39 +98,59 @@ export default function SearchResultsPage() {
   const router = useRouter();
   const query = searchParams.get("q") || "";
   const pageParam = parseInt(searchParams.get("page") || "1", 10);
-  const [currentPage, setCurrentPage] = useState(pageParam);
-  const [allResults, setAllResults] = useState([]);
+  const [search, setSearch] = useState(null);
   const resultsPerPage = 25;
+  const validQuery = query.trim().length >= 2;
+  const currentSearch = search?.query === query ? search : null;
+  const allResults = currentSearch?.results ?? [];
 
   useEffect(() => {
-    setCurrentPage(1); // reset page on new query
-    const params = new URLSearchParams(searchParams);
-    params.set("page", "1");
-    router.push(`?${params.toString()}`, { scroll: false });
+    if (!validQuery) return;
+    let active = true;
+    const isExact = query.startsWith('"') && query.endsWith('"');
+    const rawQuery = isExact ? query.slice(1, -1).trim() : query.trim().toLowerCase();
 
-    if (!query.trim() || query.trim().length < 2) {
-      setAllResults([]);
-      return;
-    }
+    async function runSearch() {
+      if (!rawQuery) {
+        if (active) setSearch({ query, results: [] });
+        return;
+      }
+      const data = await loadIndex();
+      if (!active) return;
+      let filtered = [];
 
-    fetch("/searchIndex.json")
-      .then((res) => res.json())
-      .then((data) => {
-        const isExact = query.startsWith('"') && query.endsWith('"');
-        const rawQuery = isExact ? query.slice(1, -1).trim() : query.trim().toLowerCase();
+      if (isExact) {
+        data.forEach((item) => {
+          const contentMatches = findIndices(item.content || "", rawQuery);
+          contentMatches.forEach((match) => {
+            const [start, end] = match.indices[0];
+            const { snippet, offset } = createSnippet(item.content || "", start, end, 100);
+            filtered.push({
+              ...item,
+              content: snippet,
+              matches: [{ key: "content", indices: [[start - offset, end - offset]] }],
+            });
+          });
 
-        if (!rawQuery) {
-          setAllResults([]);
-          return;
-        }
+          if (item.title?.toLowerCase().includes(rawQuery.toLowerCase())) {
+            const titleMatches = findIndices(item.title, rawQuery);
+            titleMatches.forEach((tm) => {
+              filtered.push({
+                ...item,
+                content: "",
+                matches: [{ key: "title", indices: tm.indices }],
+              });
+            });
+          }
+        });
+      } else {
+        const fuse = await loadFuse();
+        if (!active) return;
 
-        let filtered = [];
-
-        if (isExact) {
-          data.forEach((item) => {
-            const contentMatches = findIndices(item.content || "", rawQuery);
-            contentMatches.forEach((match) => {
-              const [start, end] = match.indices[0];
+        fuse.search(`'${rawQuery}`).forEach(({ item, matches }) => {
+          const contentMatches = matches?.filter((m) => m.key === "content") || [];
+          contentMatches.forEach(({ indices }) => {
+            indices.forEach(([start, end]) => {
               const { snippet, offset } = createSnippet(item.content || "", start, end, 100);
               filtered.push({
                 ...item,
@@ -106,66 +158,35 @@ export default function SearchResultsPage() {
                 matches: [{ key: "content", indices: [[start - offset, end - offset]] }],
               });
             });
-
-            if (item.title?.toLowerCase().includes(rawQuery)) {
-              const titleMatches = findIndices(item.title, rawQuery);
-              titleMatches.forEach((tm) => {
-                filtered.push({
-                  ...item,
-                  content: "",
-                  matches: [{ key: "title", indices: tm.indices }],
-                });
-              });
-            }
-          });
-        } else {
-          const fuse = new Fuse(data, {
-            keys: [
-              { name: "title", weight: 0.7 },
-              { name: "content", weight: 0.3 },
-            ],
-            threshold: 0.2,
-            distance: 100,
-            ignoreLocation: true,
-            includeMatches: true,
-            minMatchCharLength: 3,
-            useExtendedSearch: true,
           });
 
-          fuse.search(`'${rawQuery}`).forEach(({ item, matches }) => {
-            const contentMatches = matches?.filter((m) => m.key === "content") || [];
-            contentMatches.forEach(({ indices }) => {
-              indices.forEach(([start, end]) => {
-                const { snippet, offset } = createSnippet(item.content || "", start, end, 100);
-                filtered.push({
-                  ...item,
-                  content: snippet,
-                  matches: [{ key: "content", indices: [[start - offset, end - offset]] }],
-                });
-              });
+          const titleMatches = matches?.filter((m) => m.key === "title") || [];
+          titleMatches.forEach((titleMatch) => {
+            filtered.push({
+              ...item,
+              content: "",
+              matches: [titleMatch],
             });
-
-            const titleMatches = matches?.filter((m) => m.key === "title") || [];
-            titleMatches.forEach((titleMatch) => {
-              filtered.push({
-                ...item,
-                content: "",
-                matches: [titleMatch],
-              });
-            });
-
-            if (!matches || (contentMatches.length === 0 && titleMatches.length === 0)) {
-              filtered.push(item);
-            }
           });
-        }
 
-        setAllResults(filtered);
-      });
-  }, [query]);
+          if (!matches || (contentMatches.length === 0 && titleMatches.length === 0)) {
+            filtered.push(item);
+          }
+        });
+      }
+
+      if (active) setSearch({ query, results: filtered });
+    }
+
+    runSearch().catch(() => {
+      if (active) setSearch({ query, error: true, results: [] });
+    });
+    return () => { active = false; };
+  }, [query, validQuery]);
 
   const totalResults = allResults.length;
   const totalPages = Math.ceil(totalResults / resultsPerPage);
+  const currentPage = Math.min(Math.max(pageParam || 1, 1), Math.max(totalPages, 1));
   const paginatedResults = allResults.slice(
     (currentPage - 1) * resultsPerPage,
     currentPage * resultsPerPage
@@ -175,7 +196,6 @@ export default function SearchResultsPage() {
     const params = new URLSearchParams(searchParams);
     params.set("page", newPage.toString());
     router.push(`?${params.toString()}`, { scroll: false });
-    setCurrentPage(newPage);
   }
 
   return (
@@ -187,6 +207,10 @@ export default function SearchResultsPage() {
         </h1>
         {query.trim().length < 2 ? (
           <p className="text-sm italic text-center">Please enter a longer search query.</p>
+        ) : !currentSearch ? (
+          <p className="text-sm italic text-center">Searching...</p>
+        ) : currentSearch.error ? (
+          <p className="text-sm italic text-center">Unable to load search results. Please refresh and try again.</p>
         ) : totalResults === 0 ? (
           <p className="text-sm italic text-center">No results found for "{query}".</p>
         ) : (
