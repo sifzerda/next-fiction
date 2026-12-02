@@ -211,3 +211,30 @@ SEARCH:
     there's an example missing in the next words, about tax department see "However, this rule is not always followed in real life. For instance, "
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+1. Current application
+Technology	Current implementation
+Framework	Next.js 16.1.7
+React	19.2.4
+Styling	Tailwind CSS 4
+Database	PostgreSQL
+ORM	Prisma 7.5
+Authentication	JWT, JOSE and bcrypt
+State management	Zustand
+Search	Fuse.js
+Search index generation	Puppeteer
+Calendar	React Big Calendar
+Drag and drop	React DnD
+Page routes	29

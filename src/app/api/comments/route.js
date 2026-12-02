@@ -36,7 +36,7 @@ export async function GET(req) {
 
     const comments = await prisma.comment.findMany({
       where: page ? { page } : {},
-      include: { user: true },
+      include: { user: { select: { username: true } } },
       orderBy: { createdAt: 'desc' },
     });
 
