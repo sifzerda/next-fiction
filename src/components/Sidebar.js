@@ -52,9 +52,8 @@ function Sidebar() {
           <span className="grow h-px bg-yellow"></span>
         </h2>
 
-        {/* custom tailwind scrollbar */}
         <div
-          className="flex-1 overflow-y-auto pr-1 px-4 pb-4 scrollbar-thin scrollbar-thumb-yellow scrollbar-track-bootstrapDark">
+          className="flex-1 overflow-y-auto pr-1 px-4 pb-4 sidebar-scrollbar">
           <ul className="flex flex-col items-center gap-0 sm:items-start sm:mt-0">
             {links.map(({ href, label }) => (
               <li key={href} className="w-full">

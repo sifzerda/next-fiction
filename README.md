@@ -72,10 +72,9 @@ User authentication with JWTs allow users to create an account, which stores use
 - Tailwind
 - Prisma: queries on users and comments
 - Postgres, Vercel neon database: stores user accounts and comments
-- Zustand: store dynamically managing footnote assignment
 - Fuse: index site content to enable sitewide keyword search
 - Puppeteer: scrapes text content for indexing
-- tailwind-scrollbar: customized sidebar scrollbar
+- Native CSS: customized sidebar scrollbar
 - Open Library Covers API (for book reviews page)
 
     Authentication - Auth.js - Login with Google, GitHub, email, etc.
