@@ -1,24 +1,15 @@
 import bcrypt from 'bcrypt';
-import { NextResponse } from 'next/server';
 import { prisma } from '../../../../lib/prisma.config';
 import { signJWT } from '../../../../lib/auth';
 
-function jsonResponse(body, status = 200) {
-  return new Response(JSON.stringify(body), {
-    status,
-    headers: {
-      'Content-Type': 'application/json',
-      'X-Content-Type-Options': 'nosniff',
-    },
-  });
-}
+import { jsonResponse, readBody } from '../../../../lib/apiResponse';
 
 export async function POST(req) {
   try {
-    const { email, password, username } = await req.json();
+    const { email, password, username } = await readBody(req);
 
-    if (!email || !password || !username) {
-      return jsonResponse({ error: 'Email and password are required' }, 400);
+    if (typeof email !== 'string' || !email.trim() || typeof password !== 'string' || !password || typeof username !== 'string' || !username.trim()) {
+      return jsonResponse({ error: 'Email, password and username are required' }, 400);
     }
 
     if (!/\S+@\S+\.\S+/.test(email)) {
@@ -29,15 +20,13 @@ export async function POST(req) {
       return jsonResponse({ error: 'Password must be at least 8 characters' }, 400);
     }
 
-    const existingUsername = await prisma.user.findUnique({ where: { username } });
-    if (existingUsername) {
-      return NextResponse.json({ error: 'Username already taken' }, { status: 400 });
+    if (Buffer.byteLength(password, 'utf8') > 72) {
+      return jsonResponse({ error: 'Password must not exceed 72 UTF-8 bytes' }, 400);
     }
 
-    const existingUser = await prisma.user.findUnique({ where: { email } });
-    if (existingUser) {
-      return jsonResponse({ error: 'User already exists' }, 400);
-    }
+    const existing = await prisma.user.findMany({ where: { OR: [{ username }, { email }] }, select: { username: true, email: true } });
+    if (existing.some((user) => user.username === username)) return jsonResponse({ error: 'Username already taken' }, 400);
+    if (existing.length) return jsonResponse({ error: 'User already exists' }, 400);
 
     const hashedPassword = await bcrypt.hash(password, 10);
 
@@ -47,6 +36,7 @@ export async function POST(req) {
         password: hashedPassword,
         username,
       },
+      select: { id: true, email: true, username: true },
     });
 
     // Automatically sign a token after successful signup
@@ -54,6 +44,7 @@ export async function POST(req) {
 
     return jsonResponse({ message: 'User created successfully', token }, 201);
   } catch (error) {
+    if (error?.code === 'P2002') return jsonResponse({ error: 'Username or email already taken' }, 400);
     console.error('Signup error:', error);
     return jsonResponse({ error: 'Internal server error' }, 500);
   }
