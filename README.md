@@ -53,34 +53,16 @@ User authentication with JWTs allow users to create an account, which stores use
 
 # Tech <a name="tech"></a>
 
-- Next.js: SPA with app router
-- Tailwind
-- Prisma: queries on users and comments
-- Postgres, Vercel neon database: stores user accounts and comments
+- Next.js Framework: SPA with app router
+- Tailwind CSS 4
+- Prisma 7.5 ORM 
+- Postgres DB
+- Authentication: JWT, JOSE and bcrypt
 - Fuse: index site content to enable sitewide keyword search
-- Puppeteer: scrapes text content for indexing
+- Puppeteer: scrapes text content for indexing, index generation
 - Native CSS: customized sidebar scrollbar
 - Open Library Covers API (for book reviews page)
 - Playwright: in-browsertesting
-
-    Authentication - Auth.js - Login with Google, GitHub, email, etc.
-disqus
-pagefind
-remark/rehype ecosystem
-
-Optional enhancements
-
-I'd also consider:
-
-Shiki for beautiful syntax highlighting if you include writing examples.
-KaTeX only if you'll have any formal notation (probably unnecessary for fiction writing).
-Framer Motion for subtle UI animations.
-Vercel Analytics (or Plausible) to see which topics are most read.
-Image optimization built into Next.js for diagrams or illustrations.
-
-Pagefind for fast full-text search
-
-remark/rehype plugins
 
 ## Footnotes and Tooltips
 
@@ -132,6 +114,8 @@ Distributed under the MIT License. See LICENSE.txt for more information.
 # Project Status <a name="project-status"></a>
 
 This project is substantially complete, with minor formalization and addition of content that still needs to be done throughout site.
+
+- Pagefind for fast full-text search
 
 # Testing <a name="testing"></a>
 
@@ -216,31 +200,5 @@ SEARCH:
 
     there's an example missing in the next words, about tax department see "However, this rule is not always followed in real life. For instance, "
 
+ 
 
-
-
-
-
-
-
-PB3793437
-
-
-
-
-
-
-1. Current application
-Technology	Current implementation
-Framework	Next.js 16.1.7
-React	19.2.4
-Styling	Tailwind CSS 4
-Database	PostgreSQL
-ORM	Prisma 7.5
-Authentication	JWT, JOSE and bcrypt
-State management	Zustand
-Search	Fuse.js
-Search index generation	Puppeteer
-Calendar	React Big Calendar
-Drag and drop	React DnD
-Page routes	29
