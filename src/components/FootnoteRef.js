@@ -1,53 +1,46 @@
 // src/components/FootnoteRef.js
 "use client";
 
-import React, { useState, useRef, useEffect } from "react";
+import { useState } from "react";
 
 function FootnoteRef({ number, text }) {
-  const citationRef = useRef(null);
   const [hovered, setHovered] = useState(false);
   const [locked, setLocked] = useState(false);
   const [positionLeft, setPositionLeft] = useState(false);
+  const visible = hovered || locked;
 
-  useEffect(() => {
-    if ((hovered || locked) && citationRef.current) {
-      const rect = citationRef.current.getBoundingClientRect();
-      const tooltipWidth = 220;
-      const spaceRight = window.innerWidth - rect.right;
-      setPositionLeft(spaceRight < tooltipWidth);
-    }
-  }, [hovered, locked]);
+  const updatePosition = (event) => {
+    const { right } = event.currentTarget.getBoundingClientRect();
+    setPositionLeft(window.innerWidth - right < 220);
+  };
 
-  const handleClick = () => {
+  const handleClick = (event) => {
+    if (!locked) updatePosition(event);
     setLocked(prev => !prev);
   };
 
-  const handleMouseEnter = () => {
-    if (!locked) setHovered(true);
-  };
-
-  const handleMouseLeave = () => {
-    if (!locked) setHovered(false);
+  const handleMouseEnter = (event) => {
+    if (!locked) updatePosition(event);
+    setHovered(true);
   };
 
   return (
     <span
-      ref={citationRef}
       className="relative cursor-pointer inline-block"
       onClick={handleClick}
       onMouseEnter={handleMouseEnter}
-      onMouseLeave={handleMouseLeave}
+      onMouseLeave={() => setHovered(false)}
     >
       <sup
         className={`
           text-xs align-super transition-colors duration-200 select-none
-          ${hovered || locked ? 'text-black' : 'text-midBlue'}
+          ${visible ? 'text-black' : 'text-midBlue'}
         `}
       >
         {number}
       </sup>
 
-      {(hovered || locked) && (
+      {visible && (
 <span
   className={`
     absolute top-1/2 -translate-y-1/2 
