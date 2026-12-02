@@ -1,5 +1,4 @@
 // src/app/editing.js
-"use client";
 import Layout from '../../components/Layout';
 import CommentForm from '../../components/CommentForm';
 import CommentList from '../../components/CommentList';
@@ -69,7 +68,7 @@ function Editing() {
 
           <h5>22.1.3. 'Had' as past tense:</h5>
           <p>Sol Stein suggests removing all past tense ‘hads'.
-            <FootnoteRef text={`SOL STEIN,\nOn Writing.`} />
+            <FootnoteRef number={1} text={`SOL STEIN,\nOn Writing.`} />
             Note there are three uses of ‘had': </p>
 
           <ul className="bullets">
@@ -140,7 +139,7 @@ function Editing() {
           <h5>22.1.11. Bridges:</h5> 
           <p>Includes compound prepositions and conjunctions – these are sentences which transition from one idea to the next, e.g. ‘…and, for that matter,' ‘More to the point…' ‘In the nature of' ‘For the most part.' Either split into separate sentences, or replace:</p>
           <p>Robert Flesch lists these along with their replacements:
-            <FootnoteRef text={`ROBERT FLESCH,\nThe Art of Plain Talk.`} /></p>
+            <FootnoteRef number={2} text={`ROBERT FLESCH,\nThe Art of Plain Talk.`} /></p>
           
           <ul className="bullets">
             <li>Along the lines of = like;</li>
@@ -220,7 +219,7 @@ function Editing() {
 
           <h2 id="post-right-branching-sentences">22.4: Right-Branching Sentences</h2>
           <p>Roy Peter Clark
-            <FootnoteRef text={`ROY PETER CLARK,\nWriting Tools: 50 Essential Strategies for Every Writer.`} />
+            <FootnoteRef number={3} text={`ROY PETER CLARK,\nWriting Tools: 50 Essential Strategies for Every Writer.`} />
             says <i>“The next time you struggle with a sentence, see if you can rewrite it by placing subject and verb at the beginning,”</i> and letting subordinate elements ‘branch to the right.' </p>
 
           <p>You normally see this kind of writing in journalism, e.g.</p>
@@ -254,7 +253,7 @@ function Editing() {
           <p>Roy Clark coined the useful concept ‘word territory'. It basically means giving important words their own space. Don't repeat key words unless the emphasis is necessary. For instance, </p>
           <div className="quote-box">
             <p><i>“Long sentences create a flow that carries the reader down a stream of understanding, creating an effect that Don Fry calls "steady advance."</i>
-              <FootnoteRef text={`ROY PETER CLARK,\nWriting Tools: 50 Essential Strategies for Every Writer.`} /></p>
+              <FootnoteRef number={4} text={`ROY PETER CLARK,\nWriting Tools: 50 Essential Strategies for Every Writer.`} /></p>
           </div>
           {/* ------------------------------------------------- Comment Form footnotes --------------------------------------------- */}
 

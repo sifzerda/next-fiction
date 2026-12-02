@@ -1,5 +1,4 @@
 // src/app/theNextWords.js
-"use client";
 import Link from "next/link";
 import Layout from '../../components/Layout';
 import CommentForm from '../../components/CommentForm';
@@ -97,7 +96,7 @@ function TheNextWords() {
           <ul className="bullets">
             <li>E.g. ‘Nothing happened on Wednesday, or Thursday,' or ‘Nothing especially worthy of mention occurred during that day' </li>
             <li>Cruise is relatively uneventful.
-              <FootnoteRef text={`SARAH LOTZ,\nDay Four.`} />
+              <FootnoteRef number={1} text={`SARAH LOTZ,\nDay Four.`} />
             </li>
             <li>If left undescribed, readers already assume periods of time are spent the usual way. You don't have to anxiously assure your reader that
               ‘Wednesday' and ‘Thursday' didn't mysteriously disappear off the calendar.</li>
@@ -114,7 +113,7 @@ function TheNextWords() {
 
           <h5>[4] The ‘Transport Scene'</h5>
           <p>Where “characters are shown travelling to the place where something of interest finally occurs.”
-            <FootnoteRef text={`HOWARD MITTELMARK and SANDRA NEWMAN,\nHow NOT to Write a Novel.`} />
+            <FootnoteRef number={2} text={`HOWARD MITTELMARK and SANDRA NEWMAN,\nHow NOT to Write a Novel.`} />
           </p>
           <ul className="bullets">
             <li>Transport or travelling scenes should only be included if something interesting and plot-relevant actually happens during the travel. </li>
@@ -128,7 +127,7 @@ function TheNextWords() {
               (fiction twice removed, because your story is fiction) but if you must have a dream sequence, it must say something other than the pure content
               of the dream, e.g. something about your character or the plot;</li>
             <li>The line becomes blurred where plot is contained in fictional media the protagonist consumes (a la a meta story);
-              <FootnoteRef text={<>Examples include 'The Neverending Story', MICHAEL ENDE, and <em>Nocturnal Animals</em>, and, possibly the
+              <FootnoteRef number={3} text={<>Examples include 'The Neverending Story', MICHAEL ENDE, and <em>Nocturnal Animals</em>, and, possibly the
                 earliest known example, <em>Scheherazade</em> from <em>One Thousand and One Nights</em>, ANONYMOUS</>} />  it's possible but difficult to pull this off;
               the story-in-story must affect the real world protagonist in a plot; you should also care more about the protagonist than the characters in the story-in-story;
             </li>
@@ -178,7 +177,7 @@ function TheNextWords() {
           <h5>[11] Me Write Pretty One Day</h5>
           <p>Stay away from everything that is fancy or pretty or grandiloquent: "Illumination is required to be extinguished in this premises at the conclusion of business."
             When you really mean: "Storelights must be put out at the end of the day."
-            <FootnoteRef text={`WILLIAM SLOANE,\nThe Craft of Writing.`} /></p>
+            <FootnoteRef number={4} text={`WILLIAM SLOANE,\nThe Craft of Writing.`} /></p>
 
           <h3>18.1.4 	Never use Hyperbole</h3>
 
@@ -246,7 +245,7 @@ function TheNextWords() {
               till you feel you are sewed inside a wool mattress that is being slowly shaken up, and you are turning to wool along with the rest of the woolliness.</p>
             <br></br>
             <p><i>It's awful. And it's childish. It really is childish, after a certain age, to be absorbedly self-conscious.</i></p>
-            <p><i>— D. H. LAWRENCE</i><FootnoteRef text="Surgery for the Novel — or a Bomb” (1923), D. H. Lawrence." />
+            <p><i>— D. H. LAWRENCE</i><FootnoteRef number={5} text="Surgery for the Novel — or a Bomb” (1923), D. H. Lawrence." />
             </p>
           </div>
 
@@ -290,12 +289,12 @@ function TheNextWords() {
               I checked that the door was shut tight and that it had no lock, and after a brief hesitation I dragged some of the heaviest boxes to the doorway.
               Having built this temporary barricade, I freed myself from my clanking armor in three quick movements. A narrow looking-glass, built into the locker door,
               reflected part of the room, and out of the corner of my eye I caught sight of something moving. I jumped, but it was only my own reflection.  </i>
-              <FootnoteRef text={`STANISLAW LEM,\nSolaris.`} /></p>
+              <FootnoteRef number={6} text={`STANISLAW LEM,\nSolaris.`} /></p>
           </div>
           <p>There are arguments that a claustrophobic ‘I-obsessed' style promotes the themes, or is ironic, but the practical reality is,
             it makes the reading less enjoyable. Surely there is another way to convey the themes that is less tedious.</p>
           <p>Here's an egregious example:
-            <FootnoteRef text={`SARAH BAILEY,\nThe Dark Lake.`} />
+            <FootnoteRef number={7} text={`SARAH BAILEY,\nThe Dark Lake.`} />
           </p>
 
           <div className="quote-box">
@@ -341,7 +340,7 @@ function TheNextWords() {
             The interior, emotional reaction should come later, when the main character has the time to think,
             and is not standing right in front of an object of interest. </p>
           <p>Compare the above with this excerpt:
-            <FootnoteRef text={`MICHAEL CRICHTON,\nSphere.`} />
+            <FootnoteRef number={8} text={`MICHAEL CRICHTON,\nSphere.`} />
           </p>
 
           <div className="quote-box">
@@ -382,7 +381,7 @@ function TheNextWords() {
                 to get a better view repented their curiosity and turned away their faces. Witness Harker went to the open window and leaned out across the sill,
                 faint and sick. Dropping the handkerchief upon the dead man's neck the coroner stepped to an angle of the room and from a pile of clothing produced
                 one garment after another, each of which he held up a moment for inspection. All were torn, and stiff with blood.  </i>
-              <FootnoteRef text={`AMBROSE BIERCE,\nThat Damned Thing.`} /></p>
+              <FootnoteRef number={9} text={`AMBROSE BIERCE,\nThat Damned Thing.`} /></p>
           </div>
 
           <p>Obviously you don't have to write your autopsy scene exactly like that, but it's an example of what information is important
@@ -417,7 +416,7 @@ function TheNextWords() {
           <div className="quote-box">
             <p> "Experiencing a work of fiction through one of its characters is the all-absorbing, self-obliterating joy of reading. It is the core
               of the child's experience. Who has never been Alice in Wonderland, or Winnie the Pooh, or Jim Hawkins in the apple barrel on his way to Treasure Island?"
-              <FootnoteRef text={`WILLIAM SLOANE,\nThe Craft of Writing.`} /></p>
+              <FootnoteRef number={10} text={`WILLIAM SLOANE,\nThe Craft of Writing.`} /></p>
             <p><i>— William Sloane.</i></p>
           </div>
 
@@ -432,7 +431,7 @@ function TheNextWords() {
                 Out there somewhere too is a village of about a thousand people, on an island covering some tens of hectares. The reclusive island inhabitants
                 say they will fight to the death, should invaders get far. No outsider has got deeper in than one kilometre.
               </i>
-              <FootnoteRef text={`FRED PEARCE,\nThe Landgrabbers (non-fiction).`} />
+              <FootnoteRef number={11} text={`FRED PEARCE,\nThe Landgrabbers (non-fiction).`} />
             </p>
             <p><i>I will be the first.</i></p>
           </div>
@@ -474,7 +473,7 @@ function TheNextWords() {
           <h3>18.1.7 	Negative Description</h3>
           <p>Description should be <u>positive</u>: it tells you what something is like, or how it is, or what happened, i.e. it describes what is actually there.
             David Carroll
-            <FootnoteRef text={`DAVID CARROLL,\nA Manual of Writer's Tricks.`} /> says, <i>"our psyches prefer affirmation to disaffirmation.
+            <FootnoteRef number={12} text={`DAVID CARROLL,\nA Manual of Writer's Tricks.`} /> says, <i>"our psyches prefer affirmation to disaffirmation.
               They prefer to learn what did happen, not what didn't." </i><a href="#f9"><sup>9</sup></a></p>
 
           <p>But note, description can also be negative: describing something by telling you what it is <i>not</i> like, or how it <i>isn't,</i> or what
@@ -485,7 +484,7 @@ function TheNextWords() {
           <h4>Example:</h4>
           <div className="quote-box">
             <p className='italic'>This is the way the world ends. Not with a bang but a whimper.
-              <FootnoteRef text={`T. S. ELLIOT,\nThe Hollow.`} />
+              <FootnoteRef number={13} text={`T. S. ELLIOT,\nThe Hollow.`} />
             </p>
           </div>
 
@@ -497,7 +496,7 @@ function TheNextWords() {
           <div className="quote-box">
             <p className='italic'>I must confess I hadn't done any fitness training, I was playing shit and we were 3–0 down and playing third from bottom–we are bottom.
               There was no singing from the crowd, just a bark from a random stray dog.
-              <FootnoteRef text={`NICK EDWARDS,\nIn Stitches: The Highs and Lows of Life as an A & E Doctor.`} /></p>
+              <FootnoteRef number={14} text={`NICK EDWARDS,\nIn Stitches: The Highs and Lows of Life as an A & E Doctor.`} /></p>
           </div>
 
           <p>The negative description here (‘There was no singing…') works to add humour. </p>
@@ -507,7 +506,7 @@ function TheNextWords() {
           <div className="quote-box">
             <p className='italic'>For a minute he thought it was an optical illusion, because <i>instead of being thrown back onto the street </i>
               the woman melted into the wooden curlicues...
-              <FootnoteRef text={`THOMAS OLDE HEUVELT,\nHEX.`} /> </p>
+              <FootnoteRef number={15} text={`THOMAS OLDE HEUVELT,\nHEX.`} /> </p>
           </div>
 
           <p>Here, the woman is hit by a big organ on wheels. The example is so bizarre there is no normal precedent for this situation
@@ -518,7 +517,7 @@ function TheNextWords() {
           <h4>Example of Bad Negative Description #2: </h4>
           <div className="quote-box">
             <p className='italic'>Although there wasn't a bump to be heard or a trickle of blood to be seen when Katherine was struck...
-              <FootnoteRef text={`THOMAS OLDE HEUVELT,\nHEX.`} /> </p>
+              <FootnoteRef number={16} text={`THOMAS OLDE HEUVELT,\nHEX.`} /> </p>
           </div>
 
           <p>Here, two separate instances of negative description are used in the same sentence – this is too many (if even one is necessary). Don't try to engage
@@ -535,7 +534,7 @@ function TheNextWords() {
             The woman just seemed to melt into the wooden curlicues. </i> </p>
 
           <p>Likewise, David Carroll
-            <FootnoteRef text={`DAVID CARROLL,\nA Manual of Writer's Tricks..`} />
+            <FootnoteRef number={17} text={`DAVID CARROLL,\nA Manual of Writer's Tricks..`} />
             advises you change negative phrasing to its positive equivalent, and provides some examples:</p>
 
           <ol>
@@ -557,7 +556,7 @@ function TheNextWords() {
               sufficient background and motivation for their actions, and then by making sure coincidence doesn&apos;t rule the day, you&apos;ll be well
               along on the way to better story logic.”</p>
             <p><i>— Jack Bickham </i>
-              <FootnoteRef text={`JACK BICKHAM,\nThe 38 Most Common Fiction Writing Mistakes (And How To Avoid Them).`} />
+              <FootnoteRef number={18} text={`JACK BICKHAM,\nThe 38 Most Common Fiction Writing Mistakes (And How To Avoid Them).`} />
             </p>
           </div>
 
@@ -592,7 +591,7 @@ function TheNextWords() {
               <i>Worse than that, upon leaving it I found a red-brown leech clinging to my right ankle. It wasn't large and I was able to scrape it off with a stone,
                 but it left me with a little round bite that oozed blood, and a feeling of-how shall I put it?-physical helplessness. I felt that the woods had somehow
                 become hostile to me and, more important, would forever remain hostile. Something had passed.
-                <FootnoteRef text={`T. E. D. KLEIN,\nThe Events At Poroth Farm.`} /></i></p>
+                <FootnoteRef number={19} text={`T. E. D. KLEIN,\nThe Events At Poroth Farm.`} /></i></p>
           </div>
 
           <p>This is an epistolatory in-story diary entry. Needless to say, real diary entries sound nothing like this, which takes you out of the story.
@@ -614,7 +613,7 @@ function TheNextWords() {
           <h3>18.1.10 	Clichés</h3>
           <p>Avoid ALL clichés. Avoid them even in dialogue, even if you think the character would say it in real life. Your story is not real life, and your
             character is not a real person.
-            <FootnoteRef text={`WILLIAM SLOANE,\nThe Craft of Writing.`} /></p>
+            <FootnoteRef number={20} text={`WILLIAM SLOANE,\nThe Craft of Writing.`} /></p>
           <p>As a general rule, if it sounds cliché, it probably is. If you wrote it on ‘autopilot' it's probably a cliché. Clichés cannot be
             exhaustively list clichés; they are constantly coming into existence, therefore, watch out for less obvious clichés -- William Sloane  names a few, such as: </p>
 
@@ -635,7 +634,7 @@ function TheNextWords() {
           <p>Ben Yagoda says that many clichés modernly derive from advertising and PR catchphrases, like ‘new and improved' and
             ‘the secret to [brand]...' ‘reinvent' ‘new strategy' and ‘it changed my life.' He provides a list of words and phrases
             to avoid which he identifies as – if not already clichés – quickly heading that way:
-            <FootnoteRef text={`BEN YAGODA,\nHow to Not Write Bad.`} />
+            <FootnoteRef number={21} text={`BEN YAGODA,\nHow to Not Write Bad.`} />
           </p>
 
           <ul className="bullets">
@@ -744,11 +743,11 @@ function TheNextWords() {
           <h3>18.1.11 	Prologues and Epilogues</h3>
           <p>Don't write prologues or epilogues. Prologues infringe the ‘start as late as possible' rule and are too often abused as means of setting up your story.
             Similarly, Epilogues are abused as a way to cram a bunch of last-minute shit in after the story has ended – just end your story and keep the reader wondering.
-            <FootnoteRef text={`LES EDGERTON,\nHooked: Write Fiction That Grabs Readers at Page One & Never Lets Them Go.`} /></p>
+            <FootnoteRef number={22} text={`LES EDGERTON,\nHooked: Write Fiction That Grabs Readers at Page One & Never Lets Them Go.`} /></p>
 
           <h3>18.1.12 	Expletives</h3>
           <p>Hart
-            <FootnoteRef text={`JACK HART,\nStorycraft: Complete Guide to Writing Narrative Nonfiction.`} />
+            <FootnoteRef number={23} text={`JACK HART,\nStorycraft: Complete Guide to Writing Narrative Nonfiction.`} />
             advises to avoid 'expletives' where possible. This doesn't refer to swear words (which also should be avoided) but refer to words which don't
             add any meaning to a sentence, and include "there was," "it is," "it was," etc. Too many slow down your writing.</p>
 
@@ -808,16 +807,16 @@ function TheNextWords() {
               punctuation is your best means of conveying to the reader how you mean your writing to be read, how you mean for it to sound. A comma sounds different
               than a semicolon; parentheses make a different noise than dashes.” </p>
             <p><i>— Benjamin Dreyer. </i>
-              <FootnoteRef text={`BENJAMIN DREYER,\nDreyer's English.`} />
+              <FootnoteRef number={24} text={`BENJAMIN DREYER,\nDreyer's English.`} />
             </p>
           </div>
 
           <p>Punctuation is a set of rules denoting where to pause or provide emphasise to text. Burnett helpfully calls it ‘a breathing aid,'
             as well as for ‘emphasis in style, rhythm or emotion.'
-            <FootnoteRef text={`HALLIE BURNETT and WHIT BURNETT,\nFiction Writer's Handbook.`} /></p>
+            <FootnoteRef number={25} text={`HALLIE BURNETT and WHIT BURNETT,\nFiction Writer's Handbook.`} /></p>
 
           <p>Flesch provides a basic guide for using punctuation:
-            <FootnoteRef text={`ROBERT FLESCH,\nThe Art of Readable Writing.`} />
+            <FootnoteRef number={26} text={`ROBERT FLESCH,\nThe Art of Readable Writing.`} />
           </p>
 
           <div className="overflow-x-auto mb-4">
@@ -883,7 +882,7 @@ function TheNextWords() {
 
           <h3>18.2.2 	Sentences: </h3>
           <p>Some basic tips from Burnett and Burnett:
-            <FootnoteRef text={`HALLIE BURNETT and WHIT BURNETT,\nFiction Writer's Handbook.`} />
+            <FootnoteRef number={27} text={`HALLIE BURNETT and WHIT BURNETT,\nFiction Writer's Handbook.`} />
             “Use shorter sentences for action; longer sentences for reflection or, sometimes, the development of an emotion with sensuous undertones.
             Anger is usually in staccato style.”</p>
           <p>As a basic rule; if things happen sequentially and/or share no essential causative links, give each subject a separate sentence.
@@ -892,7 +891,7 @@ function TheNextWords() {
 
           <div className="quote-box">
             <p><i>"I heard the drums coming down the street and then the fifes and the pipes and then they came around the corner, all dancing." </i>
-              <FootnoteRef text={`ERNEST HEMINGWAY,\nIn Our Time.`} /></p>
+              <FootnoteRef number={28} text={`ERNEST HEMINGWAY,\nIn Our Time.`} /></p>
           </div>
 
           <p>Because it's all a run-on sentence, there is a sense of a lot of activity all happening at once; that the sound of the
@@ -943,7 +942,7 @@ function TheNextWords() {
 
           <h3>18.2.6 	Use the Active Voice </h3>
           <p>Always use the active voice where possible. George Orwell says:
-            <FootnoteRef text={`GEORGE ORWELL,\nPolitics and The English Language.`} />
+            <FootnoteRef number={29} text={`GEORGE ORWELL,\nPolitics and The English Language.`} />
             <i>“Never use the passive where you can use the active.”</i>  The active voice will give your writing a sense of immediacy and flow,
             facilitating the reader's engagement and interest. </p>
 
@@ -959,10 +958,10 @@ function TheNextWords() {
 
           <p>Ignoring Orwell's hyperbole, know where the passive voice is more appropriate: where you suggest the subject is not acting, but being acted upon.
             Roy Clark says: <i>“Active verbs move the action and reveal the actors. Passive verbs emphasize the receiver, the victim.”</i>
-            <FootnoteRef text={`ROY PETER CLARK,\nWriting Tools: 50 Essential Strategies For Every Writer.`} />  For instance:</p>
+            <FootnoteRef number={30} text={`ROY PETER CLARK,\nWriting Tools: 50 Essential Strategies For Every Writer.`} />  For instance:</p>
           <div className="quote-box">
             <p className='indent-8 mb-2'><i>“The night was loaded with omens.” </i>
-              <FootnoteRef text={`JOHN STEINBECK,\nTravels with Charley: In Search of America.`} />
+              <FootnoteRef number={31} text={`JOHN STEINBECK,\nTravels with Charley: In Search of America.`} />
             </p>
           </div>
 
@@ -1010,7 +1009,7 @@ function TheNextWords() {
           <div className="quote-box">
             <p> <i>"Our good Mrs. Dudley likes doors, doesn't she? She can certainly” -- and their eyes met --
               "get out fast in any direction if she wants to."  </i>
-              <FootnoteRef text={`SHIRLEY JACKSON,\nThe Haunting of Hill House.`} /></p>
+              <FootnoteRef number={32} text={`SHIRLEY JACKSON,\nThe Haunting of Hill House.`} /></p>
           </div>
           <p>The abrupt eye contact gives a sense not only that the protagonist's interest has been evoked by the latter part of the statement,
             but also of both characters thinking the same thing, and the possibility startles both of them, and an unspoken sense of unease
@@ -1043,7 +1042,7 @@ function TheNextWords() {
             it makes more sense they are frustrated when they say this. In this way you create dialogue which could even avoid adverbs or
             dialogue tags which confirm his anger (e.g. ‘he said angrily' or ‘he shouted').</p>
           <p>Here's another example (from a different source)
-            <FootnoteRef text={`TONYA HURLEY,\nGhostgirl.`} />
+            <FootnoteRef number={33} text={`TONYA HURLEY,\nGhostgirl.`} />
           </p>
           <div className="quote-box">
             <p> <i>"But it's so farfetched. I keep trying to conjure up what kind of situation could produce this.”   </i> </p>
@@ -1063,7 +1062,7 @@ function TheNextWords() {
           <h5>I. Jump in Time </h5>
           <p>The characters in this example (Phineas – “Finny” – and main character, Gene) are school kids at a party “in a kind of sun porch” with
             teacher ‘Mr Patch-Withers':
-            <FootnoteRef text={`JOHN KNOWLES,\nA Separate Peace.`} /></p>
+            <FootnoteRef number={34} text={`JOHN KNOWLES,\nA Separate Peace.`} /></p>
 
           <div className="quote-box">
             <p>Mr. Patch-Withers' laughter surprised us all, including himself. His face, whose shades we had often labeled, now achieved a new one.
@@ -1141,7 +1140,7 @@ function TheNextWords() {
             <p> <i>Sanita looked shattered, utterly exhausted. Her face looked pale against the brightly coloured vest she wore, and her hair,
               usually one of her physical charms, was hanging limply across her face, stuck to her forehead and cheeks with dried sweat. She hadn't even wanted to
               come to India in the first place, but had finally agreed just to be with me. </i>
-              <FootnoteRef text={`JOHN HARRIS,\nThe Backpacker.`} /></p>
+              <FootnoteRef number={35} text={`JOHN HARRIS,\nThe Backpacker.`} /></p>
           </div>
 
           <p>Here, the unavoidable observation is that the protagonist's girlfriend 'Sanita' is miserable and it's the protagonist's fault, no matter what he thinks.
@@ -1173,7 +1172,7 @@ function TheNextWords() {
             <p> <i>The woods were gone; the road had left the river to climb; the radiator was boiling; the young man looked annoyedly
               and suspiciously at the steam and rusty water; the engine was grinding, with both Guy's feet on the first-speed pedal, up and up, back and forth and up,
               and, finally, out level.
-              <FootnoteRef text={`ERNEST HEMINGWAY,\nChe Ti Dice La Patria?.`} /></i></p>
+              <FootnoteRef number={36} text={`ERNEST HEMINGWAY,\nChe Ti Dice La Patria?.`} /></i></p>
           </div>
 
           <p>This whole paragraph reads awkwardly, artificially, and laboriously (note the grammatically cumbersome ‘annoyedly and suspiciously').
@@ -1188,7 +1187,7 @@ function TheNextWords() {
               a long red wool scarf around his neck, and a Dodgers baseball cap. It was too hot a day for the leather jacket and scarf. She didn't
               find that detail significant. It caught her attention, she touched it briefly and then let it go. She looked but did not see. They were standing on a curb.
               The meeting was in a community room across the boulevard. She wasn't afraid yet.
-              <FootnoteRef text={`KATE BRAVERMAN,\nTall Tales from the Mekong Delta.`} /></i></p>
+              <FootnoteRef number={37} text={`KATE BRAVERMAN,\nTall Tales from the Mekong Delta.`} /></i></p>
           </div>
 
           <p>The awkward part comes from the ‘they were standing on a curb' which seems to come out of nowhere. The paragraph describes a woman
@@ -1308,7 +1307,7 @@ function TheNextWords() {
 
           <h3>18.3.12 	Punctuating a Moment</h3>
           <p>This tip comes from David Carroll:
-            <FootnoteRef text={`DAVID CARROLL,\nA Manual of Writer's Tricks.`} />
+            <FootnoteRef number={38} text={`DAVID CARROLL,\nA Manual of Writer's Tricks.`} />
           </p>
           <div className="quote-box">
             <p><i> “After making a strategic or dramatic point, move away from your subject for a moment, then return with sudden force.”</i></p>
@@ -1332,7 +1331,7 @@ function TheNextWords() {
           <h3>18.3.13 	Breaking Grammar</h3>
           <p>As to writing proscriptions: generally, never say never. Breaking a writing rule is always a choice at the discretion of the writer.
             There are reasons for, reasons against. You have to be smart enough to know the difference. Dreyer  provides exceptions to a list of common writing rules:
-            <FootnoteRef text={`BENJAMIN DREYER,\nDreyer's English.`} /></p>
+            <FootnoteRef number={39} text={`BENJAMIN DREYER,\nDreyer's English.`} /></p>
 
           <h5>1. Never Begin a Sentence with 'And' or 'But' </h5>
           <p>Words like 'and' and 'but' are called 'conjunctions,' and the reason for this rule is because these words are designed to connect
@@ -1367,7 +1366,7 @@ function TheNextWords() {
           <p>Passive voice is where the subject of the sentence is acted upon, rather than doing the acting. The above example is passive because
             the doer of the action is not mentioned.</p>
           <p>However, passive voice is fine if <i>"the point of interest is the cleanness of the house and not the identity of the cleaner."</i>
-            <FootnoteRef text={`BENJAMIN DREYER,\nDreyer's English.`} /></p>
+            <FootnoteRef number={40} text={`BENJAMIN DREYER,\nDreyer's English.`} /></p>
 
           <h5>6. Sentence Fragments. They're Bad </h5>
           <p>Sometimes sentence fragments convey something -- abrupt, paramount, solemn, busy -- that would be lost in a properly formed sentence.
@@ -1381,7 +1380,7 @@ function TheNextWords() {
               of the afternoon pipe of the wrathful skipper, down in his close cabin; fog cruelly pinching the toes and fingers of his shivering little apprentice boy on deck.
               Chance people on the bridges peeping over the parapets into a nether sky of fog, with fog all round them, as if they were up in a balloon,
               and hanging in the misty clouds.
-              <FootnoteRef text={`CHARLES DICKENS,\nBleak House.`} /></p>
+              <FootnoteRef number={41} text={`CHARLES DICKENS,\nBleak House.`} /></p>
           </div>
 
           <h5>7. A Person Must Be a 'Who' </h5>
@@ -1423,7 +1422,7 @@ function TheNextWords() {
           <h2 id="post-professional-advice">18.4: Professional Advice</h2>
 
           <p>Here are a bunch of tips from Sol Stein:
-            <FootnoteRef text={`SOL STEIN,\nStein On Writing.`} />
+            <FootnoteRef number={42} text={`SOL STEIN,\nStein On Writing.`} />
           </p>
           <div className="quote-box">
           <ol>

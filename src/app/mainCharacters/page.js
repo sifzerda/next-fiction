@@ -1,5 +1,4 @@
 // src/app/mainCharacters.js
-"use client";
 import Layout from '../../components/Layout';
 import CommentForm from '../../components/CommentForm';
 import CommentList from '../../components/CommentList';
@@ -49,7 +48,7 @@ function MainCharacters() {
           <p>This is a big problem today because cultural relativism has increased sentiment that stories should be democratic, that 'everyone deserves to have their story told' and 'every story is equally important as every other story.' It's no longer politically correct to only be interested in the King and the Queen; we must be equally in demand of the peasant's tale now, too. You also see this in media where the same story is being told but from a different character's perspective. This is bad form; characters are not interchangeable as protagonists, any more than the protagonist and antagonist are interchangeable. There's a reason why a certain character is the protagonist, and not another character.</p>
           <p>Whether real life is or should be democratic, it's not so in good storytelling.</p>
           <p>In Tom Stoppard's absurdist play ‘Rosencrantz and Guildenstern are Dead,'
-            <FootnoteRef text={<><em>Rosencrantz and Guildenstern Are Dead</em>, Tom Stoppard, Faber & Faber, (1967).</>} />
+            <FootnoteRef number={1} text={<><em>Rosencrantz and Guildenstern Are Dead</em>, Tom Stoppard, Faber & Faber, (1967).</>} />
             the titular bit parts from Shakespeare's Hamlet are the main characters; the play makes fun of the fact that their entire existence and designation is to be side characters in Hamlet – outside of which, they don't properly ‘exist.' The play recognizes that it's absurd to pretend that by ‘shifting the camera' those characters become the protagonists in their own story. It's as absurd as saying you would have won a race if only the winner had switched places with you.</p>
 
           <hr /> {/* ---------------------------------------------------------*/}
@@ -59,17 +58,17 @@ function MainCharacters() {
           <div className="custom-box">
             <p>“...[I]<i>nteresting characters are almost always characters who are active—risk-takers—highly motivated toward a goal.”</i></p>
             <p>— Jack Bickham
-              <FootnoteRef text={`JACK BICKHAM,\nThe 38 Most Common Fiction Writing Mistakes (And How To Avoid Them).`} />
+              <FootnoteRef number={2} text={`JACK BICKHAM,\nThe 38 Most Common Fiction Writing Mistakes (And How To Avoid Them).`} />
             </p>
           </div>
 
           <p>Don't make your main character unconfident, timid, indecisive, passive, despondent, indolent, etc. It comes down to this: characters who act (or react) are interesting; characters who fail to act/react are not. And your plot needs to be driven, so you need a driven character.</p>
           <p>There is a minor caveat; your protagonist may be deceptively weak (but deep down is actually hiding strength), or start weak but develop into a strong character. Think Tolkien's Frodo,
-            <FootnoteRef text={`J. R. R. TOLKIEN,\nThe Lord of The Rings Trilogy.`} />
+            <FootnoteRef number={3} text={`J. R. R. TOLKIEN,\nThe Lord of The Rings Trilogy.`} />
             or Stephen King's Carrie,
-            <FootnoteRef text={`STEPHEN KING,\nCarrie.`} />
+            <FootnoteRef number={4} text={`STEPHEN KING,\nCarrie.`} />
             Shirley Jackson's Eleanor.
-            <FootnoteRef text={`SHIRLEY JACKSON,\nThe Haunting of Hill House.`} />
+            <FootnoteRef number={5} text={`SHIRLEY JACKSON,\nThe Haunting of Hill House.`} />
             It's not that these characters are wimps or weaklings, but that they are mistaken as such, or become strong by the end of the story, which creates suspense and interest when their latent potential reveals itself.</p>
           <p>I also address this under ‘Cowardly or Courageous' under the Horror Section.</p>
 
@@ -90,7 +89,7 @@ function MainCharacters() {
 
           <h3>7.4.1 	Parts of a Character:</h3>
           <p>Professional writer, Sol Stein
-            <FootnoteRef text={`"SOL STEIN,\nOn Writing."`} />
+            <FootnoteRef number={6} text={`"SOL STEIN,\nOn Writing."`} />
             breaks characterization into a number of concepts:</p>
 
           <h5>(1)	Personality</h5>
@@ -113,7 +112,7 @@ function MainCharacters() {
           <h5>I.	General Traits</h5>
           <p>These are traits formed by heredity and environment.</p>
           <p>You can further categorise general traits into:
-            <FootnoteRef text={`JACK HART,\nStorycraft: Complete Guide to Writing Narrative Nonfiction.`} />
+            <FootnoteRef number={7} text={`JACK HART,\nStorycraft: Complete Guide to Writing Narrative Nonfiction.`} />
           </p>
 
           <h4>(a)	Universal Traits: </h4>
@@ -124,7 +123,7 @@ function MainCharacters() {
           <p>These are traits arising from groupings such as profession, job, occupation, trade, skillset, club, membership, interest, hobby, etc. We associate religious ministers with a different set of traits than members of a criminal organization, or a big-business tycoons, for instance. These traits are also at risk of creating a stereotype.</p>
 
           <h5>II.	Physical Traits</h5>
-          <p>We associate certain physical characteristics with certain personality traits. A lean man with a crooked stance may seem untrustworthy. An attractive, charming woman may have many male lovers. A physically big man may be dominant and confident. These traits can too create a stereotype. Using physical contrasts can be more interesting and create conflict by creating misimpressions. For instance, in ‘Of Mice and Men,'<FootnoteRef text="Of Mice and Men, John Steinbeck." /> Lenny is a physically big man, but he is easily frightened, and defers to George about everything. The fact that he doesn't appear to need a carer or minder is a source of conflict in the story.</p>
+          <p>We associate certain physical characteristics with certain personality traits. A lean man with a crooked stance may seem untrustworthy. An attractive, charming woman may have many male lovers. A physically big man may be dominant and confident. These traits can too create a stereotype. Using physical contrasts can be more interesting and create conflict by creating misimpressions. For instance, in ‘Of Mice and Men,'<FootnoteRef number={8} text="Of Mice and Men, John Steinbeck." /> Lenny is a physically big man, but he is easily frightened, and defers to George about everything. The fact that he doesn't appear to need a carer or minder is a source of conflict in the story.</p>
 
           <h5>III.	Personal Traits</h5>
           <p>These are traits that allow us to distinguish characters from one another, and comprise certain social and ethical qualities. When you describe what ‘type' of person a character is, these are the traits you list. For example, courage or timidity, selfishness or altruism, confidence or shyness, loyalty or duplicity, argumentativeness or passiveness, ambition or laziness, faithfulness or impulsivity.</p>
@@ -136,18 +135,18 @@ function MainCharacters() {
 
           <h3>7.4.3 	Set Off Traits (AKA Interior Foils)</h3>
           <p>Stein
-            <FootnoteRef text={`SOL STEIN,\nOn Writing.`} />
+            <FootnoteRef number={9} text={`SOL STEIN,\nOn Writing.`} />
             provides the tip to contrast traits against each other, in order to emphasise one of those traits. To me, this sounds similar to creating foils (see below) except instead of the foils being separate characters, they are separate traits or details existing in one character.</p>
           <p>Stein's example is a character who wields power over another (e.g. a moneylender) introduced with attention to vulnerable traits. For instance, the moneylender is in a wheelchair, or is going blind. This emphasizes the subsequent position of power they are in by advancing money to the protagonist.</p>
           <p>Stein says: “...when introducing a character who will be in a position of power in a scene, suggest that character's vulnerability before the character exercises power. Conversely, when introducing a character who will be hurt emotionally or physically in the scene to come, show the character's strength at the outset.”</p>
           <p>This is a matter of personal judgment. In some cases, showing a vulnerable character get emotionally hurt may be more suspenseful than a strong character, because it threatens the welfare of the vulnerable character more than a strong character; a character who is totally destroyed may be more interesting than a character who is hurt but later recovers.</p>
           <p>For instance, in Lord of the Flies,
-            <FootnoteRef text={`WILLIAM GOLDING,\nLord of the Flies.`} />
+            <FootnoteRef number={10} text={`WILLIAM GOLDING,\nLord of the Flies.`} />
             the boys' victimising the weaker ‘Piggy' is more suspenseful than if they'd targeted the more cunning Ralph – who has a greater capacity to run, hide, or stand up for himself – because it raises a greater threat.</p>
 
           <h3>7.4.1.1	Direct and Indirect Characterisation</h3>
           <p>Hart distinguishes between direct and indirect characterization:
-            <FootnoteRef text={`JACK HART,\nStorycraft: Complete Guide to Writing Narrative Nonfiction.`} />
+            <FootnoteRef number={11} text={`JACK HART,\nStorycraft: Complete Guide to Writing Narrative Nonfiction.`} />
           </p>
           <h5>I.	Direct characterisation</h5>
           <p>This is where you simply describe character traits.</p>
@@ -216,7 +215,7 @@ function MainCharacters() {
 
           <h5>III. Symbolic Choices</h5>
           <p>Although choice consequences must be ‘tangible,' not all choices should be ‘life or death.' Some choices may be relatively superficial. One example is the choice of School House (or preference influence) in Harry Potter.
-            <FootnoteRef text={`J. K. ROWLING,\nThe Harry Potter series.`} />
+            <FootnoteRef number={12} text={`J. K. ROWLING,\nThe Harry Potter series.`} />
             This choice is more symbolic for the protagonist; telling us something about him rather than opening or closing doors down the track.  </p>
 
           <h5>IV. Genuine Choice</h5>
@@ -235,7 +234,7 @@ function MainCharacters() {
 
           <h2 id="post-maximum-capacity">7.7: Maximum Capacity</h2>
           <p>As a basic rule, Frey
-            <FootnoteRef text={`"JAMES FREY,\nHow to Write a Damn Good Novel Part 1."`} />
+            <FootnoteRef number={13} text={`"JAMES FREY,\nHow to Write a Damn Good Novel Part 1."`} />
             says characters must always be acting at ‘maximum capacity.' This means your protagonist's action must always be moving toward their plot relevant goals. Your character doesn't get a ‘day off' from the plot. If you want to slow down your protagonist's progression, you need to create obstacles. These can be external or internal. By ‘internal' I don't mean ‘change of mind' or ‘indecision', I mean personal demons or flaws.</p>
           <p>This also doesn't mean your character must be one-track, and can't be overwhelmed with multiple different possible options. The distinction is; your character cannot be torn between two options, one they want with 25% certainty, and another they want with 28% certainty. They can't be ambivalent, in other words. If your character is overwhelmed with options, they must want, with certainty, all of those options with 100% certainty (but only may select one).</p>
           <p>As Frey says, “If the character agonizes, so much the better.”</p>
@@ -292,7 +291,7 @@ function MainCharacters() {
           <div className="quote-box">
             <p><i>Ultimately, the purpose of character is to drive story. Any detail of appearance, any anecdote or personal possession, no matter how intrinsically interesting, is a distraction if it fails to move the story forward.</i></p>
             <p>— Jack Hart
-              <FootnoteRef text={`JACK HART,\nStorycraft: Complete Guide to Writing Narrative Nonfiction.`} />
+              <FootnoteRef number={14} text={`JACK HART,\nStorycraft: Complete Guide to Writing Narrative Nonfiction.`} />
             </p>
           </div>
 
@@ -314,7 +313,7 @@ function MainCharacters() {
           <div className="custom-box">
             <p><i>There is a novelist called Thomas Williams,  who's passed on now, and he said that the idea for a novel is like a little tiny fire in a dark night. And, one by one, the characters come and stand around it and warm their hands […] They stand around the fire. And little by little, the fire grows. And you see them more clearly. And that's the novel.</i></p>
             <p>— Stephen King
-              <FootnoteRef
+              <FootnoteRef number={15}
                 text={
                   <>
                     STEPHEN KING,<br />
@@ -334,7 +333,7 @@ function MainCharacters() {
           <h3>7.10.1 	Sock Puppet</h3>
           <p>The reason why the trivia model is a waste of time is because your character only needs depth where it matters to the plot.</p>
           <p>Mittelmark and Newman
-            <FootnoteRef text={`HOWARD MITTELMARK AND SANDRA NEWMAN,\nHow NOT to Write a Novel.`} />
+            <FootnoteRef number={16} text={`HOWARD MITTELMARK AND SANDRA NEWMAN,\nHow NOT to Write a Novel.`} />
             say that, if the plot does not concern the workplace, the character doesn't have to go to work. If it doesn't centre on a love affair, the character is celibate. The character's age, class and ethnicity are a matter of guesswork.</p>
           <p>In those areas the plot isn't interested in, your character is a ‘sock puppet.'</p>
 
@@ -357,7 +356,7 @@ function MainCharacters() {
 
           <h2 id="post-character-vs-characterization">7.11: Character vs Characterization</h2>
           <p>Robert McKee
-            <FootnoteRef text={`ROBERT MCKEE,\nStory: Style, Structure, Substance, and the Principles of Screenwriting.`} />
+            <FootnoteRef number={17} text={`ROBERT MCKEE,\nStory: Style, Structure, Substance, and the Principles of Screenwriting.`} />
             distinguishes ‘Characterisation' and ‘Character.' The former is the sum of your character, while the latter is the heart/truth of your character.</p>
           <p>Characterisation comprises all the observable qualities of a person: age and IQ; sex and sexuality; style of speech and gesture; choices of home, car, and dress; education and occupation; personality and neuroticism; values and attitudes…etc. This concept is akin to the ‘trivia model.'</p>
           <p>The singular assemblage of this combination of facts makes up your individual character. However, it doesn't provide ‘character.'</p>
@@ -368,7 +367,7 @@ function MainCharacters() {
 
           <h3>7.11.2 	Character Inverts Action</h3>
           <p>McKee
-            <FootnoteRef text={`ROBERT MCKEE,\nStory: Style, Structure, Substance, and the Principles of Screenwriting.`} />
+            <FootnoteRef number={18} text={`ROBERT MCKEE,\nStory: Style, Structure, Substance, and the Principles of Screenwriting.`} />
             states that Character and Action should have an inverse relationship in your story. In other words, the more action in your story, the less complex character should be, and vice versa. This is because character complexity distracts the reader from the acts of daring heroism – apparently?</p>
           <h4>Caveat:</h4>
           <p>I would take this tip with a grain of salt: Firstly, because this tip applied to screenwriting he was talking about movies, specifically, not literature. In a film, character is usually developed through exchanges of dialogue (words), so it necessitates slowing down the pace. But in literature, everything is words, so it's less of a problem. Secondly, it's broad; the action genre doesn't need extra mandate to be dumb. Alexandre Dumas seemed to do pretty well juggling gripping action set pieces with complex characters. </p>
@@ -547,7 +546,7 @@ function MainCharacters() {
 
           <h3>7.13.1 	Character ‘Death'</h3>
           <p>In his study on suicide, Edwin Shneidman says:
-            <FootnoteRef text={`EDWIN SHNEIDMAN,\nThe Suicidal Mind.`} />
+            <FootnoteRef number={19} text={`EDWIN SHNEIDMAN,\nThe Suicidal Mind.`} />
             "For practical purposes, most suicides tend to fall into one of five clusters of psychological needs. They reflect different kinds of psychological pain.”</p>
           <p>These are:</p>
           <ol>
@@ -576,7 +575,7 @@ function MainCharacters() {
 
           <h2 id="post-the-law-of-conservatism">7.16: The Law of Conservatism</h2>
           <p>In real life, McKee
-            <FootnoteRef text={`ROBERT MCKEE,\nStory: Style, Structure, Substance, and the Principles of Screenwriting.`} />
+            <FootnoteRef number={20} text={`ROBERT MCKEE,\nStory: Style, Structure, Substance, and the Principles of Screenwriting.`} />
             states people are conservative (I use my own term ‘economic') – that is, they go for the easiest option unless incentivized to do something more difficult.   </p>
           <p>The problem is, characters who behave like this in a story are boring. You need to keep throwing up incentives to push your characters to behave more progressively, unexpectedly, or desperately. Your characters shouldn't just be surprising the reader, they should be surprising themselves.</p>
 
@@ -635,7 +634,7 @@ function MainCharacters() {
           <p>Let's say you want to show that a character is anticipating a particular outcome, which motivates their present day behaviour. You could just ‘tell' the reader what it is. But it's better if you ‘show'. It also comes off as more realistic; in real life a lot of people don't really have ‘contingency plans' in order for the future. </p>
           <p>One thing you can do is to show the future outcome has happened in the past, and played out a certain way. </p>
           <p>This happens several times in Pet Sematary. For instance, the protagonist, Louis, is concerned his daughter, Ellie, is going to take death badly (e.g. death of the cat, or her brother). A lot of his subsequent movements are motivated by preventing her from confronting death. The story never explicitly says exactly what outcome he fears – that it'll psychologically harm her for a while, or psychological disable her permanently? Etc. Instead, we get told the mother's childhood trauma of the death of her sibling. This suggests Louis is afraid that the same thing will happen all over again; that if Ellie's brother dies, she will suffer the same trauma and psychological disablement.</p>
-          <p>Another example is when Jud Crandall takes the family to visit the Pet Sematary;<FootnoteRef text="STEPHEN KING, Pet Sematary." /> Louis carrying baby Gage in a Gerry pack baby carrier. This eerily reflects his carrying deceased Gage to the Micmac burial ground later, but also, this understatedly functions to make that second trip psychologically easier on Louis and the reader, as if he's done the trip with Gage once, he can do it again. </p>
+          <p>Another example is when Jud Crandall takes the family to visit the Pet Sematary;<FootnoteRef number={21} text="STEPHEN KING, Pet Sematary." /> Louis carrying baby Gage in a Gerry pack baby carrier. This eerily reflects his carrying deceased Gage to the Micmac burial ground later, but also, this understatedly functions to make that second trip psychologically easier on Louis and the reader, as if he's done the trip with Gage once, he can do it again. </p>
           <p>This technique is also a good way of avoiding contravening the ‘People avoid Jinxing' rule.</p>
 
           <hr /> {/* ---------------------------------------------------------*/}
@@ -645,7 +644,7 @@ function MainCharacters() {
 
           <h4>Example:</h4>
           <p>In 'Sphere',
-            <FootnoteRef text={`MICHAEL CRICHTON,\nSphere`} />
+            <FootnoteRef number={22} text={`MICHAEL CRICHTON,\nSphere`} />
             the main character explores an alien spacecraft with his team members. All of these characters are main characters, because of their direct contact/engagement with the subject matter of the story, therefore they need to be introduced early on. However, Crichton instead introduces (i.e. gives them a couple of lines of dialogue about themselves) all but one of the team members -- the last one is seen by the main character and his name acknowledged. This creates a sense we look forward to being reintroduced to this character later, and this allows Crichton to delay the introduction.  </p>
 
           <hr /> {/* ---------------------------------------------------------*/}
@@ -674,7 +673,7 @@ function MainCharacters() {
           <p>A lot of lip service is paid to ‘multi-dimensional' characters, compared to ‘one or two dimensional' characters. But what does this mean?</p>
           <p>As with depth (above) you do not make a character more dimensional by supplying more and more information about them.</p>
           <p>McKee
-            <FootnoteRef text={`ROBERT MCKEE,\nStory: Style, Structure, Substance, and the Principles of Screenwriting.`} />
+            <FootnoteRef number={23} text={`ROBERT MCKEE,\nStory: Style, Structure, Substance, and the Principles of Screenwriting.`} />
             says that the dimensionality of characters refers to contradiction. No one is wholly consistent. We experience cognitive dissonance. We pursue goals which, at the same time, make us feel guilty. We engage in relationships with people knowing they hurt us. We defy people's expectations of us. We act one way in one situation, and another way in another.   </p>
 
           <hr /> {/* ---------------------------------------------------------*/}
@@ -694,7 +693,7 @@ function MainCharacters() {
 
           <h2 id="post-number-of-characters">7.23: Number of Characters</h2>
           <p>McKee
-            <FootnoteRef text={`ROBERT MCKEE,\nStory: Style, Structure, Substance, and the Principles of Screenwriting.`} />
+            <FootnoteRef number={24} text={`ROBERT MCKEE,\nStory: Style, Structure, Substance, and the Principles of Screenwriting.`} />
             makes a helpful point: For every event in your story, each character will have a different reaction. And – </p>
           <div className="quote-box">
             <p><i>“If two characters in your cast share the same attitude and react in kind to whatever occurs, you must either collapse the two into one, or expel one from the story. When characters react the same, you minimize opportunities for conflict. Instead, the writer's strategy must be to maximize these opportunities.”</i></p>
@@ -706,7 +705,7 @@ function MainCharacters() {
           <h2 id="post-the-strange-sandwich">7.24 The 'Strange Sandwich'</h2>
           <p>Remember this rule under Part 2? It also applies to characters (actually, it applies to everything). </p>
           <p>Burnett and Burnett
-            <FootnoteRef text={`"HALLIE BURNETT AND WHIT BURNETT,\nFiction Writer's Handbook."`} />
+            <FootnoteRef number={25} text={`"HALLIE BURNETT AND WHIT BURNETT,\nFiction Writer's Handbook."`} />
             states that, <i>“...dull characters become more interesting against exotic backgrounds …[and] complicated and alien individuals stand out best against simplicity.”</i></p>
           <p>In other words, don't place an oddball in an odd land, and don't place an unremarkable wallflower in a wallpaper town.</p>
 
@@ -725,35 +724,35 @@ function MainCharacters() {
 
           <ul className="bullets">
             <li>Detective Fingerling and Topsy Kretts;
-              <FootnoteRef text={<><em>The Number 23</em>, New Line Cinema, (2007).</>} />
+              <FootnoteRef number={26} text={<><em>The Number 23</em>, New Line Cinema, (2007).</>} />
             </li>
             <li>Cypher Raige;
-              <FootnoteRef text={<><em>After Earth</em>, Columbia Pictures, (2013).</>} />
+              <FootnoteRef number={27} text={<><em>After Earth</em>, Columbia Pictures, (2013).</>} />
             </li>
             <li>Harry Hole;
-              <FootnoteRef text={<><em>The Snowman</em>, Nordic Film, (2017).</>} />
+              <FootnoteRef number={28} text={<><em>The Snowman</em>, Nordic Film, (2017).</>} />
             </li>
             <li>Shadow Moon;
-              <FootnoteRef text={`"NEIL GAIMAN,\nAmerican Gods."`} />
+              <FootnoteRef number={29} text={`"NEIL GAIMAN,\nAmerican Gods."`} />
             </li>
             <li>Moredeth;
-              <FootnoteRef text={`"ROBERT JORDAN,\nThe Wheel of Time."`} />
+              <FootnoteRef number={30} text={`"ROBERT JORDAN,\nThe Wheel of Time."`} />
             </li>
             <li>Tookie De La Crème;
-              <FootnoteRef text={`"TYRA BANKS,\nModelland."`} />
+              <FootnoteRef number={31} text={`"TYRA BANKS,\nModelland."`} />
             </li>
             <li>Wicks Cherrycoke;
-              <FootnoteRef text={`"THOMAS PYNCHON,\nMason & Dixon."`} />
+              <FootnoteRef number={32} text={`"THOMAS PYNCHON,\nMason & Dixon."`} />
             </li>
             <li>Del Capslock;
-              <FootnoteRef text={`"JOHN SANDFORD,\nLucas Davenport."`} />
+              <FootnoteRef number={33} text={`"JOHN SANDFORD,\nLucas Davenport."`} />
             </li>
             <li>Bucky Wunderlick</li>
             <li>Darken Rahl;
-              <FootnoteRef text={`"TERRY GOODKIND,\nSword of Truth."`} />
+              <FootnoteRef number={34} text={`"TERRY GOODKIND,\nSword of Truth."`} />
             </li>
             <li>Zaspahr Clyntahn;
-              <FootnoteRef text={`"DAVID WEBER,\nSafehold."`} />
+              <FootnoteRef number={35} text={`"DAVID WEBER,\nSafehold."`} />
             </li>
             <li>Any hyphenated name in a fantasy or sci-fi;</li>
           </ul>
@@ -770,7 +769,7 @@ function MainCharacters() {
            <div className="quote-box">
             <p className="italic">“It's [...] a good idea to avoid giving two important characters names that start with the same letter. The reader speeding ahead will have to slow down to register the right character. It's best to avoid any confusion or distraction that will divert the reader from his experience.”</p>
             <p>— Sol Stein
-              <FootnoteRef text={`SOL STEIN,\nHow To Grow A Novel.`} />
+              <FootnoteRef number={36} text={`SOL STEIN,\nHow To Grow A Novel.`} />
             </p>
           </div>
           <p>There is a broader principle to be derived from Stein's advice. That is words that are ‘smooth' or reading obstacles. I.e. how reflexively read is the name as a word? Does the eye have to slow and the mind concentrate to process and parse the name/word? Some extreme examples in the works of Lovecraft: Cthulhu; Nyarlathotep; these are unthinkably horrible names to have to parse multiple times in a story, but the entities they describe are supposed to be unthinkably horrible, so it works. </p>
@@ -785,7 +784,7 @@ function MainCharacters() {
           <h4>Example:</h4>
           <div className="quote-box">
           <p><i>The air was thin and still in the darkness. Some cats at a garbage can scurried in fright as he crossed toward the house.</i> 
-            <FootnoteRef text={`"WILLIAM PETER BLATTY,\nThe Exorcist."`} />
+            <FootnoteRef number={37} text={`"WILLIAM PETER BLATTY,\nThe Exorcist."`} />
           </p>
           </div>
           <p>At this point in the story the protagonist here is feeling "haunted." He also wants to believe he has no rational reason to feel afraid. Therefore, there would be a conflict if he was himself described as frightened (e.g, if the cats startled him). It wouldn't ring true with his self-denial.</p>
@@ -800,7 +799,7 @@ function MainCharacters() {
 
           <h2 id="post-active-protagonist">7.28: Active Protagonist</h2>
           <p>According to John Yorke,  a character who is passive is "effectively dead."
-            <FootnoteRef text={`JOHN YORKE,\nHow Stories Work and Why We Tell Them.`} />
+            <FootnoteRef number={38} text={`JOHN YORKE,\nHow Stories Work and Why We Tell Them.`} />
           </p>
 
           <p>What makes a protagonist:</p>

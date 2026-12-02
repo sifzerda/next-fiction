@@ -1,5 +1,4 @@
 // src/app/description.js
-"use client";
 import Link from 'next/link';
 import Layout from '../../components/Layout';
 import CommentForm from '../../components/CommentForm';
@@ -53,7 +52,7 @@ function Description() {
 
           <p>This rule deals mainly with conveying exposition. Exposition comprises all the non-plot related ‘facts' or neutral information about your story, e.g. dates, times, histories, biography, setting information, etc. The ‘background information.'</p>
           <p>Jack Hart provides this example:
-            <FootnoteRef text={`JACK HART,\nStorycraft: Complete Guide to Writing Narrative Nonfiction.`} />
+            <FootnoteRef number={1} text={`JACK HART,\nStorycraft: Complete Guide to Writing Narrative Nonfiction.`} />
           </p>
 
           <h4>I. Telling:</h4>
@@ -66,7 +65,7 @@ function Description() {
           </div>
           <p>The main point of description is to promote and further conflict. Its ability to provide background is secondary. Never force exposition out of the character's mouth (e.g: “As you know, we've known each other for twenty years”) or slap it into the description self-consciously (e.g: a photograph on the mantelpiece showed the both of them twenty years younger).  </p>
           <p>To make sure that you're showing as well as telling, Sol Stein advises to “[ensure] there is something visual [described] on each page.”
-            <FootnoteRef text={`SOL STEIN,\nHow To Grow A Novel.`} /></p>
+            <FootnoteRef number={2} text={`SOL STEIN,\nHow To Grow A Novel.`} /></p>
 
           <h3>11.1.1 	Pace Exposition</h3>
           <p>Like the rest of the story, exposition must have a sense of meaningful progression. You can't drop big facts at random.</p>
@@ -88,7 +87,7 @@ function Description() {
 
           <h3>11.1.4 	Don't Describe Sunsets</h3>
           <p>Jack Bickham says: “Don't describe sunsets.”
-            <FootnoteRef text={`JACK BICKHAM,\nThe 38 Most Common Fiction Writing Mistakes (And How To Avoid Them).`} /> Meaning, don't provide an aesthetic description for its own sake, as if aesthetic prose is an end in itself.</p>
+            <FootnoteRef number={3} text={`JACK BICKHAM,\nThe 38 Most Common Fiction Writing Mistakes (And How To Avoid Them).`} /> Meaning, don't provide an aesthetic description for its own sake, as if aesthetic prose is an end in itself.</p>
           <p>Every time you describe something (object, character, place, character's thoughts or feelings, etc) the story stops. You want to minimize this by weaving description in as infrequently as possible, making it clear and concise, and basically smuggling it in, loading description with plot-relevant association.</p>
           <p>Description's purpose is highly artificial. You're not merely giving the described thing to the reader just as it is. Rather, you're highlighting those aspects which relate to the progression of the plot in some way, or suggest plot-relevant information. Description should suggest something to the reader, allowing them to make their own assessment and judgement. </p>
           <p>Readers don't need to know how things look like precisely; they already know what things look like generally. You protagonist's house isn't necessarily more special than anyone else's house. It probably doesn't really matter if the reader gets the hair colour of your character wrong. You would describe those things to suggest information about you characters or the plot. Different kinds of houses suggest different kinds of traits about their occupants. However, a description of a house which doesn't say anything about its occupant, fails to do any work.</p>
@@ -141,7 +140,7 @@ function Description() {
           <p>Here's an example:  </p>
           <div className='p-3 mb-3 rounded bg-llllBlue border border-gray-300 font-rubik shadow-md'>
             <p><i>The Television Centre...is a vision of the future with huge, glassed-in newsrooms, and reception areas that look like they've been hit with [a] pastel bomb...</i>
-              <FootnoteRef text={`DANNY WALLACE,\nYes Man, (non-fiction).`} />
+              <FootnoteRef number={4} text={`DANNY WALLACE,\nYes Man, (non-fiction).`} />
             </p>
           </div>
 
@@ -149,7 +148,7 @@ function Description() {
           <p>Another example:</p>
           <div className='p-3 mb-3 rounded bg-llllBlue border border-gray-300 font-rubik shadow-md'>
             <p><i>"The door opened finally on a forbiddingly dark and chilly vestibule."</i>
-              <FootnoteRef text={`CLAUDIA OSBORNE,\nOver My Head, (non-fiction).`} />
+              <FootnoteRef number={5} text={`CLAUDIA OSBORNE,\nOver My Head, (non-fiction).`} />
             </p>
           </div>
 
@@ -168,7 +167,7 @@ function Description() {
           <p>Changing the location of a single word can make a huge difference. Example:</p>
           <div className='p-3 mb-3 rounded bg-llllBlue border border-gray-300 font-rubik shadow-md'>
             <p><i>The tommy gun fit weirdly into a violin case, making a gangster look like he was going to a music recital.</i>
-              <FootnoteRef text={`WILLIAM ELLIOTT HAZELGROVE,\nShots Fired in Terminal 2: A Witness to the Fort Lauderdale Shooting Reflects on America's Mass Shooting Epidemic, (non-fiction)`} />
+              <FootnoteRef number={6} text={`WILLIAM ELLIOTT HAZELGROVE,\nShots Fired in Terminal 2: A Witness to the Fort Lauderdale Shooting Reflects on America's Mass Shooting Epidemic, (non-fiction)`} />
             </p>
           </div>
           <p>The problem word here is 'weirdly'; its location makes it sound like the positioning of the gun in the violin case is awkward, though we know from context what is in fact weird is the gun being in the case at all.   </p>
@@ -186,7 +185,7 @@ function Description() {
           <p>Here's an example of the above rule:</p>
           <div className='p-3 mb-3 rounded bg-llllBlue border border-gray-300 font-rubik shadow-md'>
             <p><i>The main street of Starbuck is deserted, save four men in hunting camo outside Archie's Meats and Groceries, loading paper bundles of bloody meat into the back of a pickup truck. Only the store and hotel restaurant appear to be open.</i>
-              <FootnoteRef text={`TOM JOLKIEN,\nCurtains.`} />
+              <FootnoteRef number={7} text={`TOM JOLKIEN,\nCurtains.`} />
             </p>
           </div>
 
@@ -249,9 +248,9 @@ function Description() {
 
           <p>You might wonder when – if ever – you should use a figure of speech. It should be borne in mind that these are descriptive devices. </p>
           <p>Burnett and Burnett says metaphors and similies must be unselfconscious and instinctive.
-            <FootnoteRef text={`HALLIE AND WHIT BURNETT,\nFiction Writer's Handbook.`} /> If there's no reason to describe the thing – i.e. the reader already knows exactly what you're talking about – then don't. Secondly, both of these devices are used in lieu of actually describing the thing itself, and generally you should prefer to describe what something is, not what it's like.</p>
+            <FootnoteRef number={8} text={`HALLIE AND WHIT BURNETT,\nFiction Writer's Handbook.`} /> If there's no reason to describe the thing – i.e. the reader already knows exactly what you're talking about – then don't. Secondly, both of these devices are used in lieu of actually describing the thing itself, and generally you should prefer to describe what something is, not what it's like.</p>
           <p>Sol Stein suggests using a metaphor or similie when you encounter 'bare bones' patches of your writing; writing that might come across as bland or needing extra description or character.
-            <FootnoteRef text={`SOL STEIN,\nHow To Grow A Novel.`} /></p>
+            <FootnoteRef number={9} text={`SOL STEIN,\nHow To Grow A Novel.`} /></p>
           <p>My personal rule is to avoid using figures of speech unless there is some exceptional circumstance, including:</p>
           <ol>
             <li>The thing is so odd and particular, it can't be described using brevity or normal description; </li>
@@ -263,7 +262,7 @@ function Description() {
           <p>Here's a clear example of a similie doing work direct description can not:</p>
           <div className="quote-box">
             <p><i>Sunlight pushed in past the barred windows and lay down heavily on the green floor like an algae-infested lake.</i>
-              <FootnoteRef text={`LUCY GREALY,\nAutobiography of a Face.`} /></p>
+              <FootnoteRef number={10} text={`LUCY GREALY,\nAutobiography of a Face.`} /></p>
           </div>
           <p>This provides a vivid picture of the room and the lighting and is more dynamic than saying the room is a dim, intrusive, murky, heavy, oppressive, yellowy-green.</p>
           <p>If you do decide to use figures of speech, here are some general rules for using them properly and effectively. </p>
@@ -272,7 +271,7 @@ function Description() {
           <p>Generally, a metaphor does not need to be ‘like' the thing you describe (it could even be starkly different), as long as it puts the right picture in your reader's mind. A metaphor can significantly change the way your reader might have otherwise imagined something. Similes, however, generally do need to be like the thing you describe, aiming to clarify it and add greater detail – </p>
           <div className="quote-box">
             <p><i>Isobel. It was the name of someone you wouldn't want to mess with. It even sounded ominous, like the tolling of a bell. </i>
-              <FootnoteRef text={`ALEXANDRA ADORNETTO,\nGhost House.`} /></p>
+              <FootnoteRef number={11} text={`ALEXANDRA ADORNETTO,\nGhost House.`} /></p>
           </div>
           <p>Here, the thing (the name ‘Isobel') is not like the simile (the tolling of a bell). Even if you argue that the phoneme ‘bel' onomatopoeically sounds like the clang of a bell, you have to selectively ignore the other two syllables ‘Is' and ‘o'. </p>
 
@@ -280,7 +279,7 @@ function Description() {
           <p>The similarity has to be crystal clear to the reader, not strained or contorted. By using a figure of speech instead of a plain description, you are implying that it is a higher fidelity description of the thing even than describing the thing itself directly. ‘Good enough' is not good enough – </p>
           <div className="quote-box">
             <p><i>Rory's teeth were clattering so loudly it sounded like coins falling onto a wooden floor.  </i>
-              <FootnoteRef text={`ALEXANDRA ADORNETTO,\nGhost House.`} /></p>
+              <FootnoteRef number={12} text={`ALEXANDRA ADORNETTO,\nGhost House.`} /></p>
           </div>
           <p>The sound of teeth clattering does not have enough fidelity to coins falling on a wooden floor to justify this simile. Coins falling on a wooden floor is a racket; teeth chattering is not. It's a simile that has to be contorted in the mind to work.</p>
 
@@ -288,7 +287,7 @@ function Description() {
           <p>A figure of speech should keep in tone with the thing being described:</p>
           <div className="quote-box">
             <p><i>"And like the fingering of some Beethoven piece long left unrehearsed, my body remembered it for me..." </i>
-              <FootnoteRef text={`ROBERT SABBAG,\nDown Around Midnight.`} /></p>
+              <FootnoteRef number={13} text={`ROBERT SABBAG,\nDown Around Midnight.`} /></p>
           </div>
           <p>Here, this overly-romantic similie is actually talking about being triggered by PTSD, inappropriately conveying that PTSD is pleasurable.</p>
           <p>A tonally dissonant figure of speech may convey satirical/ironic/humourous purpose – this is called ‘Bathos'. Here's an intentional example: </p>
@@ -298,7 +297,7 @@ function Description() {
           <p>A figure of speech will fail if the reader doesn't know what you're talking about. Figures of speech should not contain exclusive, unusual things that only few people have experienced (least of all the writer): </p>
           <div className="quote-box">
             <p><i>I felt like I was wading into uncharted waters without a life raft.</i>
-              <FootnoteRef text={`ALEXANDRA ADORNETTO,\nGhost House.`} /></p>
+              <FootnoteRef number={14} text={`ALEXANDRA ADORNETTO,\nGhost House.`} /></p>
           </div>
           <p>I've never waded into ‘uncharted waters' without a life raft (and I suspect the author never has, either), so this simile is already bad. It's also a cliché.</p>
 
@@ -334,7 +333,7 @@ function Description() {
           <p><i>........    </i></p>
           <p>All of these forms of description are about the Father, his religion, and his church, however, the subtext in all of these paragraphs points to a preoccupation with exteriority and the appearance of things: beauty, gold and silver, ‘glow', etc. This suggests this church is superficial. Each form of description attempts to convey that implication in a different way. </p>
           <p>Sol Stein says to convert narrative summary into dialogue where possible. This turns the retelling of an offstage event into a visible scene – dialogue is always an immediate scene.
-            <FootnoteRef text={`SOL STEIN,\nHow To Grow A Novel.`} /></p>
+            <FootnoteRef number={15} text={`SOL STEIN,\nHow To Grow A Novel.`} /></p>
 
           <hr /> {/* ---------------------------------------------------------*/}
 
@@ -352,7 +351,7 @@ function Description() {
           <p>As a reliable, general rule, Sol Stein  gives the advice to break up every three sentences of dialogue with a description (of character, or setting, etc). He says:</p>
           <div className='p-3 mb-3 rounded bg-llllBlue border border-gray-300 font-rubik shadow-md'>
             <p><i>“Most exchanges in dialogue should be brief. A speech should be not more than three sentences. If a speech has to run longer, break it up with interruptions from other speakers or by an action or a thought.”</i>
-              <FootnoteRef text={`SOL STEIN,\nHow To Grow A Novel.`} /></p>
+              <FootnoteRef number={16} text={`SOL STEIN,\nHow To Grow A Novel.`} /></p>
           </div>
 
           <hr /> {/* ---------------------------------------------------------*/}
@@ -366,7 +365,7 @@ function Description() {
           <p>Here is an example:</p>
           <div className='p-3 mb-3 rounded bg-llllBlue border border-gray-300 font-rubik shadow-md'>
             <p><i>The sight of water, limpid, pale, was a soothing contrast to the fierce sun above their heads.</i>
-              <FootnoteRef text={`DAPHNE DU MAURIER, \nThe Way of the Cross, \nDon't Look Now and Other Stories.`} /></p>
+              <FootnoteRef number={17} text={`DAPHNE DU MAURIER, \nThe Way of the Cross, \nDon't Look Now and Other Stories.`} /></p>
           </div>
           <p>At this point in the story, the main character feels a mixture of sadness and anger. Rather than merely state that -- which would not evoke the feelings -- the description of colourless, tepid water evokes the sadness, while the blazing, glaring sun evokes the anger.</p>
 
@@ -401,7 +400,7 @@ function Description() {
 
           <h2 id="post-chain-link-paragraphs">11.12: Chain Link Paragraphs</h2>
           <p>Note 13.2.3 Paragraphs says every paragraph should cover a single idea or thought. However, in some circumstances you may find multiple sentences borrow the same ideas, or carry ideas over throughout a scene. In such a case, you can link sentences together using key words or motifs, i.e. a ‘nexus'. This creates flow. Here is an example:
-            <FootnoteRef text={`JOHN HOWARD GRIFFEN,\nBlack Like Me.`} /></p>
+            <FootnoteRef number={18} text={`JOHN HOWARD GRIFFEN,\nBlack Like Me.`} /></p>
           <h4>Paragraph 1:</h4>
           <div className="quote-box">
             <p><i>I flicked the negatives, as he must have done, toward the comer, heard them scratch dryly against the wall and flap to the floor. One struck the dead globe, causing it to sing its strange filamental music of the spheres, fragile and high-pitched above the outside noises.   </i></p>
@@ -415,7 +414,7 @@ function Description() {
           <p>– it's about the cacophonic conflict going on inside the protagonist/narrator. </p>
 
           <p>Here are some more examples of linking paragraphs from Ramsey Campbell's short story ‘The Companion.'
-            <FootnoteRef text={`RAMSEY CAMPBELL,\nDark Companions.`} /> The examples are numbered; the red sentence is the end of one paragraph, the blue sentence is the start of the next. See if you can identify the ‘nexus' between paragraphs – or see my footnotes for elaboration:</p>
+            <FootnoteRef number={19} text={`RAMSEY CAMPBELL,\nDark Companions.`} /> The examples are numbered; the red sentence is the end of one paragraph, the blue sentence is the start of the next. See if you can identify the ‘nexus' between paragraphs – or see my footnotes for elaboration:</p>
           <hr /> {/* ---------------------------------------------------------*/}
           <div className="custom-box">
             <p><strong><u>1:</u></strong></p>
@@ -501,7 +500,7 @@ function Description() {
 
           <h2 id="post-11-14">11.14: Wide and Narrow Description</h2>
           <p>Jack Hart
-            <FootnoteRef text="JACK HART, Storycraft: Complete Guide to Writing Narrative Nonfiction." />
+            <FootnoteRef number={20} text="JACK HART, Storycraft: Complete Guide to Writing Narrative Nonfiction." />
             explains that storytelling at different distances requires two different kinds of narrative, each of them essentially a different language. When the distance is great, when you step way back from the action, you write in summary narrative, collapsing time and space into a dispassionate account, viewed from above. When you shrink the distance, you shift into scenic narrative, going inside the scene as it unfolds, as if it was happening to you. </p>
 
           <p>He provides examples of each:</p>
@@ -592,7 +591,7 @@ function Description() {
 
           <h2 id="post-description foils">11.16: Description Foils</h2>
           <p>I noted under (XXXXX section) that not only characters – but basically anything – can have ‘foils' including description; describing one thing contrasted by another lends both things emphasis. For instance, Hart
-            <FootnoteRef text="JACK HART, Storycraft: Complete Guide to Writing Narrative Nonfiction." />
+            <FootnoteRef number={21} text="JACK HART, Storycraft: Complete Guide to Writing Narrative Nonfiction." />
             describes a homeless bum sleeping outside a Tiffany's jewellery shop.</p>
 
           <hr /> {/* ---------------------------------------------------------*/}
@@ -634,7 +633,7 @@ function Description() {
           <h4>Example:</h4>
           <div className="quote-box">
             <p><i>Her legs were crossed, one expensive leather heel aloft.</i>
-              <FootnoteRef text={`paraphrased from MICHAEL CRICHTON,\nDisclosure.`} />
+              <FootnoteRef number={22} text={`paraphrased from MICHAEL CRICHTON,\nDisclosure.`} />
             </p>
           </div>
           <p>Fixed example:</p>
@@ -667,7 +666,7 @@ function Description() {
             <p><i>She’d gifted her three remaining fish to a nine-year-old boy who lived in the unit below hers. He’d promised to keep them alive.
               Vera didn’t give the fish great odds, but that wasn’t her business anymore.
             </i>
-              <FootnoteRef text={`SARAH GAILEY,\nJust Like Home.`} />
+              <FootnoteRef number={23} text={`SARAH GAILEY,\nJust Like Home.`} />
             </p>
           </div>
 

@@ -1,5 +1,4 @@
 // src/app/story.js
-"use client";
 import Layout from '../../components/Layout';
 import CommentForm from '../../components/CommentForm';
 import CommentList from '../../components/CommentList';
@@ -43,7 +42,7 @@ function Story() {
           <p>
             The most important skill you need to write fiction is storytelling. Robert McKee defines storytelling as:
             <i>“the creative conversion of life itself to a more powerful, clearer, more meaningful experience.” </i>
-            <FootnoteRef text={`ROBERT MCKEE,\nStory, Substance, Structure, Style and the Principles of Screenwriting.`} />
+            <FootnoteRef number={1} text={`ROBERT MCKEE,\nStory, Substance, Structure, Style and the Principles of Screenwriting.`} />
           </p>
 
           <p>
@@ -100,7 +99,7 @@ function Story() {
 
           <h3>1.2.4 	An Explosion</h3>
           <p>Burnett and Burnett
-            <FootnoteRef text={`HALLIE BURNETT AND WHIT BURNETT,\nFiction Writer's Handbook.`} />
+            <FootnoteRef number={2} text={`HALLIE BURNETT AND WHIT BURNETT,\nFiction Writer's Handbook.`} />
             say that all stories have an explosion, “...in which all parts of the whole are expelled...”
             piece by piece, “...from an existing pattern — the lives of the characters are jolted from their rhythm, and chaos is produced in their universe.” In some stories the explosion is fast and shattering,
             in others, muted and delayed. It may occur at the beginning, middle or end, or the fuse may be lit early and the explosion happen later, but by the end there must be some kind of resolution or meaning
@@ -109,7 +108,7 @@ function Story() {
           <h3>1.2.5 	Difference Between 'Story' and 'Idea'</h3>
 
           <p>Bob Mayer
-            <FootnoteRef text={`BOB MAYER,\nFiction Writer's Toolkit.`} />
+            <FootnoteRef number={3} text={`BOB MAYER,\nFiction Writer's Toolkit.`} />
             makes a good point that “[an] idea is not [a] story.”  How you tell the idea is the story.
             Different writers can come up with the same idea, but tell different stories. Some good ideas cannot be made into good stories. Conversely, some bad ideas can be made into good stories (you may have
             heard a critic/reviewer say something like, 'in the hands of another writer, this idea would not have worked...')</p>
@@ -121,7 +120,7 @@ function Story() {
           <p>A 'story' refers to the sequence of events, arranged chronologically, which generate particular meaningfulness. The emphasis is on the events and the order they are arranged in, which creates
             meaning. If visiting an old, decrepit house at night is a main event, we know this refers to the category 'ghost story.'</p>
           <p>Conversely, “[a] plot is what you do with that story,”
-            <FootnoteRef text={`HALLIE BURNETT AND WHIT BURNETT,\nFiction Writer's Handbook.`} />
+            <FootnoteRef number={4} text={`HALLIE BURNETT AND WHIT BURNETT,\nFiction Writer's Handbook.`} />
             — how you selectively arrange the events chronologically or artistically
             to create particular meaning, emotions or emphasis. Ten stories may all be ghost stories with the same events (haunted house, dead former tenants, cemetery, ghost, etc), but they will have different plots. One may happen within a single day,
             or a single hour (like in Stephen King's 1408), and by direct first-person events, another may be spaced over hundreds of years and be uncovered through after-the-fact research done by the protagonist.</p>
@@ -136,7 +135,7 @@ function Story() {
           <h2 id="post-main-elements-of-story">1.3 The Main Elements of a Story</h2>
 
           <p>These are the main elements of story structure, in order of priority:
-            <FootnoteRef text="MARK TWAIN." /></p>
+            <FootnoteRef number={5} text="MARK TWAIN." /></p>
           <ol>
             <li className="mb-2">PLOT;</li>
             <li className="mb-2">CHARACTERS;</li>
@@ -154,7 +153,7 @@ function Story() {
           <p>You may have heard of the 'hero's journey' or the typical story structure where the protagonist faces a challenge,
             and must overcome it. Don't feel restricted by these formulas. A group of scientists at the University of California researched thousands of books and
             movie scripts and found that the vast majority of stories actually fall into 6 different categories:
-            <FootnoteRef text={`SETH STEPHENS-DAVIDOWITZ,\nEverybody Lies.`} /></p>
+            <FootnoteRef number={6} text={`SETH STEPHENS-DAVIDOWITZ,\nEverybody Lies.`} /></p>
 
           <ol>
             <li>Rags to Riches (rise);</li>
@@ -169,7 +168,7 @@ function Story() {
             falls, rises, falls, rises, falls, rises, falls, rises, falls, rises, falls, rises, falls, and then finally rises.</p>
 
           <p>Roy Clark
-            <FootnoteRef text={`ROY PETER CLARK,\nWriting Tools: 50 Essential Strategies for Every Writer.`} />
+            <FootnoteRef number={7} text={`ROY PETER CLARK,\nWriting Tools: 50 Essential Strategies for Every Writer.`} />
             lists a number of traditional story structures, many of them ancient archetypes:</p>
 
           <ol className="list-decimal list-inside mb-4 mt-4 font-rubik">
@@ -216,7 +215,7 @@ function Story() {
 
           <p>No discussion of storytelling would be complete without mentioning Joseph Campbell's universal 'myths,'  his most known being 'The Adventure of the Hero,'
             more commonly known as <i>'The Hero's Journey.'</i>
-            <FootnoteRef text={`JOSEPH CAMPBELL,\nThe Hero With A Thousand Faces.`} />
+            <FootnoteRef number={8} text={`JOSEPH CAMPBELL,\nThe Hero With A Thousand Faces.`} />
           </p>
 
           <p>Campbell argues that virtually every story (including folk tales, mythologies and fairy tales) is a variation on his formula.</p>
@@ -232,14 +231,14 @@ function Story() {
           <h2 id="post-myths-and-misconceptions">1.5 Myths and Misconceptions</h2>
           <h3>1.5.1 Write What You Know</h3>
           <p>Writers are commonly instructed to 'Write what [they] know.' But, as Alice LaPlante says, this can be limiting.
-            <FootnoteRef text={`ALICE LaPLANTE,\nThe Making of a Story: A Norton Guide to Creative Writing.`} />
+            <FootnoteRef number={9} text={`ALICE LaPLANTE,\nThe Making of a Story: A Norton Guide to Creative Writing.`} />
             <i>"Write about what you don't know about what you know," </i> Eudora Welty suggests. Take what you know and create a mystery from it; you might see your accountant
             neighbour leave at one in the morning every Saturday, but where is he/she going?</p>
 
           <p>You can write anything you want. Stephen Crane wrote about the American Civil War in The Red Badge of Courage, even though he'd never been to war.
             Your writing will be better if you research your chosen topic/s first, or while writing. Don't let anyone discourage you from writing about something you have not personally experienced,
             otherwise you risk writing nothing more ambitious than what Robert Mckee
-            <FootnoteRef text={`ROBERT MCKEE,\nStory: Substance, Structure, Style and the Principles of Screenwriting.`} />
+            <FootnoteRef number={10} text={`ROBERT MCKEE,\nStory: Substance, Structure, Style and the Principles of Screenwriting.`} />
             calls 'the personal story,' — basically a fictionalized diary entry.</p>
 
           <h3>1.5.2 	Don't Take Ideas from Other Writers</h3>
@@ -254,7 +253,7 @@ function Story() {
             will mask your tracks, burying the echoes of one author under the echoes of all the others, and making it less clear where one 'stolen' idea begins and another ends;</p>
           <p>Note: Avoid slavishly copy-pasting ideas, even in mass volume. A ton of shit is no less shit than an ounce of shit. Borrow ideas lots of ideas, yes, but borrow selectively. If you think purely having read thousands of stories makes
             you a better writer, note what Robert McKee
-            <FootnoteRef text={`ROBERT MCKEE,\nStory: Substance, Structure, Style and the Principles of Screenwriting.`} />
+            <FootnoteRef number={11} text={`ROBERT MCKEE,\nStory: Substance, Structure, Style and the Principles of Screenwriting.`} />
             says about writing 'instinct':</p>
 
           <div className="quote-box">
@@ -262,13 +261,13 @@ function Story() {
               reading and watching. The unschooled writer calls this "instinct," but it's merely habit and it's rigidly limiting…But the haphazard groping toward or revolt against the sum of unconsciously ingrained repetitions is not, in any sense, technique, and leads to screenplays
               clogged with clichés of either the commercial or the art house variety." </p>
             <p><i>— Robert McKee</i>
-            <FootnoteRef text={`ROBERT MCKEE,\nStory: Substance, Structure, Style and the Principles of Screenwriting.`} />
+            <FootnoteRef number={12} text={`ROBERT MCKEE,\nStory: Substance, Structure, Style and the Principles of Screenwriting.`} />
             </p>
           </div>
 
           <h5>(2) Steal Further Back</h5>
           <p>There's a variation on the above: <i>"If we steal thoughts from the moderns, it will be cried down as plagiarism; if from the ancients, it will cried up as erudition"</i>
-            <FootnoteRef text={`REVEREND CHARLES CALEB COLTON.`} />
+            <FootnoteRef number={13} text={`REVEREND CHARLES CALEB COLTON.`} />
             So if you want to take from 'Dracula', don't stop with Dracula itself, but read the origin myths and real life historical background which gave rise to the story.</p>
 
           <h5>(3) Aim Lower</h5>
@@ -305,7 +304,7 @@ function Story() {
           <p>Misery, Conflict and Struggle are the lifeblood of captivating story. If you don't want to write about those things, or you can't, your story won't be worth telling.</p>
 
           <p>Robert McKee
-            <FootnoteRef text={`ROBERT MCKEE,\nStory: Substance, Structure, Style and the Principles of Screenwriting.`} />
+            <FootnoteRef number={14} text={`ROBERT MCKEE,\nStory: Substance, Structure, Style and the Principles of Screenwriting.`} />
             puts it better:</p>
 
           <div className="quote-box">
@@ -315,7 +314,7 @@ function Story() {
             <p>The latter are tedious portraits written in reaction against conflict itself. These writers take the Pollyanna view that life would really be nice ... if it weren't for conflict. Therefore, their films avoid it in favor of low-key depictions to suggest that if we learned to communicate a little better, be a little more charitable,
               respect the environment, humanity could return to paradise. But if history has taught us anything, it's that when toxic nightmare is finally cleaned up, the homeless provided shelter, and the world converted to solar energy, each of us will still be up to our eyebrows in mulch." </p>
             <p><i>— Robert McKee</i>
-            <FootnoteRef text={`ROBERT MCKEE,\nStory: Substance, Structure, Style and the Principles of Screenwriting.`} />
+            <FootnoteRef number={15} text={`ROBERT MCKEE,\nStory: Substance, Structure, Style and the Principles of Screenwriting.`} />
             </p>
           </div>
 
@@ -328,7 +327,7 @@ function Story() {
           <p>Compare with horror. Most horror is uniquely suited to written media because it's largely 'visual-avoidant' by undermining visual and direct information in favour of other forms (inference, sound, anecdote, etc). For instance, in horror, the last thing you want to do is give away the 'visual' or the 'sighting' prematurely (if at all). Not to say visual horror
             is ineffective — it has the intensity of fireworks, but unfortunately, also has the lifespan of fireworks. The visual horror creator has to keep contriving to put the source of horror out of sight 'until later.'</p>
           <p>The novel 'Bird Box'
-            <FootnoteRef text={`JOSH MALERMAN,\nBird Box.`} />
+            <FootnoteRef number={16} text={`JOSH MALERMAN,\nBird Box.`} />
             is a perfect example of visual-avoidant horror's efficacy: the plot involves monsters invading earth which, if you look at, you go crazy. A film requires a lot of narrative and camera gymnastics to get around this glaringly visual-avoidant plot point. Whereas, the same concept has no problem in literature: if it's not seen,
             it's not described. End of story.</p>
           <p>Same with crime fiction; it's purpose is to keep certain visual information (the criminal, the crime itself) hidden from you for as long as possible. This makes it literature-friendly.</p>

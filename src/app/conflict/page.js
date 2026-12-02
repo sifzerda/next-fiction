@@ -1,5 +1,4 @@
 // src/app/conflict.js
-"use client";
 import Link from "next/link";
 import Layout from '../../components/Layout';
 import CommentForm from '../../components/CommentForm';
@@ -43,7 +42,7 @@ function Conflict() {
           <div className="quote-box">
             <p>"Your character can't sit home passively and accidentally get a telephone call from friend Max, who then volunteers a crucial clue in the murder mystery. Your character has to think things over and then decide that he will call people seeking information. After calling several other people, he comes to Max on his list. He calls Max. Max doesn't want to tell him, but you make your character persist. Finally your character convinces Max to talk, and Max gives him the next clue." </p>
             <p><i>— Jack Bickham</i>
-              <FootnoteRef text={`JACK BICKHAM,\nThe 38 Most Common Fiction Writing Mistakes (And How To Avoid Them).`} />
+              <FootnoteRef number={1} text={`JACK BICKHAM,\nThe 38 Most Common Fiction Writing Mistakes (And How To Avoid Them).`} />
            </p>
             </div>
 
@@ -63,7 +62,7 @@ function Conflict() {
 
           <h2 id="post-types-of-conflict">5.3. Types of Conflict</h2>
           <p>Robert McKee outlines 3 types of conflict.
-            <FootnoteRef text={`ROBERT MCKEE,\nStory: Style, Structure, Substance, and the Principles of Screenwriting.`} />
+            <FootnoteRef number={2} text={`ROBERT MCKEE,\nStory: Style, Structure, Substance, and the Principles of Screenwriting.`} />
             You can distinguish these by whether it involves individuals or entities:</p>
 
           <h3>5.3.1 	Inner Conflicts</h3>
@@ -80,7 +79,7 @@ function Conflict() {
           <h2 id="post-conflict-does-not-equal-fight">5.4. Conflict ≠ Fight</h2>
           <p>Many people hear 'conflict' and immediately think of a fight: verbal or physical. The problem with this notion is that you put an overt fight in your story every time you want to add conflict, it will emotionally exhaust your reader, and make your characters implausibly argumentative, and by extension unlikeable. A better way of conceiving of conflict is in the context of a conflict of interest; like the scenario you may face where your professional duty is in opposition with your personal interest.</p>
           <p>Another misconception is that you need a 'big' scene to convey 'big' conflict. Often it's more effective to convey big conflict through small scenes. Look at this example:
-            <FootnoteRef text={`HARPER LEE,\nTo Kill A Mockingbird.`} />
+            <FootnoteRef number={3} text={`HARPER LEE,\nTo Kill A Mockingbird.`} />
           </p>
 
           <div className="custom-box">
@@ -105,16 +104,16 @@ function Conflict() {
           <h3>5.4.2 	Promise a Difficult Decision</h3>
           <p>You don't need to write in a fight scene to make conflict. You may merely pose a zero-sum-game choice to the protagonist. The problem with doing that is you require the protagonist to choose; and once the choice is made, the conflict dissipates. The conflict is stronger before the protagonist makes the choice. So consider inserting conflict through subtext and promise, which may then eventually culminate and get resolved by a confrontation. And the purpose of this subtext and promise is to remind your reader that there will be a confrontation.</p>
           <p>The decision may play out in different ways. One, the protagonist may anguish over the inevitable decision long before it happens. An example of this is in The Jungle Book,
-            <FootnoteRef text={`RUDYARD KIPLING,\nThe Jungle Book.`} />
+            <FootnoteRef number={4} text={`RUDYARD KIPLING,\nThe Jungle Book.`} />
             where, throughout the story, Mowgli's conflict is that he is torn between living amongst the animals rather than living amongst humans. He gradually shows more interest in returning to humankind, and, when the animals become alienated from him, ultimately returns to the human village. Two, the decision may come prematurely, and the protagonist makes an impulsive choice, and the conflict occurs for long after, whereon the protagonist realizes the full consequences of their choice. An example of this is in A Separate Peace,
-            <FootnoteRef text={`JOHN KNOWLES,\nA Separate Peace.`} />
+            <FootnoteRef number={5} text={`JOHN KNOWLES,\nA Separate Peace.`} />
             where Gene's conflict is his feeling guilty throughout the story for Phinny's accident and injury at the beginning of the story (and ultimately death).</p>
 
           <hr /> {/* ---------------------------------------------------------*/}
 
           <h2 id="post-how-to-create-conflict">5.5. How to Create Conflict</h2>
           <p>Robert Meredith and John Fitzgerald  provide a step by step method of creating conflict:
-            <FootnoteRef text={`ROBERT MEREDITH AND JOHN FITZGERALD,\nStructuring Your Novel: From Basic Idea to Finished Manuscript (Everyday Handbook).`} />
+            <FootnoteRef number={6} text={`ROBERT MEREDITH AND JOHN FITZGERALD,\nStructuring Your Novel: From Basic Idea to Finished Manuscript (Everyday Handbook).`} />
           </p>
 
           <h3>5.5.1 	Conflict with Environment</h3>

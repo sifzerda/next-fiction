@@ -1,5 +1,4 @@
 // src/app/suspense.js
-"use client";
 import Layout from '../../components/Layout';
 import CommentForm from '../../components/CommentForm';
 import CommentList from '../../components/CommentList';
@@ -46,7 +45,7 @@ function Suspense() {
           <h2 id="post-storytelling">13.1 What is Suspense?</h2>
           <p>Suspense is basically just holding off on resolving conflict or answering plot-related questions for as long as possible. It's necessary if you want the reader to keep reading until the end. </p>
           <p>Burnett and Burnett
-            <FootnoteRef text={`HALLIE BURNETT AND WHIT BURNETT,\nFiction Writer's Handbook.`} />
+            <FootnoteRef number={1} text={`HALLIE BURNETT AND WHIT BURNETT,\nFiction Writer's Handbook.`} />
             says suspense is “that half-revealed something which makes us ask for more,” and is ‘essential' even if only “a matter of how a girl will make up her mind, or a young man turn his back on his fears.”</p>
 
           <hr /> {/* ---------------------------------------------------------*/}
@@ -56,7 +55,7 @@ function Suspense() {
           <p>The problem is your conflict risks going ‘cold' for the reader; they might assume the conflict is of no importance and probably won't be resolved by the end, and subsequently stop reading.</p>
           <p>Alternatively, you want to provide build ups of suspense on the way to the resolution; making small promises which add up to your resolution being really worthwhile, whilst reminding the reader that the conflict hasn't been forgotten, and teasing that the end will provide the answer.</p>
           <p>I like Sol Stein's
-            <FootnoteRef text={`SOL STEIN,\nOn Writing.`} />
+            <FootnoteRef number={2} text={`SOL STEIN,\nOn Writing.`} />
             workmanlike definition of suspense as where the reader wants something to happen and it isn't happening yet, or the reader wants something to stop, and it doesn't. However, it doesn't capture the variety of ways you can invite suspense into your story. The reader might: </p>
           <ol>
             <li>Want something to happen, or </li>
@@ -75,7 +74,7 @@ function Suspense() {
           <h3>13.3.1 What Is Tension?</h3>
           <p>Sol Stein defines this as a separate concept from suspense. I tend to think of it as an offshoot of suspense, or suspense in miniature. Generally, suspense refers to the protraction of the main plotline. Tension refers to the little obstacles which are auxiliary to the main plotline, but still delay the main plotline's resolution.</p>
           <p>Here's what suspense is not:
-            <FootnoteRef text={`STEPHEN KING,\nThe Dead Zone.`} />
+            <FootnoteRef number={3} text={`STEPHEN KING,\nThe Dead Zone.`} />
           </p>
 
           <div className="quote-box">
@@ -88,7 +87,7 @@ function Suspense() {
           <p>You can increase tension merely by rearranging sentences and how information is delivered – this affects pacing, i.e. protracting or delaying how quickly narrative points are resolved. </p>
           <p>Generally, to increase tension, make the pacing frustrate the protagonist's intention. If your protagonist needs time, speed the pacing up. If your protagonist needs to be fast, slow the pacing down.</p>
           <p>You slow pacing by adding detail. A way to speed pacing up is what Sol Stein calls ‘skipping for effect'. This is where you selectively omit information. For example:
-            <FootnoteRef text={`JOHN CHEEVER,\nThe Country Husband.`} /></p>
+            <FootnoteRef number={4} text={`JOHN CHEEVER,\nThe Country Husband.`} /></p>
 
           <div className="quote-box">
             <p className="italic">He washed his body, shaved his jaws, drank his coffee, and missed the seven-thirty-one.</p>
@@ -120,7 +119,7 @@ function Suspense() {
           <h3>13.4.2 	Why is it important?</h3>
 
           <p>Roy Clark
-            <FootnoteRef text={`ROY PETER CLARK,\nWriting Tools: 50 Essential Strategies for Every Writer.`} />
+            <FootnoteRef number={5} text={`ROY PETER CLARK,\nWriting Tools: 50 Essential Strategies for Every Writer.`} />
             lists three reasons to manipulate a story's pacing:</p>
 
           <ol>
@@ -156,7 +155,7 @@ function Suspense() {
 
           <div className="quote-box">
             <p><i>The dance floor eventually gets crowded, mostly with guys, but the vibe is good. I have about ninety beers as another incredible African sky turns from blue to orange to purple to black. The music gets louder and more insistent. I soldier through broken conversations with drunken strangers.
-              <FootnoteRef text={`CHUCK THOMPSON,\nTo Hellholes and Back.`} />
+              <FootnoteRef number={6} text={`CHUCK THOMPSON,\nTo Hellholes and Back.`} />
             </i></p>
           </div>
 

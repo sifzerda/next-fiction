@@ -1,5 +1,4 @@
 // src/app/theLastWords.js
-"use client";
 import Link from "next/link";
 import Layout from '../../components/Layout';
 import CommentForm from '../../components/CommentForm';
@@ -59,7 +58,7 @@ function TheLastWords() {
           <div className="quote-box">
             <p>Your endings will be better if you remember that other parts of your story need endings, too. Sentences have endings. Paragraphs have endings. [And]…each of these mini-endings anticipates your finale</p>
             <p></p><i>— Roy Clark
-              <FootnoteRef text={`ROY PETER CLARK,\nWriting Tools: 50 Essential Strategies for Every Writer.`} /></i>
+              <FootnoteRef number={1} text={`ROY PETER CLARK,\nWriting Tools: 50 Essential Strategies for Every Writer.`} /></i>
           </div>
 
           <p>This is not referring to the words that come at the end of the sentences and paragraphs, but sentences and paragraphs throughout your writing.</p>

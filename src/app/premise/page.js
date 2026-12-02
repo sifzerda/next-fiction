@@ -1,5 +1,4 @@
 // src/app/premise.js
-"use client";
 import Layout from '../../components/Layout';
 import CommentForm from '../../components/CommentForm';
 import CommentList from '../../components/CommentList';
@@ -76,13 +75,13 @@ function Premise() {
           <div className="custom-box">
             <ol>
               <li>What if a cynical ghost hunting skeptic was in a genuinely haunted house?
-                <FootnoteRef text={`STEPHEN KING,\n1408.`} />
+                <FootnoteRef number={1} text={`STEPHEN KING,\n1408.`} />
               </li>
               <li>What if an intellectually handicapped man was in an experiment that made him a genius?
-                <FootnoteRef text={`DANIEL KEYES,\nFlowers for Algernon.`} />
+                <FootnoteRef number={2} text={`DANIEL KEYES,\nFlowers for Algernon.`} />
               </li>
               <li>What if a typical, conservative 1950s breadwinning husband started physically shrinking?
-                <FootnoteRef text={`RICHARD MATHESON,\nThe Incredible Shrinking Man.`} />
+                <FootnoteRef number={3} text={`RICHARD MATHESON,\nThe Incredible Shrinking Man.`} />
               </li>
             </ol>
           </div>
@@ -226,14 +225,14 @@ function Premise() {
           <div className="quote-box">
             <p>“Good stories need an engine, a question the story answers for the reader. Who done it? Guilty or not guilty? Who will win the race? Which man will she marry? Will the hero escape, or die trying? Good questions drive good stories.” </p>
             <p><i>— Roy Clark</i>
-              <FootnoteRef text={`ROY CLARK,\nWriting Tools: 50 Essential Strategies for Every Writer.`} />
+              <FootnoteRef number={4} text={`ROY CLARK,\nWriting Tools: 50 Essential Strategies for Every Writer.`} />
               </p>
             </div>
 
           <div className="quote-box">
             <p>"Plant little queries along the way, little hints and teasers. Then answer them one by one, substituting new queries as you do." </p>
             <p><i>— David Carroll</i>
-              <FootnoteRef text={`DAVID CARROLL,\nA Manual of Writer's Tricks.`} />
+              <FootnoteRef number={5} text={`DAVID CARROLL,\nA Manual of Writer's Tricks.`} />
               </p>
             </div>
 
@@ -247,7 +246,7 @@ function Premise() {
           <p>Insinuating that a side character is hiding a secret is not a live issue. But, insinuating that a side character is hiding a secret from the protagonist, which bears on the plot, is a live issue. Other times, the reader already knows the answer to the live issue's question, they just want to see it play out — that's also acceptable, as long as you ask the right question.</p>
           <p>It's critical to structure your plot with live issues. Without, your story will be a guaranteed flop. You literally fail to provide your reader any reason to read it.</p>
           <p>Sphere by Michael Crichton,
-            <FootnoteRef text={<><em>Sphere</em>, Universal Pictures, (1998). Based on the novel by <span className="uppercase font-bold text-yellow-400">MICHAEL CRICHTON</span>.</>} />
+            <FootnoteRef number={6} text={<><em>Sphere</em>, Universal Pictures, (1998). Based on the novel by <span className="uppercase font-bold text-yellow-400">MICHAEL CRICHTON</span>.</>} />
             is a good example of a plot structured with live issues. The main plot issue is: What is the Sphere? Wisely, the novel does not limit itself that question. Each chapter raises a new question/s to continue to feed the reader's interest and reward their continued reading. Examples of live issues raised throughout:</p>
           <h3>2.4.2 	Examples of live issues</h3>
 
@@ -274,7 +273,7 @@ function Premise() {
 
           <p>With each new question raised, you get increasingly pumped for the conclusion, which you expect to answer all these questions, and it does. Also, although different questions are answered at different times, Crichton never answers all his questions; there is always at least one question open. Even better, some of the answers actually raise more questions. Lastly, the ending does not directly answer all of the questions, but throughout the story, enough information is provided for the reader to answer those questions themselves — this is a great way to encourage multiple reading, or just keeping the story in your reader's mind to encourage discussion with others, and possibly recommendation.</p>
           <p>Ira Levin is another author skilled at using live issues, see for instance in the Stepford Wives:
-            <FootnoteRef text={`IRA LEVIN,\nThe Stepford Wives.`} />
+            <FootnoteRef number={7} text={`IRA LEVIN,\nThe Stepford Wives.`} />
           </p>
           <div className="custom-box">
             <ol>

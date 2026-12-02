@@ -1,5 +1,4 @@
 // src/app/herojourney.js
-"use client";
 import Layout from '../../components/Layout';
 import CommentForm from '../../components/CommentForm';
 import CommentList from '../../components/CommentList';

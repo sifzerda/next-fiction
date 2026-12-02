@@ -2,19 +2,12 @@
 "use client";
 
 import React, { useState, useRef, useEffect } from "react";
-import useFootnoteStore from '../utils/footnoteStore.js';
 
-function FootnoteRef({ text }) {
-  const getNextFootnoteNumber = useFootnoteStore(state => state.getNextFootnoteNumber);
-  const indexRef = useRef(null);
+function FootnoteRef({ number, text }) {
   const citationRef = useRef(null);
   const [hovered, setHovered] = useState(false);
   const [locked, setLocked] = useState(false);
   const [positionLeft, setPositionLeft] = useState(false);
-
-  if (indexRef.current === null) {
-    indexRef.current = getNextFootnoteNumber();
-  }
 
   useEffect(() => {
     if ((hovered || locked) && citationRef.current) {
@@ -51,7 +44,7 @@ function FootnoteRef({ text }) {
           ${hovered || locked ? 'text-black' : 'text-midBlue'}
         `}
       >
-        {indexRef.current}
+        {number}
       </sup>
 
       {(hovered || locked) && (

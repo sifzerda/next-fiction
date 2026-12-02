@@ -1,5 +1,4 @@
 // src/app/pov.js
-"use client";
 import Layout from '../../components/Layout';
 import CommentForm from '../../components/CommentForm';
 import CommentList from '../../components/CommentList';
@@ -43,7 +42,7 @@ function POV() {
 
           <h2 id="post-first-person">14.2: First Person</h2>
           <p>The narrator is your main character themselves, e.g.
-            <FootnoteRef text={`SOL STEIN,\nOn Writing.`} />
+            <FootnoteRef number={1} text={`SOL STEIN,\nOn Writing.`} />
           </p>
 
           <div className="custom-box">
@@ -121,7 +120,7 @@ function POV() {
 
           <div className="custom-box">
             <p className="italic">Sarah saw Kevin look longingly at Mary, as if hoping she would notice him. Mary not only noticed him, she said: “I wish you would take me in your arms.” Then Sarah noticed Mary's mother watching from the window, and wondered if Mary's mother thought Kevin and Mary were a perfect match.
-              <FootnoteRef text={`SOL STEIN,\nOn Writing.`} /></p>
+              <FootnoteRef number={2} text={`SOL STEIN,\nOn Writing.`} /></p>
           </div>
 
           <hr /> {/* ---------------------------------------------------------*/}
@@ -158,12 +157,12 @@ function POV() {
 
           <div className="quote-box">
             <p className='italic'>"Think of the Sherlock Holmes stories—who is narrating? Watson. Why? Because this allows Conan Doyle to withhold what Holmes is thinking from the audience."
-              <FootnoteRef text={`BOB MAYER,\n70 Solutions to Common Writing Mistakes.`} />
+              <FootnoteRef number={3} text={`BOB MAYER,\n70 Solutions to Common Writing Mistakes.`} />
             </p>
           </div>
 
           <p>Jack Hart provides an anecdote illustrating the importance of selecting the correct point of view:
-            <FootnoteRef text={`JACK HART,\nStorycraft: Complete Guide to Writing Narrative Nonfiction.`} />
+            <FootnoteRef number={4} text={`JACK HART,\nStorycraft: Complete Guide to Writing Narrative Nonfiction.`} />
           </p>
 
           <div className="quote-box">

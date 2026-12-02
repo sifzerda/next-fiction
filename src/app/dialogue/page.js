@@ -1,6 +1,5 @@
 // src/app/dialogue.js
 
-"use client";
 
 import Layout from '../../components/Layout';
 import CommentForm from '../../components/CommentForm';
@@ -41,7 +40,7 @@ function Dialogue() {
           <div className="custom-box">
             <p>[Every bit of] <i>dialogue has the obligation to advance the story</i> [.]</p>
             <p><i>— Hallie & Whit Burnett.</i>
-              <FootnoteRef text={`HALLIE BURNETT & WHIT BURNETT,\nThe Art of Fiction.`} />
+              <FootnoteRef number={1} text={`HALLIE BURNETT & WHIT BURNETT,\nThe Art of Fiction.`} />
             </p>
           </div>
 
@@ -58,7 +57,7 @@ function Dialogue() {
           <h2 id="post-brevity">12.2: Brevity</h2>
           <p>Dialogue should be written with brevity — less is more. Writing can be dialogue-driven, however, my personal rule is to get away with writing the least amount without compromising meaning. That may even mean cutting dialogue altogether in favour of describing that character's behaviour (description – of action; not in general – should be given priority over dialogue, i.e. show don't tell). </p>
           <p>Sol Stein explains, “For the reader, dialogue is meant to be experienced [absorbed immediately], not studied [laboured over and re-read]. Some of the dialogue I see in manuscript is involuted, complex, difficult to digest in a quick reading. Halting over a line of dialogue can interrupt the reader's experience.” Don't put “thoughts within thoughts. That characteristic doesn't work in dialogue because thoughts within thoughts put the reader into a deciphering rather than an experiencing mode. Dialogue that is short, snappy, punchy, engages other characters as well as the reader.”
-            <FootnoteRef text={`SOL STEIN,\nHow To Grow A Novel.`} /></p>
+            <FootnoteRef number={2} text={`SOL STEIN,\nHow To Grow A Novel.`} /></p>
           <p>Here's an example of word-cutting:</p>
 
           <h4>A. Verbose Example:</h4>
@@ -90,7 +89,7 @@ function Dialogue() {
 
           <h2 id="post-make-dialogue-oblique">12.3: Make Dialogue Oblique</h2>
           <p>You want dialogue to create conflicts but also protract tension. To achieve the first, dialogue should be confrontational. To achieve the second, it should be indirect – Sol Stein uses the term ‘oblique'. This means dialogue doesn't directly reveal what the speaker is actually thinking. Dialogue is like a game of tennis. The oblique return, says Sol Stein,
-            <FootnoteRef text={`SOL STEIN,\nHow To Grow A Novel.`} />
+            <FootnoteRef number={3} text={`SOL STEIN,\nHow To Grow A Novel.`} />
             is the return of the ball somewhere else than where it is expected. Oblique dialogue is more interesting and dynamic. It turns ‘words' into a ‘character', fleshes out characters, makes them sound as if their hiding things, and therefore makes the reader want to learn more about them. </p>
 
           <h3>12.3.1 	Dialectical Dialogue / 'Dodgem' Dialogue</h3>
@@ -110,7 +109,7 @@ function Dialogue() {
           <ul className="bullets">
             <li>One evening Ethel asked, "Katie, would you like to come to the barnyard?"</li>
             <li>"Yes, I would," I answered.
-              <FootnoteRef text={`BEVERLY HOPWOOD,\nKatie and Ozzie.`} />
+              <FootnoteRef number={4} text={`BEVERLY HOPWOOD,\nKatie and Ozzie.`} />
             </li>
           </ul>
 
@@ -133,7 +132,7 @@ function Dialogue() {
           </ul>
 
           <p>Here are some examples from Sol Stein:
-            <FootnoteRef text={`SOL STEIN,\nHow To Grow A Novel.`} />
+            <FootnoteRef number={5} text={`SOL STEIN,\nHow To Grow A Novel.`} />
           </p>
 
           <h4>Bad Dialogue:</h4>
@@ -286,7 +285,7 @@ function Dialogue() {
           <div className="quote-box">
             <p className="mb-0">“That's what happens in life. Each of us enters into conversation with another person with a script that is different from the other person's script. The frequent result is disagreement and conflict—disagreeable in life and invaluable in writing, for conflict is the ingredient that makes action dramatic.”</p>
             <p><i>— Sol Stein </i>
-              <FootnoteRef text={`SOL STEIN,\nHow To Grow A Novel.`} />
+              <FootnoteRef number={6} text={`SOL STEIN,\nHow To Grow A Novel.`} />
             </p>
           </div>
 
@@ -294,7 +293,7 @@ function Dialogue() {
           <div className="quote-box">
             <p className="mb-0">“You are imagining a scene with two characters. Before you write the scene, make a note as to the “script” or tack (keep it simple) of the first character and then of the second character. Make sure the scripts are different and at odds. Only you will be privy to the scripts of both characters. Let them play out the scene in front of you as you write. And if you have a third character in the scene, give that character a script different from the other two.” </p>
             <p><i>— Sol Stein </i>
-              <FootnoteRef text={`SOL STEIN,\nHow To Grow A Novel.`} />
+              <FootnoteRef number={7} text={`SOL STEIN,\nHow To Grow A Novel.`} />
             </p>
           </div>
           <p>The 'script' is information or knowledge or maybe a mere suspicion; it may be something your character was previously told, or a conclusion from direct experience. It doesn't matter which character's information is 'true' – if either – only that they're not irrational for believing it. </p>
@@ -306,7 +305,7 @@ function Dialogue() {
           <div className="quote-box">
             <p className="mb-0">“Hello,” he lied. </p>
             <p><i>— Don Carpenter (quoting a Hollywood agent) </i>
-              <FootnoteRef text={`MARK EDWARD,\nPsychic Blues.`} />
+              <FootnoteRef number={8} text={`MARK EDWARD,\nPsychic Blues.`} />
             </p>
           </div>
 
@@ -344,7 +343,7 @@ function Dialogue() {
           </div>
 
           <p>Here is a scene just in dialogue. Notice how you can hear the tones of voice just by the wording alone, absent attribution:
-            <FootnoteRef text={`MICHAEL CRICHTON,\nPrey.`} />
+            <FootnoteRef number={9} text={`MICHAEL CRICHTON,\nPrey.`} />
           </p>
 
           <div className="quote-box">
@@ -381,7 +380,7 @@ function Dialogue() {
           </ol>
 
           <p>To illustrate, this is an example of bad dialogue from a film
-            <FootnoteRef text={<><em>Alive</em>, Island Pictures, (1993).</>} />
+            <FootnoteRef number={10} text={<><em>Alive</em>, Island Pictures, (1993).</>} />
           </p>
 
           <p>A man is vigorously trying to free a trapped woman, who screams in pain. Another man says:</p>
@@ -446,7 +445,7 @@ function Dialogue() {
           <h2 id="post-dont-take-sides">12.11: Don't Take Sides</h2>
           <p>Sol Stein discourages taking sides with one party in dialogue exchange, and if
             <i>“you find yourself wedded to the beliefs of one of the characters, try your damndest to make the other character win the argument.”</i>
-            <FootnoteRef text={`SOL STEIN,\nStein on Writing.`} />
+            <FootnoteRef number={11} text={`SOL STEIN,\nStein on Writing.`} />
           </p>
 
           <hr /> {/* ---------------------------------------------------------*/}
@@ -456,7 +455,7 @@ function Dialogue() {
             'The Shining', where the bartender's dialogue is only summarized, not spoken. This implies the bartender does not literally speak; he is ghost,
             or an invention of the protagonist's psychosis. That's an extreme example.</p>
           <p>Here is another example:
-            <FootnoteRef text={`KATE BRAVERMAN,\nTall Tales from the Mekong Delta.`} />
+            <FootnoteRef number={12} text={`KATE BRAVERMAN,\nTall Tales from the Mekong Delta.`} />
           </p>
           <div className="quote-box">
             <p><i>“I'm Lenny,” he said, extending his hand. “What's your name?”

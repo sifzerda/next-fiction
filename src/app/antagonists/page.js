@@ -1,5 +1,4 @@
 // src/app/antagonists.js
-"use client";
 import Layout from '../../components/Layout';
 import CommentForm from '../../components/CommentForm';
 import CommentList from '../../components/CommentList';
@@ -94,14 +93,14 @@ function Antagonists() {
           <p>You may have both antagonistic forces in your story: the protagonist progresses past contrary sub-antagonists until finally facing off against the contradictory head antagonist.</p>
           <p>Alternatively, your head antagonist starts off contrary, but transforms into a contradictory antagonist by the end.</p>
           <p>If you find your protagonist too ‘good' and your antagonist too ‘evil', Sol Stein suggests thinking of “the protagonist and the antagonist as two antagonists [against each other, and] each of whom should be given his due[...] it makes for more credible conflict.” And don&apos;t forget, “the better the villain, the greater the contest and the hero&apos;s victory.”
-            <FootnoteRef text={`SOL STEIN,\nHow To Grow A Novel.`} /></p>
+            <FootnoteRef number={1} text={`SOL STEIN,\nHow To Grow A Novel.`} /></p>
 
           <hr /> {/* ---------------------------------------------------------*/}
 
           <h2 id="post-the-negation-of-a-negation">16.5: The Negation of a Negation</h2>
 
           <p>This is a concept introduced by Robert McKee.
-            <FootnoteRef text={`ROBERT MCKEE,\nStory: Style, Structure, Substance, and the Principles of Screenwriting.`} /></p>
+            <FootnoteRef number={2} text={`ROBERT MCKEE,\nStory: Style, Structure, Substance, and the Principles of Screenwriting.`} /></p>
           <p>Think of the antagonist as basically the negation of the protagonist. The protagonist stands for certain values. Whatever they are, the antagonist stands for the opposite value/s. Some examples are: truth/deception; justice/injustice; idealism/materialism; love/power; money/integrity…etc.</p>
           <p>A more effective, even sublime, antagonist is ‘the negation of a negation.' This is where the antagonistic forces go even further than negation, making even the original antagonist look good by comparison. A ‘neg x neg' turns the original pos/neg dichotomy on its head.</p>
 

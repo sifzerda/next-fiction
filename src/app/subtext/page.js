@@ -1,5 +1,4 @@
 // src/app/subtext.js
-"use client";
 import Layout from '../../components/Layout';
 import CommentForm from '../../components/CommentForm';
 import CommentList from '../../components/CommentList';
@@ -39,7 +38,7 @@ function Subtext() {
           <p>One way of thinking of it; Subtext conveys that people cohabit two worlds simultaneously: one of present reality, of words, sights, sounds and activity. And a second; the inner world of conscious and subconscious thought, desire, impulse and emotion.</p>
           <p>When your characters are in a position where they wouldn't realistically express what they mean, you use subtext to communicate.</p>
           <p>Example:
-            <FootnoteRef text={<><em>War of the Worlds</em>, Paramount Pictures / DreamWorks Pictures, (2005).</>} />
+            <FootnoteRef number={1} text={<><em>War of the Worlds</em>, Paramount Pictures / DreamWorks Pictures, (2005).</>} />
           </p>
 
           <div className="quote-box">
@@ -60,10 +59,10 @@ function Subtext() {
           </div>
 
           <p>Another example: In Flowers for Algernon,
-            <FootnoteRef text={`DANIEL KEYES,\nFlowers for Algernon.`} />
+            <FootnoteRef number={2} text={`DANIEL KEYES,\nFlowers for Algernon.`} />
             the main character is developing new romantic interest in the love interest, but doesn't consciously realise it (yet). The protagonist idly reminisces; ‘she looked younger than I remembered.' That is the textual/primary meaning, while the secondary/subtextual meaning is that he finds her more physically attractive.</p>
           <p>Another example: In The Dead Zone,
-            <FootnoteRef text={`STEPHEN KING,\nThe Dead Zone.`} />
+            <FootnoteRef number={3} text={`STEPHEN KING,\nThe Dead Zone.`} />
             the secondary protagonist evaluates the relationship material of her date by thinking, ‘[He] never made [her] cry.' The subtext being that a previous boyfriend has.</p>
 
           <h3>10.1.1 Types of Subtext</h3>
@@ -78,7 +77,7 @@ function Subtext() {
           <p>This is where the subtextual meaning – although different to – is not in contradiction with the textual meaning. That is, both meanings can be taken together, without affecting each other.</p>
           <p>For example, the way a character describes their house may be subtext for the way the character subconsciously feels about themselves. Description of the interior may also suggest things about the character's mentality (messy, organized, artistic, etc). That the description/dialogue describes both the house and the character is not in contradiction – maybe the character intended the likeness. </p>
           <p>The title of the short story, ‘A Clean, Well-Lighted Place'
-            <FootnoteRef text={`ERNEST HEMINGWAY,\nWinner Take Nothing.`} />
+            <FootnoteRef number={4} text={`ERNEST HEMINGWAY,\nWinner Take Nothing.`} />
             is subtext for a person's place in the world, in that it's opposite (a dirty, disorganized, dark place) refers to the larger universe. </p>
 
           <h5>II. Contradictory</h5>

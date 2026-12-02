@@ -1,5 +1,4 @@
 // src/app/secondaryCharacters.js
-"use client";
 import Layout from '../../components/Layout';
 import CommentForm from '../../components/CommentForm';
 import CommentList from '../../components/CommentList';
@@ -60,7 +59,7 @@ function Marketing() {
           <h3>25.2.1 What Is Structure?</h3>
           <p>There is no separate section of ‘Structure' above, so it's worth defining here. It should have its own section because, in my opinion, it's the most important aspect of storytelling. </p>
           <p>The importance of structure is reflected in this comment on Dante's Inferno by translator John Ciardi: it's <i>"power is structural: everything relates to everything else."</i>
-            <FootnoteRef text={`DANTE ALIGHIERI,\nDante's Inferno. Translated by JOHN CIARDI.`} />
+            <FootnoteRef number={1} text={`DANTE ALIGHIERI,\nDante's Inferno. Translated by JOHN CIARDI.`} />
           </p>
           <p>Structure makes every part of a story fit into place like jigsaw pieces.</p>
           <p>Structure makes words into a story.</p>
@@ -68,7 +67,7 @@ function Marketing() {
           <p>Yet, a lot of people – including people who know how to write -- are ignorant of how important it is. </p>
 
           <p>Jack Hart says:
-            <FootnoteRef text={`JACK HART,\nStorycraft: Complete Guide to Writing Narrative Nonfiction.`} />
+            <FootnoteRef number={2} text={`JACK HART,\nStorycraft: Complete Guide to Writing Narrative Nonfiction.`} />
           </p>
 
           <div className="quote-box">
@@ -100,13 +99,13 @@ function Marketing() {
             <li>Story</li>
             <li>Series</li>
             <li>Multi-Series
-              <FootnoteRef text="This is where you have a separate series which is the sequel of another separate series, e.g. David Eddings' the Mallorean series is the sequel of his the Belgariad series." />
+              <FootnoteRef number={3} text="This is where you have a separate series which is the sequel of another separate series, e.g. David Eddings' the Mallorean series is the sequel of his the Belgariad series." />
             </li>
             <li>Multi-verse
-              <FootnoteRef text="This is where you have a canon of works (including series, prequels and spin-offs) set in the same story world, such as (in addition to the Mallorean and the Belgariad, Belgarath the Sorcerer, and <i>Polgara the Sorceress)." />
+              <FootnoteRef number={4} text="This is where you have a canon of works (including series, prequels and spin-offs) set in the same story world, such as (in addition to the Mallorean and the Belgariad, Belgarath the Sorcerer, and <i>Polgara the Sorceress)." />
             </li>
             <li>Mythos
-              <FootnoteRef text="This is where you have works set in the same story world, but including those not by the original author, e.g. the Lovecraft Mythos, created by or originating with H. P. Lovecraft but contributed to by authors such as Frank Belknap Long, August Derleth,  Robert Bloch, Robert E. Howard, and Clark Ashton Smith." />
+              <FootnoteRef number={5} text="This is where you have works set in the same story world, but including those not by the original author, e.g. the Lovecraft Mythos, created by or originating with H. P. Lovecraft but contributed to by authors such as Frank Belknap Long, August Derleth,  Robert Bloch, Robert E. Howard, and Clark Ashton Smith." />
             </li>
           </ol>
 
@@ -126,7 +125,7 @@ function Marketing() {
           <p>Bob Mayer says:</p>
           <div className="quote-box">
             <p className="indent-8 mb-2">“Some best-selling authors can crank out anything—which would not get published if a no-name author did it—and have it become a best seller,” and “[…] just because you can go to the bookstore and buy a best-selling book written by so-and-so, the famous writer, that does not mean you can write a similar book and get it published[…] there are many book number 5's from best-selling authors that if they were book number 1 from a new author, would not get published.”
-              <FootnoteRef text={`BOB MAYER,\nFiction Writers' Toolkit.`} />
+              <FootnoteRef number={6} text={`BOB MAYER,\nFiction Writers' Toolkit.`} />
             </p>
           </div>
 
@@ -293,7 +292,7 @@ function Marketing() {
 
           <h2 id="post-features-of-a-good-logline">24.3 Features of a Good Logline</h2>
           <p>Blake Snyder lists features of good loglines, including:
-            <FootnoteRef text={`BLAKE SNYDER,\nSave The Cat! Strikes Back: More Trouble For Screenwriters To Get Into...And Out Of.`} />
+            <FootnoteRef number={7} text={`BLAKE SNYDER,\nSave The Cat! Strikes Back: More Trouble For Screenwriters To Get Into...And Out Of.`} />
           </p>
 
           <h3>24.3.1 	Irony</h3>
@@ -314,9 +313,9 @@ function Marketing() {
           <p>Here are some more examples of ironic loglines:</p>
           <div className="quote-box">
           <p className="indent-8 mb-2">A cop comes to L.A. to visit his estranged wife and her office building is taken over by terrorists.
-            <FootnoteRef text={<><em>Die Hard</em>, 20th Century Fox, (1988).</>} /> </p>
+            <FootnoteRef number={8} text={<><em>Die Hard</em>, 20th Century Fox, (1988).</>} /> </p>
           <p className="indent-8 mb-2">A businessman falls in love with a hooker he hires to be his date for the weekend.
-            <FootnoteRef text={<><em>Pretty Woman</em>, Touchstone Pictures, (1990).</>} /> </p>
+            <FootnoteRef number={9} text={<><em>Pretty Woman</em>, Touchstone Pictures, (1990).</>} /> </p>
 </div>
           <h3>24.3.2 	Entire Story</h3>
           <p>A good logline will comprise a compelling mental picture. It will ignite the promise of your whole story, i.e. you know where it's going to go. You may not know down to precise detail, but you'll get the gist of the overall structure; the protagonist, their goal, their obstacle, and the possible outcome/s.</p>
@@ -352,12 +351,12 @@ function Marketing() {
           <p>He provides some example loglines for famous films:</p>
           <div className="quote-box">
             <p className="indent-8 mb-2">On the verge of another "suit and tie" assignment, a tomboy FBI agent goes undercover as a contestant in the American Miss Pageant; but when the pageant receives a new threat, she must learn to be a woman and tough before she's thrown off the case and out of the bureau.
-              <FootnoteRef text={<><em>Miss Congeniality</em>, Warner Bros., (2000).</>} />
+              <FootnoteRef number={10} text={<><em>Miss Congeniality</em>, Warner Bros., (2000).</>} />
             </p>
           </div>
 
           <div className="quote-box">
-            <p className="indent-8 mb-2">On the verge of returning to Earth after another routine mission, a rules-obssessed warrant officer lets an unknown alien species onto the ship; but when the creature kills one member of the crew and begins to grow in power, she must do what is right rather than what she's been told or else all on board will meet the same deadly fate<FootnoteRef text={<><em> Alien</em>, 20th Century Fox, (1979).</>} /></p>
+            <p className="indent-8 mb-2">On the verge of returning to Earth after another routine mission, a rules-obssessed warrant officer lets an unknown alien species onto the ship; but when the creature kills one member of the crew and begins to grow in power, she must do what is right rather than what she's been told or else all on board will meet the same deadly fate<FootnoteRef number={11} text={<><em> Alien</em>, 20th Century Fox, (1979).</>} /></p>
           </div>
 
           <p>You can also add some more elements to this ‘B Story' logline template: </p>
@@ -372,10 +371,10 @@ function Marketing() {
           <p>The hero's nemesis or obstacle, and subject to his own flaw.</p>
 
           <div className="quote-box">
-            <p className="indent-8 mb-2">On the verge of a divorce, a bullheaded street-smart cop is trapped in his wife's office building by terrorists and teams up with a 'desk cop' patrolman to thwart them; but when he taunts the terrorists, and risks exposing his hostage wife's identity, he must learn to adapt to change to outsmart the leader and stop what are really thieves from getting away with a billion-dollar heist.<FootnoteRef text={<><em>Die Hard</em>, 20th Century Fox, (1988).</>} /> </p>
+            <p className="indent-8 mb-2">On the verge of a divorce, a bullheaded street-smart cop is trapped in his wife's office building by terrorists and teams up with a 'desk cop' patrolman to thwart them; but when he taunts the terrorists, and risks exposing his hostage wife's identity, he must learn to adapt to change to outsmart the leader and stop what are really thieves from getting away with a billion-dollar heist.<FootnoteRef number={12} text={<><em>Die Hard</em>, 20th Century Fox, (1988).</>} /> </p>
           </div>
           <div className="quote-box">
-            <p className="indent-8 mb-2">On the verge of losing the girl he loves, a super-powered young man's abilities start to wane as a demented criminal he helped create begins to rain havoc on the city; but when he gives up his crime-fighting ways, he must learn what it means to make a promise, before more innocents die, to save his city from the criminal's super weapon. <FootnoteRef text={<><em>Spider-Man 2</em>, Columbia Pictures, (2004).</>} /> </p>
+            <p className="indent-8 mb-2">On the verge of losing the girl he loves, a super-powered young man's abilities start to wane as a demented criminal he helped create begins to rain havoc on the city; but when he gives up his crime-fighting ways, he must learn what it means to make a promise, before more innocents die, to save his city from the criminal's super weapon. <FootnoteRef number={13} text={<><em>Spider-Man 2</em>, Columbia Pictures, (2004).</>} /> </p>
           </div>
           <p>If you start with a logline you might want to reverse-engineer your story by structuring a plot around it, along with or in lieu of an E Chain or 3-turn structure. This means designing a couple of scenes to illustrate each element:</p>
 
@@ -444,7 +443,7 @@ function Marketing() {
           <p>In this age of loglines and elevator pitches we're pressured to think of our stories as single sentences which encapulate the entire plot. You can make your story idea so simple that it obliterates causation, which doesn't help in the planning stages, where you're trying to link necessary plot events together. </p>
 
           <p>Compare these summaries:
-            <FootnoteRef text={`JEFFREY EUGENIDES,\nThe Virgin Suicides.`} />
+            <FootnoteRef number={14} text={`JEFFREY EUGENIDES,\nThe Virgin Suicides.`} />
           </p>
 
           <h4>Logline #1</h4>
@@ -480,48 +479,48 @@ function Marketing() {
 
           <ul className="bullets">
             <li>It provokes debate and controversy, e.g. <i>Rape: A Love Story</i>
-              <FootnoteRef text={`JOYCE CAROL OATES,\nRape: A Love Story.`} />
+              <FootnoteRef number={15} text={`JOYCE CAROL OATES,\nRape: A Love Story.`} />
             </li>
             <li>It overturns commonly accepted moral positions, e.g. <i>Live and Let Die</i>
-              <FootnoteRef text={`IAN FLEMING,\nLive and Let Die.`} />
+              <FootnoteRef number={16} text={`IAN FLEMING,\nLive and Let Die.`} />
             </li>
             <li>It makes an oddly specific designation, e.g. <i>Fahrenheit 451</i> by Ray Bradbury</li>
             <li>It creates an image you don't normally see in real life, e.g. <i>Flow my tears, the policeman said</i>
-              <FootnoteRef text={`PHILIP K. DICK,\nFlow My Tears, the Policeman Said.`} />
+              <FootnoteRef number={17} text={`PHILIP K. DICK,\nFlow My Tears, the Policeman Said.`} />
             </li>
             <li>It suggests an answer to an age-old mystery, e.g. <i>The Da Vinci Code</i>
-              <FootnoteRef text={`DAN BROWN,\nThe Da Vinci Code.`} />
+              <FootnoteRef number={18} text={`DAN BROWN,\nThe Da Vinci Code.`} />
             </li>
             <li>It makes a witty or ironic observation, e.g. <i>When You Look Like Your Passport Photo, It's Time to Go Home</i>
-              <FootnoteRef text={`ERMA BOMBECK,\nWhen You Look Like Your Passport Photo, It's Time to Go Home.`} />
+              <FootnoteRef number={19} text={`ERMA BOMBECK,\nWhen You Look Like Your Passport Photo, It's Time to Go Home.`} />
             </li>
             <li>An evocation of something exotic, e.g. <i>Water for Elephants</i>
-              <FootnoteRef text={`SARAH GRUEN,\nWater for Elephants.`} />
+              <FootnoteRef number={20} text={`SARAH GRUEN,\nWater for Elephants.`} />
             </li>
           </ul>
 
           <p>Other effective titles:</p>
           <ul className="bullets">
             <li><i>Do Androids Dream of Electric Sheep? </i>
-              <FootnoteRef text={`PHILIP K. DICK,\nDo Androids Dream of Electric Sheep?`} />
+              <FootnoteRef number={21} text={`PHILIP K. DICK,\nDo Androids Dream of Electric Sheep?`} />
             </li>
             <li><i>I, Robot </i>
-              <FootnoteRef text={`ISAAC ASIMOV,\nI, Robot.`} />
+              <FootnoteRef number={22} text={`ISAAC ASIMOV,\nI, Robot.`} />
             </li>
             <li><i>I Have No Mouth and I Must Scream </i>
-              <FootnoteRef text={`HARLAN ELLISON,\nI Have No Mouth and I Must Scream.`} />
+              <FootnoteRef number={23} text={`HARLAN ELLISON,\nI Have No Mouth and I Must Scream.`} />
             </li>
             <li><i>Atlas Shrugged </i>
-              <FootnoteRef text={`AYN RAND,\nAtlas Shrugged.`} />
+              <FootnoteRef number={24} text={`AYN RAND,\nAtlas Shrugged.`} />
             </li>
             <li><i>The Postman Always Rings Twice </i>
-              <FootnoteRef text={`JAMES M. CAIN,\nThe Postman Always Rings Twice.`} />
+              <FootnoteRef number={25} text={`JAMES M. CAIN,\nThe Postman Always Rings Twice.`} />
             </li>
             <li><i>The Big Sleep </i>
-              <FootnoteRef text={`RAYMOND CHANDLER,\nThe Big Sleep.`} />
+              <FootnoteRef number={26} text={`RAYMOND CHANDLER,\nThe Big Sleep.`} />
             </li>
             <li><i>War of the Worlds </i>
-              <FootnoteRef text={`H. G. WELLS,\nWar of the Worlds.`} />
+              <FootnoteRef number={27} text={`H. G. WELLS,\nWar of the Worlds.`} />
             </li>
           </ul>
 

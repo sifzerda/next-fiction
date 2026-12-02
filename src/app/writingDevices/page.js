@@ -1,5 +1,4 @@
 // src/app/writingDevices.js
-"use client";
 import Layout from '../../components/Layout';
 import CommentForm from '../../components/CommentForm';
 import CommentList from '../../components/CommentList';
@@ -51,12 +50,12 @@ function WritersDevices() {
           <div className="quote-box">
             <p>“Make frequent promises that excitement or insight will soon be revealed to the reader. Sometimes an entire story can be made to turn on a single promise of things to come. In Treasure Island we are kept reading both by the tantalizing premise of buried treasure and the fact that somebody's going to find it. Will it be the pirates or Jim Hawkins's band?”</p>
             <p><i>— David Carroll</i>
-              <FootnoteRef text={`DAVID CARROLL,\nA Manual of Writer's Tricks.`} />
+              <FootnoteRef number={1} text={`DAVID CARROLL,\nA Manual of Writer's Tricks.`} />
             </p>
           </div>
 
           <p>Example, in context, Rick Blaine's
-            <FootnoteRef text={<><em>Casablanca</em>, Warner Bros., (1942).</>} />
+            <FootnoteRef number={2} text={<><em>Casablanca</em>, Warner Bros., (1942).</>} />
             "Of all the gin joints in all the towns in all the world, she walks into mine," is a promise that Ilsa and himself will interact later, and buried feelings will resurface.</p>
           <p>Subsequently denying the development of that idea constitutes 'blocking' - see below. </p>
           <p>Example: In Pet Sematary, by establishing that the 'Sematary' resurrects creatures, King makes an offer that a character will die and be resurrected. If the main character decided not to resurrect someone at the last minute, it would result in the offer being 'blocked' (below).</p>
@@ -89,7 +88,7 @@ function WritersDevices() {
           <h5>'Fortune Telling'</h5>
           <div className="quote-box">
             <p className="indent-8 mb-1">Tommy slid a Dunhill out of the packet, lit up and took a drag, all the while not knowing that he had less than six hours to live.
-              <FootnoteRef text={`STEPHEN KING,\nCarrie.`} /></p>
+              <FootnoteRef number={3} text={`STEPHEN KING,\nCarrie.`} /></p>
           </div>
 
           <h5>'Cryptic Gobbledygook'</h5>
@@ -107,7 +106,7 @@ function WritersDevices() {
             <p className='indent-8 mb-2'>“It's different here.”   </p>
             <p className='indent-8 mb-2'>“What does that mean?”   </p>
             <p className='indent-8 mb-2'>“You'll see,” she said, and crossed the road.
-              <FootnoteRef text={`JOHN LANGERMAN,\nThe Fisherman.`} /></p>
+              <FootnoteRef number={4} text={`JOHN LANGERMAN,\nThe Fisherman.`} /></p>
           </div>
 
           <hr /> {/* ---------------------------------------------------------*/}
@@ -138,7 +137,7 @@ function WritersDevices() {
           <h4>Example:</h4>
           <div className="custom-box">
             <p>In The Events At Poroth Farm
-              <FootnoteRef text={`T.E.D. Klein,\nThe Events At Poroth Farm.`} />
+              <FootnoteRef number={5} text={`T.E.D. Klein,\nThe Events At Poroth Farm.`} />
               at the beginning, the main character seems to be afraid of a young kid vigilantly sitting on the steps of the courthouse across the road from his motel. Obviously the question is – why? You need to read the subsequent story, where the main character escapes from a monster that can take over people's bodies to realise, by the end, that the monster may have caught up with the protagonist; it may now be the kid, waiting for the main character to leave his house.</p>
           </div>
 
@@ -213,7 +212,7 @@ function WritersDevices() {
           <div className="quote-box">
             <p className='indent-8 mb-2 italic'>[…] whoever could find out a fair, cheap, and easy method of making [destitute] children sound, useful members of the commonwealth, would deserve so well of the public as to have his statue set up for a preserver of the nation.</p>
             <p className='indent-8 mb-2'><i>I have been assured by a very knowing American of my acquaintance in London, that a young healthy child well nursed is at a year old a most delicious, nourishing, and wholesome food, whether stewed, roasted, baked, or boiled; and I make no doubt that it will equally serve in a fricassee or a ragout.</i>
-              <FootnoteRef text={`JONATHAN SWIFT,\nA Modest Proposal.`} />
+              <FootnoteRef number={6} text={`JONATHAN SWIFT,\nA Modest Proposal.`} />
             </p>
           </div>
 
@@ -225,7 +224,7 @@ function WritersDevices() {
           <p>This is where the audience or reader knows a critical piece of information – unknown by a character – which dramatically alters their perception of a situation. This is basically situational irony, except the reader has knowledge which allows them to perceive the irony of the situation before it actually happens.</p>
           <p>For example, in Romeo and Juliet, we know Juliet's intention to fake her death, where Romeo – failing to get the message – does not. This creates tragic irony when Romeo mistakes her for actually being dead, and kills himself.</p>
           <p>As Robert McKee
-            <FootnoteRef text={`ROBERT MCKEE,\nStory: Style, Structure, Substance, and the Principles of Screenwriting.`} />
+            <FootnoteRef number={7} text={`ROBERT MCKEE,\nStory: Style, Structure, Substance, and the Principles of Screenwriting.`} />
             says, like with symbolism, “to point at irony destroys it.” It cannot be obvious.  </p>
 
           <hr /> {/* ---------------------------------------------------------*/}
@@ -304,7 +303,7 @@ function WritersDevices() {
 
           <h2 id="post-21-7" className="blog-post-title">20.15: The Lover's Quarrel</h2>
           <p>This is a writing exercise from Sol Stein
-            <FootnoteRef text={`SOL STEIN,\nStein On Writing.`} />
+            <FootnoteRef number={8} text={`SOL STEIN,\nStein On Writing.`} />
             for application in romance scene/s. You aim to fill in the dialogue below which both conveys that the characters are in love, but are having a quarrel (without outright stating it). The more creatively you can suggest these pieces of information, the better. Try to work the dialogue into an imagined scene, setting or event. Here's a hint: the characters don't have to be talking directly at each other (could be making an observation or statement).</p>
 
           <h5>Lovers' Quarrel in Ten Brief Exchanges:</h5>
@@ -340,7 +339,7 @@ function WritersDevices() {
 
           <h2 className="blog-write-what-you-love">20.16: Write What You Love</h2>
           <p>This is a tip from Stephen King; ask yourself, “Am I Having Fun?”
-            <FootnoteRef text={`STEPHEN KING,\nChapter 1: Everything You Need To Know About Writing Successfully — in Ten Minutes, The Writer's Handbook 1988.`} />
+            <FootnoteRef number={9} text={`STEPHEN KING,\nChapter 1: Everything You Need To Know About Writing Successfully — in Ten Minutes, The Writer's Handbook 1988.`} />
             The answer needn't always be ‘yes.' But if it's never ‘yes,' then you have a problem. Go back to writing what you really enjoy.</p>
 
           {/* ============================================================= */}
