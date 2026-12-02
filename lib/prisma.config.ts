@@ -15,8 +15,8 @@ declare global {
 // Use a global variable to prevent multiple connections in dev
 const globalForPrisma: typeof globalThis & { prisma?: PrismaClient } = globalThis;
 
-export const prisma = new PrismaClient({ adapter });
+export const prisma = globalForPrisma.prisma ?? new PrismaClient({ adapter });
 
- if (process.env.NODE_ENV !== 'production') {
+if (process.env.NODE_ENV !== 'production') {
   globalForPrisma.prisma = prisma;
 }

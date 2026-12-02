@@ -37,7 +37,7 @@ function CommentForm() {
     }
 
     const decoded = decodeJWT(token);
-    if (decoded) {
+    if (decoded?.sub && decoded.exp > Date.now() / 1000) {
       setUser({ id: decoded.sub || decoded.userId, email: decoded.email });
     } else {
       console.error("❌ Invalid JWT.");
@@ -48,7 +48,8 @@ function CommentForm() {
   const handleSubmit = async (e) => {
     e.preventDefault();
     setMessage('');
-    if (!user) {
+    if (loading) return;
+    if (!user || !localStorage.getItem('token')) {
       setMessage('You must be logged in to comment.');
       return;
     }
@@ -66,7 +67,8 @@ function CommentForm() {
       if (res.ok) {
         setMessage('✅ Comment submitted!');
         setContent('');
-        window.location.reload();
+        const comment = await res.json();
+        window.dispatchEvent(new CustomEvent('comment-created', { detail: comment }));
       } else {
         const data = await res.json();
         setMessage(data.error || '❌ Submission failed');
@@ -94,6 +96,7 @@ function CommentForm() {
         onChange={(e) => setContent(e.target.value)}
         placeholder="Write your comment..."
         required
+        maxLength={10000}
       />
       <button type="submit"
         className="mt-6 inline-block px-4 py-2 bg-white text-midBlue rounded border border-midBlue shadow hover:bg-gray-200 hover:text-midBluey hover:border-midBluey transition"

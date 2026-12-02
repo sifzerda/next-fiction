@@ -7,30 +7,54 @@ function CommentList() {
   const [comments, setComments] = useState([]);
   const [loading, setLoading] = useState(true);
   const pathname = usePathname();
-  const page = pathname.replace('/', '') || 'home'; // default to "home" if "/"
+  const page = pathname.split('/')[1] || 'home'; // default to "home" if "/"
 
-useEffect(() => {
-  async function fetchComments() {
-    try {
-      const res = await fetch(`/api/comments?page=${page}`);
-      if (!res.ok) throw new Error('Failed to fetch');
-      const data = await res.json();
-      setComments(data);
-    } catch (error) {
-      console.error(error);
-    } finally {
-      setLoading(false);
+  const [error, setError] = useState(false);
+
+  useEffect(() => {
+    const controller = new AbortController();
+    let active = true;
+    let pending = [];
+    setLoading(true);
+    setError(false);
+    setComments([]);
+
+    function onCreated(event) {
+      const comment = event.detail;
+      if (comment.page !== page) return;
+      pending = [comment, ...pending];
+      setComments((current) => [comment, ...current.filter((item) => item.id !== comment.id)]);
     }
-  }
-  fetchComments();
-}, [page]);
+
+    async function fetchComments() {
+      try {
+        const res = await fetch(`/api/comments?page=${encodeURIComponent(page)}`, { signal: controller.signal });
+        if (!res.ok) throw new Error('Failed to fetch');
+        const data = await res.json();
+        if (active) setComments([...pending, ...data.filter((item) => !pending.some((comment) => comment.id === item.id))]);
+      } catch (error) {
+        if (active && error.name !== 'AbortError') setError(true);
+      } finally {
+        if (active) setLoading(false);
+      }
+    }
+
+    window.addEventListener('comment-created', onCreated);
+    fetchComments();
+    return () => {
+      active = false;
+      controller.abort();
+      window.removeEventListener('comment-created', onCreated);
+    };
+  }, [page]);
 
   if (loading) return <p>Loading comments...</p>;
 
   return (
     <div className="space-y-4 mt-6">
       <h2 className="text-xl font-semibold">Comments</h2>
-      {comments.length === 0 && <p>No comments yet.</p>}
+      {error && <p>Unable to load comments.</p>}
+      {!error && comments.length === 0 && <p>No comments yet.</p>}
       {comments.map((comment) => (
         <div
           key={comment.id}

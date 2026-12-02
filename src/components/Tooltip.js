@@ -7,6 +7,8 @@ export default function Tooltip({ number, text }) {
   const ref = useRef();
 
   useEffect(() => {
+    if (!visible) return;
+
     function handleClickOutside(event) {
       if (ref.current && !ref.current.contains(event.target)) {
         setVisible(false);
@@ -14,12 +16,12 @@ export default function Tooltip({ number, text }) {
     }
     document.addEventListener('mousedown', handleClickOutside);
     return () => document.removeEventListener('mousedown', handleClickOutside);
-  }, []);
+  }, [visible]);
 
   return (
     <span
       ref={ref}
-      onClick={() => setVisible(!visible)}
+      onClick={() => setVisible(prev => !prev)}
       onMouseEnter={() => setVisible(true)}
       onMouseLeave={() => setVisible(false)}
       className="relative inline-block text-blue-600 font-bold cursor-pointer align-baseline mx-1">

@@ -14,6 +14,7 @@
 - [Authors and Acknowledgment ](#authors-and-acknowledgment)
 - [License ](#license)
 - [Project Status ](#project-status)
+- [Testing ](#testing)
 - [To Do ](#to-do)
 
 # Description <a name="description"></a>
@@ -24,23 +25,7 @@ The aim was to create a comprehensive guide for fiction-writing, compiling the m
 
 # Badges <a name="badges"></a>
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) 
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) 
-![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) 
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![NPM](https://img.shields.io/badge/npm-CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) 
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) 
-![ESLint](https://img.shields.io/badge/ESLint-4B32C3.svg?style=for-the-badge&logo=ESLint&logoColor=white) 
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) 
-![Puppeteer](https://img.shields.io/badge/Puppeteer-white.svg?style=for-the-badge&logo=Puppeteer&logoColor=black)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)  ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)  ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![NPM](https://img.shields.io/badge/npm-CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B32C3.svg?style=for-the-badge&logo=ESLint&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Playwright](https://img.shields.io/badge/Playwright-white.svg?style=for-the-badge&logo=Playwright&logoColor=black) ![Chromium](https://img.shields.io/badge/Chromium-white.svg?style=for-the-badge&logo=Chromium&logoColor=black)
 
 # Visuals <a name="visuals"></a>
 
@@ -68,54 +53,20 @@ User authentication with JWTs allow users to create an account, which stores use
 
 # Tech <a name="tech"></a>
 
-- Next.js: SPA with app router
-- Tailwind
-- Prisma: queries on users and comments
-- Postgres, Vercel neon database: stores user accounts and comments
-- Zustand: store dynamically managing footnote assignment
+- Next.js Framework: SPA with app router
+- Tailwind CSS 4
+- Prisma 7.5 ORM 
+- Postgres DB
+- Authentication: JWT, JOSE and bcrypt
 - Fuse: index site content to enable sitewide keyword search
-- Puppeteer: scrapes text content for indexing
-- tailwind-scrollbar: customized sidebar scrollbar
+- Pagefind: scrapes text content for indexing, index generation
+- Native CSS: customized sidebar scrollbar
 - Open Library Covers API (for book reviews page)
-
-    Authentication - Auth.js - Login with Google, GitHub, email, etc.
-disqus
-pagefind
-remark/rehype ecosystem
-
-Optional enhancements
-
-I'd also consider:
-
-Shiki for beautiful syntax highlighting if you include writing examples.
-KaTeX only if you'll have any formal notation (probably unnecessary for fiction writing).
-Framer Motion for subtle UI animations.
-Vercel Analytics (or Plausible) to see which topics are most read.
-Image optimization built into Next.js for diagrams or illustrations.
-
-Pagefind for fast full-text search
-
-remark/rehype plugins
+- Playwright: in-browsertesting
 
 ## Footnotes and Tooltips
 
-New Footnotes can be added by pasting right after a reference/quote (no space) and filling in the full citation. Paste before </ p>  to preserve formatting.: 
-
-```bash
-<FootnoteRef text={`AUTHOR,\nBook Title.`} /> 
-```
-
-New film citations can be added by pasting:
-
-```bash
-<FootnoteRef text={<><em>Film Title</em>, Production Studio, (Release Date).</>} />
-```
-
-New Tooltips can be added by pasting after the word with footnote:
-
-```bash
-<Tooltip number={1} text="Inner Tooltip text." />
-```
+New topics need to be added to // src/utils/articles.mjs categories for search indexing purposes.
 
 # Support <a name="support"></a>
 
@@ -148,6 +99,29 @@ Distributed under the MIT License. See LICENSE.txt for more information.
 
 This project is substantially complete, with minor formalization and addition of content that still needs to be done throughout site.
 
+- Pagefind for fast full-text search
+
+# Testing <a name="testing"></a>
+
+```bash
+# Run all 37 default browser tests
+npm test	
+# Interactive test runner
+npm run test:ui	
+# Watch tests in a visible browser
+npm run test:headed	
+# View detailed test results
+npm run test:report	
+# Test page loading and navigation
+npx playwright test pages.spec.js	
+# Test interactive functionality
+npx playwright test features.spec.js	
+# Rerun failed tests
+npx playwright test --last-failed	
+# Debug tests step by step
+npx playwright test --debug	
+```
+
 # To Do <a name="to-do"></a>
 
 - [x] Basic formatting
@@ -167,16 +141,6 @@ This project is substantially complete, with minor formalization and addition of
 - [ ] once page content all finished, reIndex with extract-text.js
 
 //============================================================//
-
-Calendar stuff:
-
-npm install @fullcalendar/react @fullcalendar/daygrid @fullcalendar/interaction
-npm install react-big-calendar date-fns
-npm install react-big-calendar react-dnd react-dnd-html5-backend date-fns
-Code is in /scenes/page.js.
-npm install fuse.js
-
-//===========================================================//
 
 intertext links:
 
@@ -210,4 +174,5 @@ SEARCH:
 
     there's an example missing in the next words, about tax department see "However, this rule is not always followed in real life. For instance, "
 
+ 
 
