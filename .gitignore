@@ -40,5 +40,5 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# temporary Prisma engine files
-/src/generated/prisma/*.tmp*
+# Generated Prisma client (regenerate with npm run db:generate)
+/src/generated/prisma/
