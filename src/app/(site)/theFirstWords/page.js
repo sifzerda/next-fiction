@@ -1,9 +1,12 @@
-// src/app/theFirstWords.js
+// src/app/(site)/theFirstWords/page.js
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
 import FootnoteRef from '../../../components/FootnoteRef';
 import firstWordsBanner from '../../assets/firstwordsbanner.png'; // Adjust the path as necessary
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/theFirstWords");
 
 function TheFirstWords() {
   return (
@@ -56,21 +59,21 @@ function TheFirstWords() {
           <h2 id="post-wide-or-narrow">17.3: Wide or Narrow</h2>
           <p>Presuming you already have your general scene structure, the next question is: start wide or narrow? Think about the start of a film; does the camera pan over the broad setting (e.g. a city) before locating the main characters, or does it focus on the characters, or plot-relevant object, and then pan out to give you the setting? </p>
 
-          <h5>Wide:</h5>
+          <h5 id="wide">Wide:</h5>
           <div className="quote-box">
             <p className="italic">No one would have believed in the last years of the nineteenth century that this world was being watched keenly and closely by intelligences greater than man's...
               <FootnoteRef number={1} text={`H. G. WELLS,\nWar of the Worlds.`} />
             </p>
           </div>
 
-          <h5>Narrow:</h5>
+          <h5 id="narrow">Narrow:</h5>
           <div className="quote-box">
             <p className="italic">Mother died today. Or maybe yesterday; I can't be sure.
               <FootnoteRef number={2} text={`ALBERT CAMUS,\nThe Stranger.`} />
             </p>
           </div>
 
-          <h5>Wide:</h5>
+          <h5 id="wide-2">Wide:</h5>
           <div className="quote-box">
             <p className="italic">It was now lunch time and they were all sitting under the double green fly of the dining tent pretending that nothing had happened.
               <FootnoteRef number={3} text={`ERNEST HEMINGWAY,\nThe Short Happy Life of Francis Macomber.`} />
@@ -112,28 +115,28 @@ function TheFirstWords() {
           <hr /> {/* ---------------------------------------------------------*/}
 
           <h2 id="post-order-of-information">17.6: Order of Information</h2>
-          <h3>17.5.1 	Characters</h3>
+          <h3 id="17-5-1-characters">17.5.1 	Characters</h3>
           <p>Introduce characters (roughly) in their order of importance. For instance, you can introduce the main characters in the first chapter, secondary characters in the second or third chapter, etc. A secondary character may require mentioning early on, but you don't have to show them – this implies they aren't that important.</p>
           <p>This may require engineering artifice to get all the main characters together or within vicinity. </p>
 
-          <h3>17.5.2 	Setting</h3>
+          <h3 id="17-5-2-setting">17.5.2 	Setting</h3>
           <p>Don't give into the temptation to set the first chapter in your ‘most interesting' or ‘most exciting' setting, or, alternatively, the setting the protagonist is most comfortable in, or most themselves.</p>
           <p>The first chapter is the reader's first impression of the protagonist. How your protagonist acts will depend on the setting they are in. Therefore, setting selection is determined by your protagonist's arc. Think about the person your protagonist will be by the end of the story. Will they change (have an arc) or stay the same? </p>
           <p>If they change, you need to put them in a setting that brings out the most contrast between who they are at the start, and by the end. So, how the protagonist acts in the setting in the first chapter, should contrast with how they act in the setting (same or different) at the conclusion.</p>
           <p>Setting changes are more effective at emphasising a character who stays the same, whereas keeping the setting the same is more effective at emphaissing a character who has changed (remember the ‘Strange Sandwich' rule; if there's too many discrepancies, they risk cancelling each other out).</p>
           <p>To illustrate, compare the films ‘The Lion King' and ‘Beauty and the Beast.' </p>
 
-          <h5>The Lion King:</h5>
+          <h5 id="the-lion-king">The Lion King:</h5>
           <p>The film starts and ends in the same setting; Pride Rock. However, the protagonist (Simba) has changed completely since then, i.e. by contrast, by the end, the last time we saw the protagonist in the setting, he was a very different character. Putting the character in the same setting emphasises the difference, because it proves it was not a setting change which changed the character (i.e. he doesn't change back when he returns to the same setting), it was a natural personality shift.</p>
 
-          <h5>Beauty and the Beast</h5>
+          <h5 id="beauty-and-the-beast">Beauty and the Beast</h5>
           <p>The film starts and ends at different settings; respectively, the village, and the castle. However, the protagonist (Belle) has not changed since then, emphasising that the protagonist's personality is not a pretense which changes based on setting.</p>
           <p>Both examples convey that the personalities of the protagonists are authentic as they are not based on setting, or the company the protagonist keeps. </p>
 
           <hr /> {/* ---------------------------------------------------------*/}
 
           <h2 id="post-first-line">17.6: First Line</h2>
-          <h5>17.6.1 	Why is it Important?</h5>
+          <h5 id="17-6-1-why-is-it-important">17.6.1 	Why is it Important?</h5>
           <p>It's often advised to make your story interesting from the first line. This is not an overstatement. You can tell a lot from the first line in a story. Publishers may only need to read one sentence of your writing to determine whether or not you are a good writer. Prospective readers may not even be that generous.</p>
           <p>You might feel this is cynical and unfair, but the fact is, good writers put a lot of thought, effort and deliberation into the first line, bad writers don't, and it shows. If the writer didn't put much effort into the first line, it stands to reason they haven't much effort into the subsequent line?</p>
           <p>William Sloane
@@ -155,7 +158,7 @@ function TheFirstWords() {
           <div className="quote-box">
             <p className="italic">"The author of this blast goes on to cite a number of novels and their opening sentences, comparing them with the first sentences of books by the masters of fiction, Faulkner, Hemingway, and Algren, to name three. Not one of the openings cited as atrocious was by a writer who has subsequently achieved his or her own readership."</p>
           </div>
-          <h3>17.6.2 	Features of a Strong First Line</h3>
+          <h3 id="17-6-2-features-of-a-strong-first-line">17.6.2 	Features of a Strong First Line</h3>
 
           <p>Writing a good first line is an art. There's no single method. However, effective first lines tend to share certain features, and refrain from others. As a general guide, effective first lines:</p>
           <ol>
@@ -215,11 +218,11 @@ function TheFirstWords() {
           </div>
           <p>The central question here is, 'who acts like this at 60?' Resolving this contradiction wraps up the entire plot.</p>
 
-          <h3>17.6.3 	Examples</h3>
+          <h3 id="17-6-3-examples">17.6.3 	Examples</h3>
           <p>The best way to get an intuition about what makes a good first line is to read a collection of short stories – but only the first lines – and decide which stories you would continue reading. Consider what it is about the line that makes you interested – break the line down into what information is being communicated (subject/content) and how it's being communicated (style). Consider, is there any way you could improve the line – by making it shorter or restructuring the information so the interesting thing is the subject of focus?</p>
           <p>Here are some examples of first lines from random stories, to give you a sense of the difference between good and bad first lines:</p>
 
-          <h5>Bad Example #1</h5>
+          <h5 id="bad-example-1">Bad Example #1</h5>
           <div className="quote-box">
           <p className="italic">The girl's head rested on a small pile of orange-and-brown leaves.
             <FootnoteRef number={24} text={`C. J. TUDOR,\nThe Chalk Man.`} /></p>
@@ -230,14 +233,14 @@ function TheFirstWords() {
 
           <p>But there are other issues with this line that suggest a bigger problem with the writing. For example ‘orange-and-brown' should just be ‘orange and brown' – or more symbolically appropriate ‘dead leaves.' ‘Small pile' could've just been ‘pile.' </p>
 
-          <h5>Bad Example #2</h5>
+          <h5 id="bad-example-2">Bad Example #2</h5>
           <div className="quote-box">
           <p className="italic">The little girl's hair is fine as cornsilk.
             <FootnoteRef number={25} text={`NICOLE BAART,\nLittle Broken Things.`} /></p>
           </div>
           <p>This line is not interesting enough to induce the reader to continue. It doesn't raise a question. Description of physical appearance doesn't tend to make a good first line because it's superficial; it rarely tells you anything important. Of all the things you could say you start with the texture of a character's hair? What's unusual about this character? Why is she the first thing described in the story?</p>
 
-          <h5>Bad Example #3</h5>
+          <h5 id="bad-example-3">Bad Example #3</h5>
           <div className="quote-box">
           <p className="italic">We are a tearless, tiny crowd, we survivors of David Shaw.
             <FootnoteRef number={26} text={`MICHELLE HODKIN,\nThe Becoming of Noah Shaw.`} /></p>
@@ -247,7 +250,7 @@ function TheFirstWords() {
           <p>Fixed example:</p>
           <p className="italic">The survivors of David Shaw were a tiny crowd, and no one cried.</p>
 
-          <h5>Bad Example #4</h5>
+          <h5 id="bad-example-4">Bad Example #4</h5>
           <div className="quote-box">
           <p className="italic">Scott Carey knocked on the door of the Ellis condo unit, and Bob Ellis (everyone in Highland Acres still called him Doctor Bob, although he was five years retired) let him in.
             <FootnoteRef number={27} text={`STEPHEN KING,\nElevation.`} /></p>
@@ -257,7 +260,7 @@ function TheFirstWords() {
           <p>Fixed example:</p>
           <p className="italic">Doctor Bob stood in the doorway of his condo unit, and for a long time, stared at Scott Carey.</p>
 
-          <h5>Bad Example #5</h5>
+          <h5 id="bad-example-5">Bad Example #5</h5>
           <div className="quote-box">
           <p className="italic">First of all, it was October, a rare month for boys.
             <FootnoteRef number={28} text={`RAY BRADBURY,\nSomething Wicked This Way Comes.`} /></p>
@@ -265,7 +268,7 @@ function TheFirstWords() {
           <p>Never start a first line ‘first of all,' it's redundant. </p>
           <p>The concept is that October is too infrequent for boys and/or it's over too fast. Why not girls, too? These are not questions generated by interest, but by misunderstanding; i.e. the wrong kind of questions. No one cares if what is said here is true. There is nothing you can do to fix this line, but a couple of paragraphs later, you have this line: <i>‘But one strange wild dark long year, Halloween came early.'</i> Get rid of the adjectives until you have ‘One strange year, Halloween came early,' and you have a solid first line.</p>
 
-          <h5>Bad Example #6</h5>
+          <h5 id="bad-example-6">Bad Example #6</h5>
           <div className="quote-box">
           <p className="italic">Sarah Shepherd watched her husband come down the stairs.
             <FootnoteRef number={29} text={`SARAH SHEPHERD,\nSpring Fever.`} /></p>
@@ -275,7 +278,7 @@ function TheFirstWords() {
           <p>Fixed example:</p>
           <p className="italic">Sarah watched her husband come down the stairs and burst into laughter.</p>
 
-          <h5>Bad Example #7</h5>
+          <h5 id="bad-example-7">Bad Example #7</h5>
           <div className="quote-box">
           <p className="italic">Hargreaves did not speak until he had turned on two lamps.
             <FootnoteRef number={30} text={`CARTER DICKSON,\nNew Murders for Old.`} /></p>
@@ -284,14 +287,14 @@ function TheFirstWords() {
           <p>Fixed example:</p>
           <p className="italic">Only once Hargreaves had lit his lamp, and all eyes were on him, did he speak. </p>
 
-          <h5>Bad Example #8</h5>
+          <h5 id="bad-example-8">Bad Example #8</h5>
           <div className="quote-box">
           <p className="italic">The hands of the alarm clock on the table in front of Mr. Crangle stood at 3:47, on a summer afternoon.
             <FootnoteRef number={31} text={`PRICE DAY,\nFour O' Clock.`} /></p>
           </div>
           <p>This is almost a parodying example of a bad opener. It's not an unusual time, and the man isn't doing anything unusual. Also, the line ‘afternoon' and the time ‘3:47' are redundant. The concept is so bad there is nothing you can do to fix it.</p>
 
-          <h5>Bad Example #9</h5>
+          <h5 id="bad-example-9">Bad Example #9</h5>
           <div className="quote-box">
           <p className="italic">The red-orange sun eased its way out of the Jamaican sky, then suspended itself halfway into the Caribbean horizon as though holding still for some divine time exposure.
             <FootnoteRef number={32} text={`MIKE MARMER,\nView From The Terrace.`} /></p>
@@ -301,14 +304,14 @@ function TheFirstWords() {
           <p>Fixed example:</p>
           <p className="italic">The red sun dropped below the sky and then it was night in Jamaica.</p>
 
-          <h5>Mediocre Example #1</h5>
+          <h5 id="mediocre-example-1">Mediocre Example #1</h5>
           <div className="quote-box">
           <p className="italic">I bounded over the gray, dusty terrain toward the huge dome of Conrad Bubble.
             <FootnoteRef number={33} text={`ANDY WEIR,\nArtemis.`} /></p>
           </div>
           <p>Okay, but not great. Normally we would want to know what the ‘huge dome' is but if you know the book's sci-fi this line pretty much explains itself. There should be something unusual here even for a sci-fi, for instance, the character's oxygen is running out, or he is locked out of ‘Conrad Bubble.'</p>
 
-          <h5>Mediocre Example #2</h5>
+          <h5 id="mediocre-example-2">Mediocre Example #2</h5>
           <div className="quote-box">
           <p className="italic">Later, Tom Russell would wonder if the very boards of that place—splintered, unpainted, unlovely—had leaked some sort of lethal courage into his blood and made him see things that could not be true.
             <FootnoteRef number={34} text={`JOY JORDAN-LAKE,\nA Tangled Mercy.`} /></p>
@@ -321,7 +324,7 @@ function TheFirstWords() {
           <p>Fixed example:</p>
           <p className="italic">Later, Tom Russell would wonder if the splintered, unpainted boards of that place made him see things that could not be true.</p>
 
-          <h5>Mediocre Example #3</h5>
+          <h5 id="mediocre-example-3">Mediocre Example #3</h5>
           <div className="quote-box">
           <p className="italic">He was an easy mark.
             <FootnoteRef number={35} text={`S. A. CHAKRABORTY,\nThe City of Brass.`} /></p>
@@ -330,7 +333,7 @@ function TheFirstWords() {
           <p>Fixed example:</p>
           <p className="italic">He would be an easy mark.</p>
 
-          <h5>Mediocre Example #4</h5>
+          <h5 id="mediocre-example-4">Mediocre Example #4</h5>
           <div className="quote-box">
           <p className="italic">The wind whistled through the valley, and the pyramidal tent that signified Outpost 1 quivered before the blast.
             <FootnoteRef number={36} text={`MATTHEW GRANT,\nThe Crate at Outpost 1.`} /></p>
@@ -340,7 +343,7 @@ function TheFirstWords() {
           <p>Fixed example:</p>
           <p className="italic">The wind whistled through the valley and the tent called Outpost 7 quivered before the blast.</p>
 
-          <h5>Mediocre Example #5</h5>
+          <h5 id="mediocre-example-5">Mediocre Example #5</h5>
           <div className="quote-box">
           <p className="italic">When Janine stopped talking, sometimes as now she seemed to stop breathing also, as if to listen.
             <FootnoteRef number={37} text={`JOAN VATSEK,\nThe Duel.`} /></p>
@@ -349,7 +352,7 @@ function TheFirstWords() {
           <p>Fixed Example:</p>
           <p className="italic">Now Janine stopped talking, in fact, she stopped breathing.</p>
 
-          <h5>Mediocre Example #6</h5>
+          <h5 id="mediocre-example-6">Mediocre Example #6</h5>
           <div className="quote-box">
           <p className="italic">For the tenth time that day, in a voice that shook a little, Martha Halsey read aloud the item in the Dellville Weekly Call.
             <FootnoteRef number={38} text={`ROBERT ARTHUR,\nCall for Help.`} /></p>
@@ -358,7 +361,7 @@ function TheFirstWords() {
           <p>Fixed example:</p>
           <p className="italic">Voice shaking, Martha Halsey read aloud the item in the Dellville Weekly Call.</p>
 
-          <h5>Mediocre Example #7</h5>
+          <h5 id="mediocre-example-7">Mediocre Example #7</h5>
           <div className="quote-box">
           <p className="italic">Henry Tolman got away with murder—he loved that phrase and often turned it over in his mind, gloating.
             <FootnoteRef number={39} text={`MIRIAM LYNCH,\nScott Free.`} /></p>
@@ -367,7 +370,7 @@ function TheFirstWords() {
           <p>Fixed example:</p>
           <p className="italic">Henry Tolman got away with murder.</p>
 
-          <h5>Mediocre Example #8</h5>
+          <h5 id="mediocre-example-8">Mediocre Example #8</h5>
            <div className="quote-box">
           <p className="italic">I was waiting on the courthouse steps when Norma Krueger, my stepmother, and Russ Tyson, her lover, came out of the building into the harsh November sunlight of Los Angeles.
             <FootnoteRef number={40} text={`ROBERT COLBY,\nThe Last Witness.`} /></p>
@@ -376,7 +379,7 @@ function TheFirstWords() {
           <p>Fixed example:</p>
           <p className="italic">I was waiting on the courthouse steps when my stepmother came out.</p>
 
-          <h5>Mediocre Example #9</h5>
+          <h5 id="mediocre-example-9">Mediocre Example #9</h5>
           <div className="quote-box">
           <p className="italic">Fran came out of Lila's apartment, shoving the green-printed racing sheets into her apron pocket.
             <FootnoteRef number={41} text={`HENRY SLESAR,\nSomething Short of Murder.`} /></p>
@@ -386,7 +389,7 @@ function TheFirstWords() {
           <p>Fixed example:</p>
           <p className="italic">Fran came out of Lila's apartment shoving the tiny box into her apron pocket.</p>
 
-          <h5>Good Example #1</h5>
+          <h5 id="good-example-1">Good Example #1</h5>
           <div className="quote-box">
           <p className="italic">On the third morning I noticed that somebody had disabled the truck.
             <FootnoteRef number={42} text={`LAIRD BARRON,\nOld Virginia.`} /></p>
@@ -395,7 +398,7 @@ function TheFirstWords() {
           <p>The suddenness and unexpectedness of this event makes it a great opening line. Jumping right into the story at this point conveys the surprise the protagonist must feel, without stating it. </p>
           <p>It's relatable, making us identify immediately with the protagonist. If this could happen so quickly and easily, we ask, if that was me, what would I do? Unlike the above example, this line starts generating ‘who/what/where/why/how' questions. </p>
 
-          <h5>Good Example #2</h5>
+          <h5 id="good-example-2">Good Example #2</h5>
           <div className="quote-box">
           <p className="italic">'Let's face it, Doctor, if an inmate's suicidal there ain't a hell of a lot you can do.'
             <FootnoteRef number={43} text={`T. E. D. KLEIN,\nPetey.`} /></p>
@@ -404,7 +407,7 @@ function TheFirstWords() {
           <p>Or, <i> ‘The worst, thought the Doctor, were the suicidal inmates, because there wasn't a hell of a lot you could do.'</i> </p>
           <p>That's even more effective because it has two points of interest: the suicide, and the idea of a doctor who feels helpless in being unable to treat some patients. </p>
 
-          <h5>Good Example #3</h5>
+          <h5 id="good-example-3">Good Example #3</h5>
           <div className="quote-box">
           <p className="italic">On December the third the wind changed overnight and it was winter.
             <FootnoteRef number={44} text={`DAPHNE DU MAURIER,\nThe Birds.`} /></p>
@@ -412,21 +415,21 @@ function TheFirstWords() {
           <p><i>Normally you should strive for active concrete openers. However, this is a good example of an effective symbolic opening. It's saying: ‘Suddenly things got harder.'</i></p>
           <p>The symbolism is permissible because it directly relates to the story's content; the temperature and direction of the wind directly relates to the path birds fly. The line gains foreboding knowing what the story is about, but even without the birds it is still effective to convey sudden change and harshness. </p>
 
-          <h5>Good Example #4</h5>
+          <h5 id="good-example-4">Good Example #4</h5>
           <div className="quote-box">
           <p className="italic">Rafferty was not the only one losing at the blackjack table, but he had been there the longest.
             <FootnoteRef number={45} text={`CHARLES EINSTEIN,\nThe New Deal.`} /></p>
           </div>
           <p>This works on several levels. Gambling is an exciting event in literature, and it's unusual because multiple players here are losing, raising the question; why are they still playing? This implies they are determined, even stubborn, or reckless. That's more interesting than watching conservative, rational players. Also our interest is focused on the most stubborn or reckless player; the one who has been there ‘the longest.' We want to see whether he suffers a big loss, or whether he'll overturn the odds and triumph.</p>
 
-          <h5>Good Example #5</h5>
+          <h5 id="good-example-5">Good Example #5</h5>
           <div className="quote-box">
           <p className="italic">The thin man on the witness stand fumbled with the edge of his necktie.
             <FootnoteRef number={46} text={`GUY FLEMING,\nBoomerang.`} /></p>
           </div>
           <p>Court proceedings are a cliché way of getting immediate interest, but nonetheless effective. This one is pretty simple, the guy fumbling with his tie suggests he is anxious or lying and that's interesting. A physical description such as ‘thin' is essential here because it flags the guy (and not just the information he is about to say) as being important, i.e. you need to remember him.</p>
 
-          <h5>Good Example #6</h5>
+          <h5 id="good-example-6">Good Example #6</h5>
           <div className="quote-box">
           <p className="italic">I've thought about it a lot, man; like why Victor and I made that terrible scene out there at San Quentin, putting ourselves on that it was just for kicks.
             <FootnoteRef number={47} text={`JOE GORES,\nThe Second Coming.`} /></p>
@@ -437,35 +440,35 @@ function TheFirstWords() {
           <p>The concept here is a character who did something they later regretted (hinted by word ‘terrible'), which is interesting.</p>
           <p>The problem is this is a false question which it itself answers: ‘for kicks.' The line ‘putting ourselves on' suggests the true answer was not for kicks, but it would be more effective if no reason was supplied, e.g. <i>I've thought about it a lot; like why Victor and I made that terrible scene out there at San Quentin.'</i></p>
 
-          <h5>Good Example #7</h5>
+          <h5 id="good-example-7">Good Example #7</h5>
           <div className="quote-box">
           <p className="italic">It's midnight now.
             <FootnoteRef number={48} text={`MICHAEL CRICHTON,\nPrey.`} /></p>
           </div>
           <p>This is very simple, but shows you don't have to be a genius to write a good first line. Unusual time and makes us wonder why the character is still awake. Also, the present tense and short sentence creates immediacy, which is incongruent with the typically inactive, quiet late time.</p>
 
-          <h5>Good Example #8</h5>
+          <h5 id="good-example-8">Good Example #8</h5>
           <div className="quote-box">
           <p className="italic">With dull curiosity he watched the crowds gathering far below on the sidewalk.
             <FootnoteRef number={49} text={`DONALD HONIG,\nMan With A Problem.`} /></p>
           </div>
           <p>Crowds gathering is interesting; if people are looking at something, we want to look also. Also interesting is a lone person watching others gather, why isn't he with them? The incongruence of the character's reaction ‘dull' curiosity also makes us want to know why he isn't as interested in something that he should find interesting.</p>
 
-          <h5>Good Example #9</h5>
+          <h5 id="good-example-9">Good Example #9</h5>
           <div className="quote-box">
           <p className="italic">There was no path, only the almost vertical ascent.
             <FootnoteRef number={50} text={`ANTHONY BOUCHER,\nThey Bite.`} /></p>
           </div>
           <p>A very simple, but effective line. This signifies a challenge; how will a character get up an almost vertical surface? It also asks, why is the character there in the first place? This is also an example of ‘showing' description (rather than telling) because if a character is doing something difficult, it suggests their objective is really important, so we want to know what it is.</p>
 
-          <h5>Good Example #10</h5>
+          <h5 id="good-example-10">Good Example #10</h5>
           <div className="quote-box">
           <p className="italic">Don Cassidy first noticed her after he gave an open-ended assignment to the students enrolled in his English literature class at the Queens campus of St. John's University: Write a theme about something wonderful in your life that has happened to you.
             <FootnoteRef number={51} text={`JULIE SALAMON,\nFacing The Wind.`} /></p>
           </div>
           <p>This is an exception of my rule for short and concise first lines. It's exceptional because the line delivers its hook at the start (“first noticed her”), which allows the added length to draw us further along. The length is also justified by providing two promises; (1) the girl is special, and (2) her answer to the writing prompt will be interesting, thereby further eliciting our interest.</p>
 
-          <h5>Good Example #11</h5>
+          <h5 id="good-example-11">Good Example #11</h5>
           <div className="quote-box">
           <p className="italic">Telephones and telephone bells have always made me uneasy.
             <FootnoteRef number={52} text={`GEORGE LANGELAAN,\nThe Fly.`} /></p>
@@ -478,8 +481,10 @@ function TheFirstWords() {
           <hr /> {/* ---------------------------------------------------------*/}
           <h1 id="post-first-comments" className="text-base text-llBlue bg-bootstrapDark p-4">Leave a Comment</h1>
 
-          <CommentForm />
-          <CommentList />
+          <div data-pagefind-ignore className="contents">
+            <CommentForm />
+            <CommentList />
+          </div>
 
           {/* Back to Top Link */}
           <div className="mt-6 text-right">

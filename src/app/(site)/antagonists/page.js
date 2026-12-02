@@ -1,9 +1,12 @@
-// src/app/antagonists.js
+// src/app/(site)/antagonists.js
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
 import FootnoteRef from '../../../components/FootnoteRef';
 import antagBanner from '../../assets/antagBanner.jpg';
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/antagonists");
 
 function Antagonists() {
   return (
@@ -82,11 +85,11 @@ function Antagonists() {
           <p>Your antagonist doesn't have to be the exact opposite of your protagonist. An antagonist who is in some ways similar or even identical to the protagonist (or someone close to the protagonist, e.g. lover, family, friend) may be more compelling. </p>
           <p>Distinguish 'Contradiction' and 'Contrariness':</p>
 
-          <h5>Contrariness</h5>
+          <h5 id="contrariness">Contrariness</h5>
 
           <p>Where an antagonist is 'contrary,' there exists a non-zero sum game. An antagonist who is contrary can exist in the protagonist's world without a ‘cancelling out' effect. They might undermine, but not undo the protagonist's efforts. They won't necessarily be against what the protagonist is for, but their goals are not compatible and their actions makes the protagonist's job harder.</p>
           
-          <h5>Contradiction</h5>
+          <h5 id="contradiction">Contradiction</h5>
           
           <p>Compare with a 'contradictory' antagonist. Their values and goals are interlinked in direct opposition, which creates a zero sum game where only one can triumph. Together the protag and antag create a potential ‘cancelling out.' The ‘town' is not big enough for both the protagonist and antagonist to co-exist. The closer they get, the more imperative it becomes that one defeats or subverts the other.</p>
           <p>You may have both antagonistic forces in your story: the protagonist progresses past contrary sub-antagonists until finally facing off against the contradictory head antagonist.</p>
@@ -103,7 +106,7 @@ function Antagonists() {
           <p>Think of the antagonist as basically the negation of the protagonist. The protagonist stands for certain values. Whatever they are, the antagonist stands for the opposite value/s. Some examples are: truth/deception; justice/injustice; idealism/materialism; love/power; money/integrity…etc.</p>
           <p>A more effective, even sublime, antagonist is ‘the negation of a negation.' This is where the antagonistic forces go even further than negation, making even the original antagonist look good by comparison. A ‘neg x neg' turns the original pos/neg dichotomy on its head.</p>
 
-          <h3>16.4.1 Values Are Neutral</h3>
+          <h3 id="16-4-1-values-are-neutral">16.4.1 Values Are Neutral</h3>
           <p>Remember, all values are neutral – money could be positive, and love negative; for instance a young teen novel about a poor high school graduate who learns to delay young, idealistic romance until they're older, in order to focus on getting a job and making themselves financially secure. </p>
           <p>Example:</p>
           <p>Let's say the value dichotomy is intelligence/ignorance. This is a neutral dichotomy and could go either way. For instance, while George Orwell's 1984 made intelligence the positive value, Daniel Keyes, Flowers for Algernon, made intelligence the negative value. There are two potential ‘neg x negs': if ignorance is the negative value, the neg x neg is ignorance confused for intelligence. If intelligence is the negative value, the neg x neg is intelligence confused for ignorance.</p>
@@ -121,7 +124,7 @@ function Antagonists() {
           <p>Generally, stories will start on the positive and progress from contrary antagonism, to contradictory, to negation of negation, and then resolution.</p>
           <p>However, you could begin with the negation of a negation, and work back, using the rest of the story to explain how the protagonist got to ‘the bottom,' or showing the protagonist slowly pull themselves up to the positive value at the end. </p>
 
-          <h3>16.4.2 Values Are Not Necessarily Polarized</h3>
+          <h3 id="16-4-2-values-are-not-necessarily-polarized">16.4.2 Values Are Not Necessarily Polarized</h3>
           <p>You don't have to make the positive and negative values strictly opposites.</p>
           <p>Take the example of Romeo and Juliet. Some interpret Romeo and Juliet as mocking the destruction and melodrama of teen love, which would make love a negative value in that play. In addition, the teens' parents grudging war is also a negative value. Both result in the destruction of the protagonists. ‘Hate' on one side, ‘love' on the other, and both negative. The only value left to be positive, is a middle position; a more realistic, restrained, mature form of love and tolerance; a love that recognises the other side isn't perfect and has flaws.</p>
 
@@ -163,8 +166,10 @@ function Antagonists() {
           <hr /> {/* ---------------------------------------------------------*/}
           <h1 id="post-antagonists-comments" className="text-base text-llBlue bg-bootstrapDark p-4">Leave a Comment</h1>
 
-          <CommentForm />
-          <CommentList />
+          <div data-pagefind-ignore className="contents">
+            <CommentForm />
+            <CommentList />
+          </div>
 
           {/* Back to Top Link */}
           <div className="mt-6 text-right">

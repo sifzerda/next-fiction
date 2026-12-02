@@ -2,195 +2,172 @@
 
 import { useSearchParams, useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
-let indexPromise;
-let fusePromise;
-
-function loadIndex() {
-  if (!indexPromise) {
-    indexPromise = fetch("/searchIndex.json").then((response) => {
-      if (!response.ok) throw new Error(`Search index: ${response.status}`);
-      return response.json();
-    }).catch((error) => {
-      indexPromise = undefined;
-      throw error;
-    });
-  }
-  return indexPromise;
-}
-
-function loadFuse() {
-  if (!fusePromise) {
-    fusePromise = Promise.all([loadIndex(), import("fuse.js")]).then(([data, { default: Fuse }]) => new Fuse(data, {
-      keys: [{ name: "title", weight: 0.7 }, { name: "content", weight: 0.3 }],
-      threshold: 0.2,
-      distance: 100,
-      ignoreLocation: true,
-      includeMatches: true,
-      minMatchCharLength: 3,
-      useExtendedSearch: true,
-    })).catch((error) => {
-      fusePromise = undefined;
-      throw error;
-    });
-  }
-  return fusePromise;
-}
 import Link from "next/link";
+import { TOPICS } from "../../../utils/articles.mjs";
 
-// Highlight matched substrings
-function highlightMatches(text, matchesForKey) {
-  if (!matchesForKey || matchesForKey.length === 0) return text;
-  let lastIndex = 0;
-  const parts = [];
-  const indices = matchesForKey.flatMap((m) => m.indices);
-  indices.sort((a, b) => a[0] - b[0]);
-  for (const [start, end] of indices) {
-    if (start > lastIndex) parts.push(text.slice(lastIndex, start));
-    parts.push(
-      <mark key={start} className="bg-hYellow text-black">
-        {text.slice(start, end + 1)}
-      </mark>
-    );
-    lastIndex = end + 1;
+let pagefindPromise;
+const searchCache = new Map();
+const resultCache = new WeakMap();
+const CACHE_LIMIT = 20;
+const INITIAL_SECTIONS = 3;
+const resultsPerPage = 10;
+
+function loadPagefind() {
+  if (!pagefindPromise) {
+    pagefindPromise = import(/* webpackIgnore: true */ /* turbopackIgnore: true */ "/_next/static/pagefind/pagefind.js").then(async pagefind => {
+      await pagefind.options({
+        baseUrl: "/",
+        basePath: "/_next/static/pagefind/",
+        ranking: {
+          metaWeights: {
+            title: 7
+          }
+        }
+      });
+      return pagefind;
+    }).catch(error => {
+      pagefindPromise = undefined;
+      throw error;
+    });
   }
-  if (lastIndex < text.length) parts.push(text.slice(lastIndex));
-  return parts;
+  return pagefindPromise;
 }
 
-// Exact match helper
-function findIndices(text, query) {
-  const indices = [];
-  const lowerText = text.toLowerCase();
-  const lowerQuery = query.toLowerCase();
-  let index = 0;
-  while ((index = lowerText.indexOf(lowerQuery, index)) !== -1) {
-    indices.push([index, index + query.length - 1]);
-    index += query.length;
+function searchArticles(query, topic) {
+  const term = query.trim();
+  const cacheKey = JSON.stringify([term, topic]);
+
+  if (searchCache.has(cacheKey)) {
+    const cached = searchCache.get(cacheKey);
+    searchCache.delete(cacheKey);
+    searchCache.set(cacheKey, cached);
+    return cached;
   }
-  return indices.length > 0 ? [{ indices }] : [];
+
+  const pending = loadPagefind().then(async pagefind => {
+    const options = topic ? { filters: { topic } } : {};
+
+    // Validate single-word searches to prevent irrelevant prefix matches.
+    if (/^\p{L}+$/u.test(term)) {
+      const exact = await pagefind.search(`"${term}"`, options);
+
+      if (!exact.results.length) return [];
+    }
+
+    // Use normal search for relevance ranking and multiple section matches.
+    const { results } = await pagefind.search(term, options);
+    return results;
+  }).catch(error => {
+    if (searchCache.get(cacheKey) === pending) searchCache.delete(cacheKey);
+    throw error;
+  });
+
+  searchCache.set(cacheKey, pending);
+
+  if (searchCache.size > CACHE_LIMIT) {
+    searchCache.delete(searchCache.keys().next().value);
+  }
+
+  return pending;
 }
 
-// Create snippet
-function createSnippet(text, start, end, snippetLength = 100) {
-  const snippetHalf = Math.floor(snippetLength / 2);
-  let snippetStart = Math.max(0, start - snippetHalf);
-  let snippetEnd = Math.min(text.length, end + snippetHalf);
-  for (let i = snippetStart; i > 0; i--) {
-    const char = text[i];
-    if (char === '.' || char === '?' || char === '!' || char === '\n') {
-      snippetStart = i + 1;
-      break;
-    }
+function loadResult(result) {
+  if (!resultCache.has(result)) {
+    resultCache.set(result, Promise.resolve().then(() => result.data()).catch(error => {
+      resultCache.delete(result);
+      throw error;
+    }));
   }
-  for (let i = snippetEnd; i < text.length; i++) {
-    const char = text[i];
-    if (char === '.' || char === '?' || char === '!' || char === '\n') {
-      snippetEnd = i + 1;
-      break;
-    }
-  }
-  const raw = text.slice(snippetStart, snippetEnd);
-  return { snippet: raw.trim(), offset: snippetStart + raw.length - raw.trimStart().length };
+  return resultCache.get(result);
+}
+
+function MatchingSections({ match }) {
+  const [expanded, setExpanded] = useState(false);
+  const sections = match.sub_results?.length ? match.sub_results : [{ url: match.url, excerpt: match.excerpt }];
+  const hiddenCount = Math.max(0, sections.length - INITIAL_SECTIONS);
+  const visible = expanded ? sections : sections.slice(0, INITIAL_SECTIONS);
+  return (
+    <>
+      <ul aria-label="Matching sections" className="mt-2 space-y-3">
+        {visible.map((section, index) => (
+          <li key={`${section.url}-${index}`} className="border-l-2 border-gray-200 pl-3 text-sm text-gray-800">
+            <Link href={section.url} prefetch={false} className="block hover:underline">
+              <strong className="text-blue-600">{section.anchor ? section.title : "Article overview"}</strong>
+              {section.excerpt && <span className="block [&_mark]:bg-hYellow [&_mark]:text-black" dangerouslySetInnerHTML={{ __html: section.excerpt }} />}
+            </Link>
+          </li>
+        ))}
+      </ul>
+      {hiddenCount > 0 && (
+        <button type="button" aria-expanded={expanded} onClick={() => setExpanded(value => !value)} className="mt-3 text-sm text-blue-600 hover:underline">
+          {expanded ? "Show fewer sections" : `Show ${hiddenCount} more sections`}
+        </button>
+      )}
+    </>
+  );
 }
 
 export default function SearchResultsPage() {
   const searchParams = useSearchParams();
   const router = useRouter();
   const query = searchParams.get("q") || "";
+  const requestedTopic = searchParams.get("topic") || "";
+  const topic = Object.hasOwn(TOPICS, requestedTopic) ? requestedTopic : "";
   const pageParam = parseInt(searchParams.get("page") || "1", 10);
   const [search, setSearch] = useState(null);
-  const resultsPerPage = 25;
+  const [attempt, setAttempt] = useState(0);
+  const [details, setDetails] = useState(null);
   const validQuery = query.trim().length >= 2;
-  const currentSearch = search?.query === query ? search : null;
+  const currentSearch = search?.query === query && search?.topic === topic ? search : null;
   const allResults = currentSearch?.results ?? [];
 
   useEffect(() => {
     if (!validQuery) return;
     let active = true;
-    const isExact = query.startsWith('"') && query.endsWith('"');
-    const rawQuery = isExact ? query.slice(1, -1).trim() : query.trim().toLowerCase();
-
     async function runSearch() {
-      if (!rawQuery) {
-        if (active) setSearch({ query, results: [] });
-        return;
-      }
-      const data = await loadIndex();
-      if (!active) return;
-      let filtered = [];
-
-      if (isExact) {
-        data.forEach((item) => {
-          const contentMatches = findIndices(item.content || "", rawQuery);
-          contentMatches.forEach((match) => {
-            const [start, end] = match.indices[0];
-            const { snippet, offset } = createSnippet(item.content || "", start, end, 100);
-            filtered.push({
-              ...item,
-              content: snippet,
-              matches: [{ key: "content", indices: [[start - offset, end - offset]] }],
-            });
-          });
-
-          if (item.title?.toLowerCase().includes(rawQuery.toLowerCase())) {
-            const titleMatches = findIndices(item.title, rawQuery);
-            titleMatches.forEach((tm) => {
-              filtered.push({
-                ...item,
-                content: "",
-                matches: [{ key: "title", indices: tm.indices }],
-              });
-            });
-          }
-        });
-      } else {
-        const fuse = await loadFuse();
-        if (!active) return;
-
-        fuse.search(`'${rawQuery}`).forEach(({ item, matches }) => {
-          const contentMatches = matches?.filter((m) => m.key === "content") || [];
-          contentMatches.forEach(({ indices }) => {
-            indices.forEach(([start, end]) => {
-              const { snippet, offset } = createSnippet(item.content || "", start, end, 100);
-              filtered.push({
-                ...item,
-                content: snippet,
-                matches: [{ key: "content", indices: [[start - offset, end - offset]] }],
-              });
-            });
-          });
-
-          const titleMatches = matches?.filter((m) => m.key === "title") || [];
-          titleMatches.forEach((titleMatch) => {
-            filtered.push({
-              ...item,
-              content: "",
-              matches: [titleMatch],
-            });
-          });
-
-          if (!matches || (contentMatches.length === 0 && titleMatches.length === 0)) {
-            filtered.push(item);
-          }
-        });
-      }
-
-      if (active) setSearch({ query, results: filtered });
+      const results = await searchArticles(query, topic);
+      if (active) setSearch({ query, topic, results });
     }
 
-    runSearch().catch(() => {
-      if (active) setSearch({ query, error: true, results: [] });
+    runSearch().catch(error => {
+      console.error("Pagefind search failed:", error);
+      if (active) setSearch({ query, topic, error: true, results: [] });
     });
     return () => { active = false; };
-  }, [query, validQuery]);
+  }, [query, topic, validQuery, attempt]);
 
   const totalResults = allResults.length;
   const totalPages = Math.ceil(totalResults / resultsPerPage);
   const currentPage = Math.min(Math.max(pageParam || 1, 1), Math.max(totalPages, 1));
-  const paginatedResults = allResults.slice(
-    (currentPage - 1) * resultsPerPage,
-    currentPage * resultsPerPage
-  );
+  const visibleDetails = details?.search === currentSearch && details?.page === currentPage ? details : null;
+  const paginatedResults = visibleDetails?.results ?? [];
+
+  useEffect(() => {
+    if (!currentSearch || currentSearch.error || !totalResults) return;
+    let active = true;
+    const start = (currentPage - 1) * resultsPerPage;
+    Promise.all(currentSearch.results.slice(start, start + resultsPerPage).map(loadResult)).then(results => {
+      if (active) setDetails({ search: currentSearch, page: currentPage, results });
+    }).catch(error => {
+      console.error("Pagefind result loading failed:", error);
+      if (active) setDetails({ search: currentSearch, page: currentPage, error: true });
+    });
+    return () => { active = false; };
+  }, [currentSearch, currentPage, totalResults]);
+
+  function retrySearch() {
+    setSearch(null);
+    setDetails(null);
+    setAttempt(value => value + 1);
+  }
+
+  function changeTopic(value) {
+    const params = new URLSearchParams(searchParams);
+    if (value) params.set("topic", value);
+    else params.delete("topic");
+    params.delete("page");
+    router.push(`?${params.toString()}`, { scroll: false });
+  }
 
   function goToPage(newPage) {
     const params = new URLSearchParams(searchParams);
@@ -205,18 +182,28 @@ export default function SearchResultsPage() {
         <h1 className="font-geistMono uppercase text-xl text-yellow font-semibold mb-2 text-center">
           Search
         </h1>
+        <div className="flex justify-center items-center gap-2 mb-3 text-sm">
+          <label htmlFor="search-topic">Topic:</label>
+          <select id="search-topic" value={topic} onChange={event => changeTopic(event.target.value)} className="bg-white text-black rounded px-2 py-1">
+            <option value="">All topics</option>
+            {Object.keys(TOPICS).map(name => <option key={name} value={name}>{name}</option>)}
+          </select>
+        </div>
         {query.trim().length < 2 ? (
           <p className="text-sm italic text-center">Please enter a longer search query.</p>
-        ) : !currentSearch ? (
-          <p className="text-sm italic text-center">Searching...</p>
-        ) : currentSearch.error ? (
-          <p className="text-sm italic text-center">Unable to load search results. Please refresh and try again.</p>
+        ) : !currentSearch || (totalResults > 0 && !visibleDetails) ? (
+          <p role="status" className="text-sm italic text-center">Searching...</p>
+        ) : currentSearch.error || visibleDetails?.error ? (
+          <div className="text-sm text-center" role="alert">
+            <p>Unable to load search results.</p>
+            <button type="button" className="mt-2 underline" onClick={retrySearch}>Try again</button>
+          </div>
         ) : totalResults === 0 ? (
           <p className="text-sm italic text-center">No results found for "{query}".</p>
         ) : (
           <p className="text-sm italic text-center">
             Showing {paginatedResults.length} of {totalResults} result
-            {totalResults !== 1 && "s"} for "{query}" (Page {currentPage} of {totalPages})
+            {totalResults !== 1 && "s"} for "{query}" (Page {currentPage} of {totalPages}){topic && ` — ${topic}`}
           </p>
         )}
 
@@ -224,19 +211,21 @@ export default function SearchResultsPage() {
         {totalPages > 1 && (
           <div className="flex justify-center gap-4 mt-4">
             <button
+              aria-label="Previous page"
               onClick={() => goToPage(Math.max(currentPage - 1, 1))}
               disabled={currentPage === 1}
               className="uppercase border border-llBlue px-2 py-1 rounded hover:text-yellow hover:border-yellow transition text-llBlue text-sm disabled:opacity-50 disabled:cursor-not-allowed">
-              🡠
+              {"\u2190"}
             </button>
             <span className="text-white self-center text-sm">
               Page {currentPage} of {totalPages}
             </span>
             <button
+              aria-label="Next page"
               onClick={() => goToPage(Math.min(currentPage + 1, totalPages))}
               disabled={currentPage === totalPages}
               className="uppercase border border-llBlue px-2 py-1 rounded hover:text-yellow hover:border-yellow transition text-llBlue text-sm disabled:opacity-50 disabled:cursor-not-allowed">
-              🡢
+              {"\u2192"}
             </button>
           </div>
         )}
@@ -246,27 +235,18 @@ export default function SearchResultsPage() {
 
       <section className="w-full max-w-screen-xl mx-auto px-6 text-black flex flex-col gap-2">
         {paginatedResults.map((match, i) => {
-          const titleMatches = match.matches?.filter((m) => m.key === "title");
-          const contentMatches = match.matches?.filter((m) => m.key === "content");
-
           return (
-            <article key={i} className="relative bg-white border border-gray-300 rounded-xl shadow p-4">
+            <article key={match.url} className="relative bg-white border border-gray-300 rounded-xl shadow p-4">
               <div className="absolute top-2 right-2 bg-hYellow text-black text-xs font-semibold px-2 py-0.5 rounded-sm shadow">
                 #{(currentPage - 1) * resultsPerPage + i + 1}
               </div>
               <h2 className="text-base font-semibold mb-1">
                 Page:{" "}
-                <Link href={match.url} className="text-blue-600 hover:underline break-words">
-                  {highlightMatches(match.title, titleMatches)}
+                <Link href={match.url} prefetch={false} className="text-blue-600 hover:underline break-words">
+                  {match.meta?.title || match.url}
                 </Link>
               </h2>
-              {match.content && (
-                <p className="text-sm text-gray-800">
-                  <Link href={match.url} className="hover:underline">
-                    {highlightMatches(match.content, contentMatches)}...
-                  </Link>
-                </p>
-              )}
+              <MatchingSections key={JSON.stringify([query, topic, match.url])} match={match} />
             </article>
           );
         })}

@@ -25,7 +25,7 @@ The aim was to create a comprehensive guide for fiction-writing, compiling the m
 
 # Badges <a name="badges"></a>
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)  ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)  ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![NPM](https://img.shields.io/badge/npm-CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B32C3.svg?style=for-the-badge&logo=ESLint&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Puppeteer](https://img.shields.io/badge/Puppeteer-white.svg?style=for-the-badge&logo=Puppeteer&logoColor=black) ![Playwright](https://img.shields.io/badge/Playwright-white.svg?style=for-the-badge&logo=Playwright&logoColor=black) ![Chromium](https://img.shields.io/badge/Chromium-white.svg?style=for-the-badge&logo=Chromium&logoColor=black)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)  ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)  ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![NPM](https://img.shields.io/badge/npm-CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B32C3.svg?style=for-the-badge&logo=ESLint&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Playwright](https://img.shields.io/badge/Playwright-white.svg?style=for-the-badge&logo=Playwright&logoColor=black) ![Chromium](https://img.shields.io/badge/Chromium-white.svg?style=for-the-badge&logo=Chromium&logoColor=black)
 
 # Visuals <a name="visuals"></a>
 
@@ -59,30 +59,14 @@ User authentication with JWTs allow users to create an account, which stores use
 - Postgres DB
 - Authentication: JWT, JOSE and bcrypt
 - Fuse: index site content to enable sitewide keyword search
-- Puppeteer: scrapes text content for indexing, index generation
+- Pagefind: scrapes text content for indexing, index generation
 - Native CSS: customized sidebar scrollbar
 - Open Library Covers API (for book reviews page)
 - Playwright: in-browsertesting
 
 ## Footnotes and Tooltips
 
-New Footnotes can be added by pasting right after a reference/quote (no space) and filling in the full citation. Paste before </ p>  to preserve formatting.: 
-
-```bash
-<FootnoteRef text={`AUTHOR,\nBook Title.`} /> 
-```
-
-New film citations can be added by pasting:
-
-```bash
-<FootnoteRef text={<><em>Film Title</em>, Production Studio, (Release Date).</>} />
-```
-
-New Tooltips can be added by pasting after the word with footnote:
-
-```bash
-<Tooltip number={1} text="Inner Tooltip text." />
-```
+New topics need to be added to // src/utils/articles.mjs categories for search indexing purposes.
 
 # Support <a name="support"></a>
 
@@ -157,16 +141,6 @@ npx playwright test --debug
 - [ ] once page content all finished, reIndex with extract-text.js
 
 //============================================================//
-
-Calendar stuff:
-
-npm install @fullcalendar/react @fullcalendar/daygrid @fullcalendar/interaction
-npm install react-big-calendar date-fns
-npm install react-big-calendar react-dnd react-dnd-html5-backend date-fns
-Code is in /scenes/page.js.
-npm install fuse.js
-
-//===========================================================//
 
 intertext links:
 

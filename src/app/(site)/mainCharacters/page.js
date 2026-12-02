@@ -1,9 +1,12 @@
-// src/app/mainCharacters.js
+// src/app/(site)/mainCharacters.js
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
 import FootnoteRef from '../../../components/FootnoteRef';
 import mainCharBanner from '../../assets/maincharbanner.png';
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/mainCharacters");
 
 function MainCharacters() {
   return (
@@ -42,7 +45,7 @@ function MainCharacters() {
           <p>It should be noted that generally humans value ideas over physical realities, and a story will be more interesting if those ideas are the things at stake. The potential loss of reputation hits harder than the potential loss of a house or car.</p>
           <p>A character who has nothing to lose is limiting, static and ineffective. For instance, a homeless alcoholic who shambles aimlessly from one day to the next, recklessly inviting death, makes a poor character. Similarly, you rarely see suicidal protagonists, because there are no stakes and no conflict. In real life, such people may have very interesting and moving stories, but for the purpose of fiction writing, they make weak characters. There is nothing of value in these characters for the reader to latch onto, because by the next chapter they could very well be dead.</p>
 
-          <h3>7.1.1 	Rosencrantz and Guildenstern are Undead</h3>
+          <h3 id="7-1-1-rosencrantz-and-guildenstern-are-undead">7.1.1 	Rosencrantz and Guildenstern are Undead</h3>
           <p>Good story ideas are squandered because of a weak choice of protagonist.</p>
           <p>This is a big problem today because cultural relativism has increased sentiment that stories should be democratic, that 'everyone deserves to have their story told' and 'every story is equally important as every other story.' It's no longer politically correct to only be interested in the King and the Queen; we must be equally in demand of the peasant's tale now, too. You also see this in media where the same story is being told but from a different character's perspective. This is bad form; characters are not interchangeable as protagonists, any more than the protagonist and antagonist are interchangeable. There's a reason why a certain character is the protagonist, and not another character.</p>
           <p>Whether real life is or should be democratic, it's not so in good storytelling.</p>
@@ -75,10 +78,10 @@ function MainCharacters() {
 
           <h2 id="post-two-sources">7.3: Two Sources</h2>
           <p>I generally build characters from two different sources:</p>
-          <h5>(1) Template</h5>
+          <h5 id="1-template">(1) Template</h5>
           <p>The character is based on someone in real life. If you have a good candidate, you are in a really good position to create a realistic character. The downside to this is that your template may not do or say the things your character really needs to do or say to advance the story or be part of the story.</p>
 
-          <h5>(2) Symbol</h5>
+          <h5 id="2-symbol">(2) Symbol</h5>
           <p>The character embodies some message or thematic concern you want the story to communicate. If it's a compelling, conflicting thematic concern, you have the opportunity to make a ‘deep' character, and one who is extremely intertwined with the story. This is the kind of character readers want to keep checking in on, to see how they are progressing. The disadvantage to this is that if your character is too theme-based, they may come off a caricature, or a mere mouthpiece for a particular view.</p>
 
           <hr /> {/* ---------------------------------------------------------*/}
@@ -86,53 +89,53 @@ function MainCharacters() {
           <h2 id="post-ingredients-of-a-character">7.4: Ingredients of a Character</h2>
           <p>Characters aren't just a laundry list of static traits. The same character might act a certain way in one context, and then different in another. They may use a different style of communication and adopt different mannerisms in the presence of their relatives, than their friends, than their enemies, than members of the royal family.</p>
 
-          <h3>7.4.1 	Parts of a Character:</h3>
+          <h3 id="7-4-1-parts-of-a-character">7.4.1 	Parts of a Character:</h3>
           <p>Professional writer, Sol Stein
             <FootnoteRef number={6} text={`"SOL STEIN,\nOn Writing."`} />
             breaks characterization into a number of concepts:</p>
 
-          <h5>(1)	Personality</h5>
+          <h5 id="1-personality">(1)	Personality</h5>
           <p>This is an inclusive term which Stein says “...refers to the distinctive traits of an individual, a set of behaviors, attitudes, manners, and mannerisms that identify a person. Personality speaks of an individual's makeup, nature, and combined traits, his essence. It means the specialness of a person, which in some may involve likability, power, charm, magnetism, and charisma. The constituent parts of personality are disposition, temperament, individuality, and eccentricity.”</p>
 
-          <h5>(2)	Disposition</h5>
+          <h5 id="2-disposition">(2)	Disposition</h5>
           <p>This is a character's “...attitude toward the people and places of the world, her customary response, particularly her emotional response. Disposition can involve a person's qualities, outlook, mood, frame of mind, inclination, bent, bias, tendency, and direction, her proclivity, predilection, penchant, and propensity. Today, disposition is sometimes thought of as a predisposition, a mind-set.”</p>
 
-          <h5>(3)	Temperament</h5>
+          <h5 id="3-temperament">(3)	Temperament</h5>
           <p>This is a “...person's manner of behaving, thinking, and particularly reacting to people and circumstances, his characteristic way of confronting a new day or a new development. Temperament can also be seen as a person's mettle, spirit, leaning, or inclination. Temperament often connotes a negative tendency toward anger or irritability, though the term “even temperament,” of course, means the opposite.”</p>
 
-          <h5>(4)	Individuality</h5>
+          <h5 id="4-individuality">(4)	Individuality</h5>
           <p>This is “...the aggregate of qualities that distinguish one individual from others. It connotes that person's distinctiveness, difference, and, most important, her originality and uniqueness. A writer describes a character's singularity with the particulars of concrete detail. These are the characteristics by which an individual is recognized by others. Her differentness is her identity. It can be said that the individuality of a person marks her off, singles her out, sets her apart, and ultimately defines her.”</p>
 
-          <h5>(5)	Eccentricity</h5>
+          <h5 id="5-eccentricity">(5)	Eccentricity</h5>
           <p>This is “...an offbeat manner of behavior, dress, or speech that is peculiar to a person and greatly dissimilar to the same characteristics of most other people. We think of the eccentric person as odd, a card, perhaps somewhat kinky, a queer fish, a quirky individual different from the other people we know.”</p>
 
-          <h3>7.4.2 	Four Sides of a Character</h3>
+          <h3 id="7-4-2-four-sides-of-a-character">7.4.2 	Four Sides of a Character</h3>
           <p>In a short story, it's usually sufficient to show ‘one side' of a character, e.g. his selfishness. In a novel, editors refer to the necessary ‘four sides' of a character: these are four groups of traits: (1) general; (2) physical; (3) personal; and (4) emotional.</p>
-          <h5>I.	General Traits</h5>
+          <h5 id="i-general-traits">I.	General Traits</h5>
           <p>These are traits formed by heredity and environment.</p>
           <p>You can further categorise general traits into:
             <FootnoteRef number={7} text={`JACK HART,\nStorycraft: Complete Guide to Writing Narrative Nonfiction.`} />
           </p>
 
-          <h4>(a)	Universal Traits: </h4>
+          <h4 id="a-universal-traits">(a)	Universal Traits: </h4>
           <p>These are traits common to all humans. For instance, sex, age, anatomy, physiology, motor ability. You don't necessarily have to list all these (such as anatomy) as they will be assumed normal. It's only when a character does not have such a trait that you mention it, e.g. the character has one leg.</p>
-          <h4>(b)	Nationalistic traits</h4>
+          <h4 id="b-nationalistic-traits">(b)	Nationalistic traits</h4>
           <p>Citizens of each nation may possess certain nationalistic and regional traits, as a result of geography, culture, language, history and psychology. However, if overused, these are at risk of creating an ethnic stereotype.</p>
-          <h4>(c)	Group traits</h4>
+          <h4 id="c-group-traits">(c)	Group traits</h4>
           <p>These are traits arising from groupings such as profession, job, occupation, trade, skillset, club, membership, interest, hobby, etc. We associate religious ministers with a different set of traits than members of a criminal organization, or a big-business tycoons, for instance. These traits are also at risk of creating a stereotype.</p>
 
-          <h5>II.	Physical Traits</h5>
+          <h5 id="ii-physical-traits">II.	Physical Traits</h5>
           <p>We associate certain physical characteristics with certain personality traits. A lean man with a crooked stance may seem untrustworthy. An attractive, charming woman may have many male lovers. A physically big man may be dominant and confident. These traits can too create a stereotype. Using physical contrasts can be more interesting and create conflict by creating misimpressions. For instance, in ‘Of Mice and Men,'<FootnoteRef number={8} text="Of Mice and Men, John Steinbeck." /> Lenny is a physically big man, but he is easily frightened, and defers to George about everything. The fact that he doesn't appear to need a carer or minder is a source of conflict in the story.</p>
 
-          <h5>III.	Personal Traits</h5>
+          <h5 id="iii-personal-traits">III.	Personal Traits</h5>
           <p>These are traits that allow us to distinguish characters from one another, and comprise certain social and ethical qualities. When you describe what ‘type' of person a character is, these are the traits you list. For example, courage or timidity, selfishness or altruism, confidence or shyness, loyalty or duplicity, argumentativeness or passiveness, ambition or laziness, faithfulness or impulsivity.</p>
           <p>Don't fall into the trap of placing personal traits on a binary, i.e. either a character is loyal, or they are duplicitous. People can act a variety of ways based on differing circumstances. Three characters may fall across a spectrum of ‘loyalty.' Also, a loyal character may become disloyal, or vice versa.</p>
           <p>The key word here is ‘distinguish.' Saying a character is ‘loyal' doesn't mean they will respond with loyalty in most or every situation/s. It means that, in the particular plot circumstance, the character happened to respond with loyalty, so that's what we're using to identify them. In differing circumstances with different incentives, they may behave differently.</p>
 
-          <h5>IV.	Emotional Traits</h5>
+          <h5 id="iv-emotional-traits">IV.	Emotional Traits</h5>
           <p>These are the feelings characters have in response to the world. Pain when they get hurt, anger when they are done injustice, fear when afraid, etc. You shouldn't rely on describing your characters' minds to convey emotional traits. Good dialogue and descriptions of characters' behaviour should imply what they are feeling.</p>
 
-          <h3>7.4.3 	Set Off Traits (AKA Interior Foils)</h3>
+          <h3 id="7-4-3-set-off-traits-aka-interior-foils">7.4.3 	Set Off Traits (AKA Interior Foils)</h3>
           <p>Stein
             <FootnoteRef number={9} text={`SOL STEIN,\nOn Writing.`} />
             provides the tip to contrast traits against each other, in order to emphasise one of those traits. To me, this sounds similar to creating foils (see below) except instead of the foils being separate characters, they are separate traits or details existing in one character.</p>
@@ -143,30 +146,30 @@ function MainCharacters() {
             <FootnoteRef number={10} text={`WILLIAM GOLDING,\nLord of the Flies.`} />
             the boys' victimising the weaker ‘Piggy' is more suspenseful than if they'd targeted the more cunning Ralph – who has a greater capacity to run, hide, or stand up for himself – because it raises a greater threat.</p>
 
-          <h3>7.4.1.1	Direct and Indirect Characterisation</h3>
+          <h3 id="7-4-1-1-direct-and-indirect-characterisation">7.4.1.1	Direct and Indirect Characterisation</h3>
           <p>Hart distinguishes between direct and indirect characterization:
             <FootnoteRef number={11} text={`JACK HART,\nStorycraft: Complete Guide to Writing Narrative Nonfiction.`} />
           </p>
-          <h5>I.	Direct characterisation</h5>
+          <h5 id="i-direct-characterisation">I.	Direct characterisation</h5>
           <p>This is where you simply describe character traits.</p>
           <p>Hart says: "the best modern fiction and nonfiction writers let a character's visible persona speak for itself, the method [Janet] Burroway calls 'direct characterization.' They may occasionally comment on character. But mostly they choose to include details that lead readers to certain inevitable conclusions about the character they are describing."</p>
 
-          <h5>II.	Indirect characterisation</h5>
+          <h5 id="ii-indirect-characterisation">II.	Indirect characterisation</h5>
           <p>Direct characterization includes:</p>
 
-          <h4>(1).	Physical traits</h4>
+          <h4 id="1-physical-traits">(1).	Physical traits</h4>
           <p>On physical appearance, "[t]oo many specifics," says Hart, "in fact, will disrupt the process. “Detailed descriptions tend to defeat their own purpose,” Wolfe said, “because they break up the face rather than create an image. Writers are much more likely to provide no more than a cartoon outline.”</p>
 
-          <h4>(2) Movements, Expressions and Mannerisms </h4>
+          <h4 id="2-movements-expressions-and-mannerisms">(2) Movements, Expressions and Mannerisms </h4>
           <p>These should be brief, simple, non-instrusive and salient. The gesture should not override whatever else the character is saying/doing. "[S]ome gestures and mannerisms can reveal dimensions of character hidden by words," says Hart, but "[b]eginning writers often go wrong, as Macauley and Lanning<a href="#f5"><sup>5</sup></a>  point out, when they include insignificant actions just to break up background or dialogue. “Many cigarettes have been lighted,” they write, “many noses rubbed, many throats cleared in that endeavor.”</p>
 
-          <h4>(3) Status Indicators </h4>
+          <h4 id="3-status-indicators">(3) Status Indicators </h4>
           <p>Characters reveal themselves by what they consume: food, cars, clothes, houses, furniture and accessories. Note also the state of goods: wealthy cars that are maintained compared to trashed; fine clothes that are clean or rumpled, expensive goods that are used or forever stored away.</p>
           <p>Far from being self-centred, materialism is a social activity, as Hart suggests: "We're social animals, and we evolved—or not—depending on how well we could read our place in the pecking order of our isolated, constantly threatened band of hunter-gatherers." We use goods to identify others' status and group - "Do they outrank us, or we outrank them? What can we tell about what they think and behave based on what they wear, drive, or paint on their faces?"</p>
 
           <p>Hart provides an example by Tom Wolfe which captures "a bachelor farmer's empty life": "“He hadn't dated in two years. His nightly dinner consisted of a hamburger patty, instant mashed potatoes, and green beans. His best friend was his black Labrador, Cole.”</p>
 
-          <h4>(4) Anecdotes </h4>
+          <h4 id="4-anecdotes">(4) Anecdotes </h4>
           <p>When an anecdote is told about a character, it's like they briefly author their own story; the character's choice of recollection, the details they focus on, and the descriptions they use tell us about them (sometimes even more than the subject matter of the anecdote).</p>
 
           <hr /> {/* ---------------------------------------------------------*/}
@@ -174,22 +177,22 @@ function MainCharacters() {
           <h2 id="post-how-to-write-character">7.5: How to Write Character</h2>
           <p>You should aim to reveal your character through inference. This means simply describing the character (showing, rather than telling) should be the last resort. Here's a list of techniques used to reveal character through inference:</p>
 
-          <h3>7.5.1 	Conflict</h3>
+          <h3 id="7-5-1-conflict">7.5.1 	Conflict</h3>
           <p>Putting a character into conflict reveals character. In real life, people keep up veneers, but when they are under stress, they show their true nature. You can generate conflict by putting characters into uncomfortable situations or forcing difficult decisions upon them, or throwing obstacles in front of them, or raising the stakes, or in general taking as long as possible to give them what they want. Conflict should increase through the course of the story, revealing more and more of the true character.</p>
 
-          <h3>7.5.2 	In Response to Action</h3>
+          <h3 id="7-5-2-in-response-to-action">7.5.2 	In Response to Action</h3>
           <p>Don't describe characters' in a vacuum. Any time you say something about a character, it should be in response to an event that has happened. Something plot-related happens, and the character reacts in a way that tells you something about them.</p>
           <p>If someone asked you, “What would you do if your house was burning down?” you want to say, “I would run out.” But what you actually do in that circumstance might be different from what you say you would do. This is no less true of the narrator – why should be believe their claim that the protagonist would be the first out of a burning building? We need to see the action and judge for ourselves.</p>
           <p>But see below.</p>
 
-          <h3>7.5.3 	Self-realisation </h3>
+          <h3 id="7-5-3-self-realisation">7.5.3 	Self-realisation </h3>
           <p>There is a caveat to the above. You can describe a character's trait in absence of action if the trait is a belief held about the character, which is subsequently shown to be mistaken. You can't prove this trait with prior action because it's not true. Instead, the action comes subsequent, and disproves the trait (thereby revealing true character). </p>
           <p>For instance, a character who believes they are courageous is proved to be cowardly, or a character who doesn't believe in themselves is proved to be capable.</p>
 
-          <h3>7.5.4 	Motivation  </h3>
+          <h3 id="7-5-4-motivation">7.5.4 	Motivation  </h3>
           <p>A character's plot motivation, and motivated action reveals character. It reveals what the character values, and how much they value it. It also reveals intelligence, resourcefulness, endurance of suffering, determination, morals, cooperativeness, status, etc. </p>
 
-          <h3>7.5.5 	Choice </h3>
+          <h3 id="7-5-5-choice">7.5.5 	Choice </h3>
           <p>Giving a character a choice reveals character, namely what the character values. There are different kinds of choices: </p>
           <ul className="bullets">
             <li>A choice of the lesser evil, between bad outcomes; </li>
@@ -205,22 +208,22 @@ function MainCharacters() {
             <li>A choice with an unknown outcome.    </li>
           </ul>
 
-          <h5>I. Weighted Choices</h5>
+          <h5 id="i-weighted-choices">I. Weighted Choices</h5>
           <p>To be more effective, choices should be difficult, and cost the character something. Choices should be ‘weighted,' meaning there is some tangible consequence for choosing; one window opens but another closes. Don't cheat the reader out of this consequence; once closed, the window or opportunity should remain closed for good.  </p>
 
-          <h5>II. Nested Choices</h5>
+          <h5 id="ii-nested-choices">II. Nested Choices</h5>
           <p>To create a sense of progression, some ‘sub-choices' may open once initial choices have been made. Choices are live issues so you want to keep them running. For instance, upon choosing between two opposing teams, protagonist must then choose a role to play within the team.  </p>
           <p>Once a bad choice has been made, don't try to cycle a regretful protagonist back in an attempt to remake the original choice for the better. Your story has got to keep moving forward and your protagonist must be presented with new circumstances and new choices in their goal of improving their situation.  </p>
 
-          <h5>III. Symbolic Choices</h5>
+          <h5 id="iii-symbolic-choices">III. Symbolic Choices</h5>
           <p>Although choice consequences must be ‘tangible,' not all choices should be ‘life or death.' Some choices may be relatively superficial. One example is the choice of School House (or preference influence) in Harry Potter.
             <FootnoteRef number={12} text={`J. K. ROWLING,\nThe Harry Potter series.`} />
             This choice is more symbolic for the protagonist; telling us something about him rather than opening or closing doors down the track.  </p>
 
-          <h5>IV. Genuine Choice</h5>
+          <h5 id="iv-genuine-choice">IV. Genuine Choice</h5>
           <p>In a technical sense, stories don't offer choices – you decide what happens in advance – and readers understand this. But it's critical that you convince the reader there is a genuine choice and give them the illusion of a choice. Don't have the protagonist make their choice before the reader even understands there is one to be made. You must offer the protagonist alternatives, suggest or demonstrate the consequences of each option, tempt the protagonist with each one, and show the protagonist agonising over the choice. Further, don't cheat the protagonist out of making the choice; don't have a third party or outside circumstance intervene to make the choice for the protagonist. Once the protagonist has made their choice, don't cheat them out of the consequence. For instance, if they make a choice which results in a death, don't bring the deceased back to life at the end of the story.  </p>
 
-          <h3>7.5.6 	Reaction </h3>
+          <h3 id="7-5-6-reaction">7.5.6 	Reaction </h3>
           <p>Characters should have an immediate physical reaction for everything that happens to them. Show your character's reaction through behaviour (not thought or feeling). The reader can infer your character's thought or feeling by their behaviour.</p>
           <p>This rule also goes the other way: if your character has a reaction, there must be a prior, physical cause for it. A character can't just suddenly get up and decide to confront their boss; something must set it off – and not a thought or feeling or memory; but a physical action.</p>
 
@@ -242,14 +245,14 @@ function MainCharacters() {
 
           <h2 id="post-the-foil">7.8: The Foil</h2>
           <p>A ‘foil' is a character who diametrically opposes another character – whether in traits, ideas, actions, background, etc. The opposition is designed to highlight certain traits in a character (usually the protagonist). Foils may generate conflict. It should be emphasized that foils are not necessarily enemies – they could be family, friends, lovers, colleagues, mentor/protégé, etc. They may not even agree on what kind of relationship they are in (e.g. see Hill House example below) . The more unusual the foil pairing, the more conflict. Foil relations are far more flexible, varied and creative than the protagonist/antagonist or hero/villain dynamic, and they are morally neutral. Merely that the characters disagree over an issue does not create a foil relationship. </p>
-          <h3>7.8.1 	Types of Foils</h3>
+          <h3 id="7-8-1-types-of-foils">7.8.1 	Types of Foils</h3>
           <p>Don't be restricted to a foil who is the opposite of your protagonist (or other character). The less obvious or simple the dynamic between foils, the more interesting they will be. Here are some examples I've made up:</p>
 
-          <h5>(I)	Canon</h5>
+          <h5 id="i-canon">(I)	Canon</h5>
           <p>This is where you have identical character arcs but each is delayed. For instance character 1 goes off on an adventure. At the start of Act II, character 2 finds out that character 1 has gone, and goes off to follow them.</p>
           <p>You don't have to show both characters equally (e.g. you might only write from one character's perspective), whilst knowing, in the background, what the other character is doing.</p>
 
-          <h5>(II)	Fugue/Variations on a Theme</h5>
+          <h5 id="ii-fugue-variations-on-a-theme">(II)	Fugue/Variations on a Theme</h5>
           <p>This is where you have a Canon foil, but aspects of the second or other character/s' arcs are slightly different.</p>
           <p>You can see this in Tolkien's Two Towers (of the Lord of the Rings series), when the members of the Fellowship of the Ring get separated, and different members go off in search of each other (and reach places other characters have already been). By the time characters reach these places, events have changed and moved on since.</p>
           <p>To prevent duplicating plot points, you may want to, either make:</p>
@@ -266,7 +269,7 @@ function MainCharacters() {
             </li>
           </ol>
 
-          <h5>(III)	Crab Canon Foil</h5>
+          <h5 id="iii-crab-canon-foil">(III)	Crab Canon Foil</h5>
           <p>This is where you have character arcs which are reversed or inverted. The inciting incident for one character looks like the climax for another and vice versa. Obviously the climax is the climax for both characters (otherwise you're suggesting that time is running backwards for one of them) but how it appears to one character resembles the inciting incident for the other. You can make this simple (2 inverted events) or as complicated as you want (several, chainlinked, inverted events).</p>
           <p>For instance, character 1 loses a loved one in an accident, which character 2 witnesses and becomes traumatised by it. At the climax, character 2 loses a loved one in an accident which character 1 witnesses and becomes traumatised by it.</p>
           <p>Another example: at the start, character 1 falls in love with character 2. By the end of the story, character 1 has fallen out of love with character 2 (from lack of reciprocity) but now character 2 has finally fallen in love with character 1.</p>
@@ -276,11 +279,11 @@ function MainCharacters() {
           <h2 id="post-the-rpa-method">7.9: The RPA Method</h2>
           <p>When people create characters, they often start with a real life person, whose personality they attempt to insert wholesale into their novel. The problem with this is the risk the character's personality not being appropriate for the plot.</p>
           <p>A better way of creating characters is my 'RPA' method. This creates characters the opposite way; figuring out personality before considering a real life person. This method emphasizes identifying ‘role' at an early stage so that characters are only created out of necessity:</p>
-          <h5>(1) Role</h5>
+          <h5 id="1-role">(1) Role</h5>
           <p>Consider what function your character has; they may be: - an obstacle; - an ally; - a foil; - in support of the theme; - in opposition of the theme; etc. You may have worked out all the possible roles in your story just by knowing the genre - e.g. in a fantasy, you might have a hero, a villain, a love interest, a mentor, a loyal friend, a rival, etc.</p>
-          <h5>(2) Personality</h5>
+          <h5 id="2-personality">(2) Personality</h5>
           <p>Now that you have a role, you should consider the kind of the personality that would be a good fit. The personality may make the role-player unusual (e.g. a cowardly hero), or commonplace, but should raise interest somehow. There ideally should be a sense of conflict in relation to another character (or the same character) raised by the chosen personality. As an example, think of Harry and Hermione in the HP series. Harry's role is the hero, while Hermione's is the sidekick, however Hermione's personality includes being generally an intelligent and proficient spellcaster than Harry, which raises an unusual dynamic and potential for conflict.</p>
-          <h5>(3) Avatar</h5>
+          <h5 id="3-avatar">(3) Avatar</h5>
           <p>Now your character has a role and a personality, you need to write them as if they were a real person. You can try your hand at that, but it'll be easier if you use a real person you actually know as a template, on which your character is overlaid. In particular, this will make your character's dialogue sound more unique and natural and befitting, and it will minimise the temptation of writing yourself into the character, in default of one.</p>
 
           <hr /> {/* ---------------------------------------------------------*/}
@@ -329,14 +332,14 @@ function MainCharacters() {
 
           <p>I tend to think that each character carries a log, which they put on the fire, which gradually grows bigger, making the light stronger. You get glimpses of people; faces, mannerisms, actions, etc. It's not until the last person has put in their log that you get enough light to see everyone fully, and how they interact with everyone else. </p>
 
-          <h3>7.10.1 	Sock Puppet</h3>
+          <h3 id="7-10-1-sock-puppet">7.10.1 	Sock Puppet</h3>
           <p>The reason why the trivia model is a waste of time is because your character only needs depth where it matters to the plot.</p>
           <p>Mittelmark and Newman
             <FootnoteRef number={16} text={`HOWARD MITTELMARK AND SANDRA NEWMAN,\nHow NOT to Write a Novel.`} />
             say that, if the plot does not concern the workplace, the character doesn't have to go to work. If it doesn't centre on a love affair, the character is celibate. The character's age, class and ethnicity are a matter of guesswork.</p>
           <p>In those areas the plot isn't interested in, your character is a ‘sock puppet.'</p>
 
-          <h3>7.10.2 	Scenario Brainstorming</h3>
+          <h3 id="7-10-2-scenario-brainstorming">7.10.2 	Scenario Brainstorming</h3>
           <p>There is one kind of trivia that is useful for character creation; even if you don't use the information you generate. That is the hypothetical. This is not ‘your character is late for work, what do they do?' – Your scenarios should promote conflict, exposure to danger, temptation, etc. In short, putting your character in a ‘pressure cooker'.</p>
           <p>For example:</p>
           <ul className="bullets">
@@ -361,14 +364,14 @@ function MainCharacters() {
           <p>The singular assemblage of this combination of facts makes up your individual character. However, it doesn't provide ‘character.'</p>
           <p>‘Character' (adjective) “is revealed in the choices a human being makes under pressure—the greater the pressure, the deeper the revelation, the truer the choice to the character's essential nature.” This concept is related to the idea of ‘incentives' – but where incentives go into what causes your character to make one choice as opposed to another, ‘Character' is the label you give someone based on their choices, e.g. loving or cruel? Generous or selfish? Strong or weak? Truthful or a liar? Courageous or cowardly? Thus, a character is as a character does.</p>
 
-          <h3>7.11.1 	How to reveal the truth about characters</h3>
+          <h3 id="7-11-1-how-to-reveal-the-truth-about-characters">7.11.1 	How to reveal the truth about characters</h3>
           <p>If people are not under pressure, they put up appearances. If you want to reveal a secret truthful nature to your character – their ‘Character,' so to speak – you must put them under pressure. When people are under pressure, you find out who they really are.</p>
 
-          <h3>7.11.2 	Character Inverts Action</h3>
+          <h3 id="7-11-2-character-inverts-action">7.11.2 	Character Inverts Action</h3>
           <p>McKee
             <FootnoteRef number={18} text={`ROBERT MCKEE,\nStory: Style, Structure, Substance, and the Principles of Screenwriting.`} />
             states that Character and Action should have an inverse relationship in your story. In other words, the more action in your story, the less complex character should be, and vice versa. This is because character complexity distracts the reader from the acts of daring heroism – apparently?</p>
-          <h4>Caveat:</h4>
+          <h4 id="caveat">Caveat:</h4>
           <p>I would take this tip with a grain of salt: Firstly, because this tip applied to screenwriting he was talking about movies, specifically, not literature. In a film, character is usually developed through exchanges of dialogue (words), so it necessitates slowing down the pace. But in literature, everything is words, so it's less of a problem. Secondly, it's broad; the action genre doesn't need extra mandate to be dumb. Alexandre Dumas seemed to do pretty well juggling gripping action set pieces with complex characters. </p>
 
           <hr /> {/* ---------------------------------------------------------*/}
@@ -383,7 +386,7 @@ function MainCharacters() {
           <h2 id="post-murrays-psychological-needs">7.13: Murray's Psychological Needs</h2>
           <p>Henry Murray formulated categories of psychological needs which people spend their lifetimes pursuing.  These may be useful in character creation, worth considering in giving characters motivation and values.</p>
           <p>Note each need has various expressions. This allows multiple characters to have the same need, without redundancy. One character may strive for dominance over others, another character may strive for dominance over themselves. </p>
-          <h4>Abasement</h4>
+          <h4 id="abasement">Abasement</h4>
           <ul className="bullets">
             <li>The need to submit passively to external force; </li>
             <li>to accept injury, blame, criticism, punishment; </li>
@@ -394,7 +397,7 @@ function MainCharacters() {
             <li>to seek and enjoy pain, punishment, illness, and misfortune</li>
           </ul>
 
-          <h4>Achievement</h4>
+          <h4 id="achievement">Achievement</h4>
           <ul className="bullets">
             <li>The need to accomplish something difficult </li>
             <li>To master, manipulate, or organize physical objects, human beings, or ideas </li>
@@ -405,14 +408,14 @@ function MainCharacters() {
             <li>To increase self-regard by the successful exercise of talent</li>
           </ul>
 
-          <h4>Affiliation</h4>
+          <h4 id="affiliation">Affiliation</h4>
           <ul className="bullets">
             <li>The need to draw near and enjoyably cooperate or reciprocate with an allied person (who likes the person); </li>
             <li>To please and win affection of the admired person; </li>
             <li>To adhere and remain loyal to a friend</li>
           </ul>
 
-          <h4>Aggression</h4>
+          <h4 id="aggression">Aggression</h4>
           <ul className="bullets">
             <li>The need to overcome opposition </li>
             <li>To fight, attack, or injure </li>
@@ -421,7 +424,7 @@ function MainCharacters() {
             <li>To be angry and rageful, combative, belligerent </li>
           </ul>
 
-          <h4>Autonomy</h4>
+          <h4 id="autonomy">Autonomy</h4>
           <ul className="bullets">
             <li>The need to get free, shake off restraint, break out of social confinement </li>
             <li>To resist coercion and constriction </li>
@@ -430,7 +433,7 @@ function MainCharacters() {
             <li>To defy convention </li>
           </ul>
 
-          <h4>Counteraction</h4>
+          <h4 id="counteraction">Counteraction</h4>
           <ul className="bullets">
             <li>The need to master or make up for failure by restriving </li>
             <li>To obliterate a past humiliation by resumed action </li>
@@ -440,14 +443,14 @@ function MainCharacters() {
             <li>To maintain self-respect and pride on a high level </li>
           </ul>
 
-          <h4>Defendance</h4>
+          <h4 id="defendance">Defendance</h4>
           <ul className="bullets">
             <li>The need to defend the self against assault, criticism, blame </li>
             <li>To conceal or justify a misdeed, failure or humiliation </li>
             <li>To vindicate the ego </li>
           </ul>
 
-          <h4>Deference</h4>
+          <h4 id="deference">Deference</h4>
           <ul className="bullets">
             <li>The need to admire and support a superior </li>
             <li>To praise, honor, or eulogize another </li>
@@ -456,28 +459,28 @@ function MainCharacters() {
             <li>To conform to custom </li>
           </ul>
 
-          <h4>Dominance</h4>
+          <h4 id="dominance">Dominance</h4>
           <ul className="bullets">
             <li>The need to control one's human environment </li>
             <li>To influence or direct the behaviour of others by suggestion, seduction, persuasion, or command </li>
             <li>To dissuade, restrain, or prohibit </li>
           </ul>
 
-          <h4>Exhibition</h4>
+          <h4 id="exhibition">Exhibition</h4>
           <ul className="bullets">
             <li>The need to make an impression </li>
             <li>To be seen and heard </li>
             <li>To excite, amaze, fascinate, entertain, shock, intrigue, amuse, or entice others </li>
           </ul>
 
-          <h4>Harm-avoidance</h4>
+          <h4 id="harm-avoidance">Harm-avoidance</h4>
           <ul className="bullets">
             <li>The need to avoid pain, physical injury, illness, and death </li>
             <li>To escape from a dangerous situation </li>
             <li>To take reasonable precautionary measures </li>
           </ul>
 
-          <h4>Inviolacy</h4>
+          <h4 id="inviolacy">Inviolacy</h4>
           <ul className="bullets">
             <li>The need to protect the self </li>
             <li>To remain separate </li>
@@ -486,20 +489,20 @@ function MainCharacters() {
             <li>To be isolated, immune from criticism</li>
           </ul>
 
-          <h4>Nurturance</h4>
+          <h4 id="nurturance">Nurturance</h4>
           <ul className="bullets">
             <li>The need to give sympathy and gratify the needs of another person, especially someone who is weak, disabled, tired, inexperienced, infirm, defeated, lonely, humiliated, rejected, sick, mentally confused, </li>
             <li>To feed, help, support, console, protect, comfort, nurse, or heal </li>
             <li>To nurture </li>
           </ul>
 
-          <h4>Order</h4>
+          <h4 id="order">Order</h4>
           <ul className="bullets">
             <li>The need to put things or ideas in order </li>
             <li>To arrange, organize, balance, tidy and work for precision among things in the outer world or ideas in the inner world </li>
           </ul>
 
-          <h4>Play</h4>
+          <h4 id="play">Play</h4>
           <ul className="bullets">
             <li>The need to act for ‘fun' without further purpose</li>
             <li>To laugh and make jokes</li>
@@ -507,35 +510,35 @@ function MainCharacters() {
             <li>To participate in pleasurable activities for their own sake</li>
           </ul>
 
-          <h4>Rejection</h4>
+          <h4 id="rejection">Rejection</h4>
           <ul className="bullets">
             <li>The need to separate oneself from negatively viewed persons</li>
             <li>To exclude, abandon, expel, or remain indifferent to an inferior person</li>
             <li>To snub or jilt another</li>
           </ul>
 
-          <h4>Sentience</h4>
+          <h4 id="sentience">Sentience</h4>
           <ul className="bullets">
             <li>The need to seek sensuous experience</li>
             <li>To give an important place to the creature comforts of taste and touch and other senses</li>
             <li>To enjoy good food, drink, material goods and luxuries</li>
           </ul>
 
-          <h4>Shame-Avoidance</h4>
+          <h4 id="shame-avoidance">Shame-Avoidance</h4>
           <ul className="bullets">
             <li>The need to avoid humiliation and embarrassment</li>
             <li>To avoid conditions that lead to scorn, derision, or indifference of others</li>
             <li>To refrain from action because of fear of failure</li>
           </ul>
 
-          <h4>Succorance</h4>
+          <h4 id="succorance">Succorance</h4>
           <ul className="bullets">
             <li>The need to receive support, help, and love</li>
             <li>To have one's needs gratified by the sympathetic aid of another person</li>
             <li>To be nursed, supported, sustained, protected, loved, guided, indulged, forgiven, consoled, taken care of</li>
           </ul>
 
-          <h4>Understanding</h4>
+          <h4 id="understanding">Understanding</h4>
           <ul className="bullets">
             <li>The need to ask and answer questions</li>
             <li>To speculate, formulate, analyze, generalize, theorize, and philosophize</li>
@@ -543,7 +546,7 @@ function MainCharacters() {
             <li>To be curious</li>
           </ul>
 
-          <h3>7.13.1 	Character ‘Death'</h3>
+          <h3 id="7-13-1-character-death">7.13.1 	Character ‘Death'</h3>
           <p>In his study on suicide, Edwin Shneidman says:
             <FootnoteRef number={19} text={`EDWIN SHNEIDMAN,\nThe Suicidal Mind.`} />
             "For practical purposes, most suicides tend to fall into one of five clusters of psychological needs. They reflect different kinds of psychological pain.”</p>
@@ -588,13 +591,13 @@ function MainCharacters() {
           <p>If your world has built in status quo ‘pressures' acting on your character's actions, your character's plight is going to be more relatable and realistic. Any time a major event happens, those pressures need to work to counteract that change, even if those pressures are ultimately unsuccessful. The pressures might even be absent or totally ineffectual – but you need to have a really good reason why that is so. You can think of a proportional relationship between the change and the strength of the pressures, as well as between the change and the persuasiveness of the reason your pressures have failed. So, as a general rule, the bigger your change, the better your reason needs to be for the pressures failing.</p>
           <p>Here are some examples:</p>
 
-          <h4>Character has done something wrong, or hurt someone:</h4>
+          <h4 id="character-has-done-something-wrong-or-hurt-someone">Character has done something wrong, or hurt someone:</h4>
 
           <ul className="bullets">
             <li>The pressure should be on them to apologise or otherwise make amends;</li>
           </ul>
 
-          <h4>Protagonist has a secret: </h4>
+          <h4 id="protagonist-has-a-secret">Protagonist has a secret: </h4>
 
           <ul className="bullets">
             <li>
@@ -609,21 +612,21 @@ function MainCharacters() {
             </li>
           </ul>
 
-          <h4>Character has killed someone (a form of ‘protag has a secret'):</h4>
+          <h4 id="character-has-killed-someone-a-form-of-protag-has-a-secret">Character has killed someone (a form of ‘protag has a secret'):</h4>
 
           <ul className="bullets">
             <li>Pressure should be on the police to discover who it is;</li>
           </ul>
-          <h4>Character has a crush on someone (a form of ‘protag has a secret'):</h4>
+          <h4 id="character-has-a-crush-on-someone-a-form-of-protag-has-a-secret">Character has a crush on someone (a form of ‘protag has a secret'):</h4>
           <ul className="bullets">
             <li>Pressure should be on the subject of the crush to find this out;</li>
           </ul>
 
-          <h3>7.14.1 	How to Deviate from Status Quo</h3>
+          <h3 id="7-14-1-how-to-deviate-from-status-quo">7.14.1 	How to Deviate from Status Quo</h3>
 
-          <h4>Problem:</h4>
+          <h4 id="problem">Problem:</h4>
           <p>What my character would realistically do in a situation (the ‘status quo'), versus what the plot needs them to do, are two very different things...how can I reconcile this?</p>
-          <h4>Answer:</h4>
+          <h4 id="answer">Answer:</h4>
           <p>The status quo, or law of conservativism, is a baseline and at some point in your story (usually, at least, at the inciting incident) you need to deviate from it to make interesting and surprising things happen. So every writer is going to need to know how to shift from status quo at some point, and ideally, continue to do this throughout the plot.</p>
           <p>You have to create a motivation that incentivizes against or is greater than the impulse to conform to the status quo.</p>
 
@@ -641,7 +644,7 @@ function MainCharacters() {
           <h2 id="post-better-never-than-late">7.19: Better Never Than Late</h2>
           <p>As a rough rule, main characters should not be introduced past the first third of a novel. There are exceptions -- one is where you've acknowledged a character early on, even if you don't show them.</p>
 
-          <h4>Example:</h4>
+          <h4 id="example">Example:</h4>
           <p>In 'Sphere',
             <FootnoteRef number={22} text={`MICHAEL CRICHTON,\nSphere`} />
             the main character explores an alien spacecraft with his team members. All of these characters are main characters, because of their direct contact/engagement with the subject matter of the story, therefore they need to be introduced early on. However, Crichton instead introduces (i.e. gives them a couple of lines of dialogue about themselves) all but one of the team members -- the last one is seen by the main character and his name acknowledged. This creates a sense we look forward to being reintroduced to this character later, and this allows Crichton to delay the introduction.  </p>
@@ -655,13 +658,13 @@ function MainCharacters() {
           <p>Deep characters have unwritten elements. They are more than they seem. The shallow character is an open book.</p>
           <p>Examples of how you can create depth:</p>
 
-          <h4>Duality:</h4>
+          <h4 id="duality">Duality:</h4>
 
           <ul className="bullets">
             <li>A character acts one way in certain circumstances (or in the presence of certain people) and very different elsewhere (or amongst other people);</li>
             <li>A character is balancing two/multiple different contradictory aspects of their life;</li>
           </ul>
-          <h4>Secrets:</h4>
+          <h4 id="secrets">Secrets:</h4>
           <ul className="bullets">
             <li>A character is hiding things, even from the reader;</li>
           </ul>
@@ -683,7 +686,7 @@ function MainCharacters() {
           <p>High risk makes a more compelling story, but – based on economic principles – it also informs the reader that the protagonist's goal is valuable. We tend to assume if something is highly valuable, there is a proportionately high amount of risk involved in obtaining it (otherwise anyone could have it).</p>
           <p>Ideally, the protagonist should be making a risk-taking action multiple times throughout your story, with increasing amounts of risk each time. Generally, each time the protagonist makes a move for the goal, the antagonistic forces oppose him/her, which creates the risk. As the protagonist gets closer and closer, the antagonistic forces increase their opposition, heightening the risk. This involves multiple changes in behavior as protagonist and antagonist adjust their strategies each time the other stymie him/her. Your protagonist should not blithely bulldoze through each opposition, doing the exact same thing, with no change in behavior, regardless of the mounting risk. </p>
 
-          <h3>7.21.1 	Set off Course, not Setback</h3>
+          <h3 id="7-21-1-set-off-course-not-setback">7.21.1 	Set off Course, not Setback</h3>
           <p>Related to above, when your protagonist makes a move in pursuit of the goal, and the antagonistic force opposes them (creating risk for the protagonist), and necessitating your protagonist to alter their strategy, you should envision this process like a train switching tracks, not moving backwards. </p>
           <p>It's frustrating, contrived and lazy when a protagonist gains something, only to lose it, and finally gain it again. It invalidates the reader's sense of satisfaction of the protagonist overcoming the obstacle the first time. It also cheapens the acquisition in general; even once the protagonist reclaims the thing, what's preventing it from being taken again, and again?</p>
           <p>The protagonist should not perform the same action twice. Each time your protagonist overcomes an obstacle it should feel unique. </p>
@@ -780,7 +783,7 @@ function MainCharacters() {
           <p>Sometimes your character won't admit or accept what they feel. How do you say that your character is in love, or terrified, or irritated, if they don't recognise it or refuse to acknowledge it?</p>
           <p>One way is to displace the feeling onto someone or something else (preferably a concrete thing, e.g. an outward behaviour). Suggestively, the character is quick to interpret another's behaviour as due to the relevant feeling, because it's the one that's on his/her mind. This is a psychological phenomenon called ‘transference.'</p>
           
-          <h4>Example:</h4>
+          <h4 id="example-2">Example:</h4>
           <div className="quote-box">
           <p><i>The air was thin and still in the darkness. Some cats at a garbage can scurried in fright as he crossed toward the house.</i> 
             <FootnoteRef number={37} text={`"WILLIAM PETER BLATTY,\nThe Exorcist."`} />
@@ -802,7 +805,7 @@ function MainCharacters() {
           </p>
 
           <p>What makes a protagonist:</p>
-          <h5>Want: </h5> 
+          <h5 id="want">Want: </h5> 
           <p>A character is passive if they don't want anything. 
             If they don't want anything, they have no reason to act. 
             The protagonist must want something tangible. 'Love,' 'success,' 'power,' 'money' and
@@ -811,12 +814,12 @@ function MainCharacters() {
              I had it.' It's absence must weigh on the protagonist in some palpable way, and 
              emphasised by events in the story.</p>
 
-          <h5>Tangible Want:</h5> 
+          <h5 id="tangible-want">Tangible Want:</h5> 
           <p>The want must be defined enough (by object, event, person, date, time, quantity, etc) 
             so that it's clear to the reader when the protagonist has achieved it. 
             A clearly defined want such as 'save my best friend,' is effective, whereas 
             'save the world,' is too general.</p>
-          <h5>Effect:</h5> 
+          <h5 id="effect">Effect:</h5> 
           <p>'Want' comes from Old English 'vant' meaning 'absence' or 'lacking.' 
           The absence of the thing must weigh on the protagonist in some palpable way, e.g. 
           cause them suffering, disadvantage, hardship, etc. When the protagonist obtains their prize,
@@ -826,8 +829,10 @@ function MainCharacters() {
           <hr /> {/* ---------------------------------------------------------*/}
           <h1 id="post-mainChar-comments" className="text-base text-llBlue bg-bootstrapDark p-4">Leave a Comment</h1>
 
-          <CommentForm />
-          <CommentList />
+          <div data-pagefind-ignore className="contents">
+            <CommentForm />
+            <CommentList />
+          </div>
 
           {/* Back to Top Link */}
           <div className="mt-6 text-right">

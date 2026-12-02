@@ -1,9 +1,12 @@
-// src/app/subtext.js
+// src/app/(site)/subtext/page.js
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
 import FootnoteRef from '../../../components/FootnoteRef';
 import subtextBanner from '../../assets/subtextbanner.jpg';
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/subtext");
 
 function Subtext() {
   return (
@@ -64,7 +67,7 @@ function Subtext() {
             <FootnoteRef number={3} text={`STEPHEN KING,\nThe Dead Zone.`} />
             the secondary protagonist evaluates the relationship material of her date by thinking, ‘[He] never made [her] cry.' The subtext being that a previous boyfriend has.</p>
 
-          <h3>10.1.1 Types of Subtext</h3>
+          <h3 id="10-1-1-types-of-subtext">10.1.1 Types of Subtext</h3>
           <p>There are two kinds of subtext, let's call them:</p>
 
           <ol>
@@ -72,18 +75,18 @@ function Subtext() {
             <li>Contradictory.</li>
           </ol>
 
-          <h5>I. Concurrent</h5>
+          <h5 id="i-concurrent">I. Concurrent</h5>
           <p>This is where the subtextual meaning – although different to – is not in contradiction with the textual meaning. That is, both meanings can be taken together, without affecting each other.</p>
           <p>For example, the way a character describes their house may be subtext for the way the character subconsciously feels about themselves. Description of the interior may also suggest things about the character's mentality (messy, organized, artistic, etc). That the description/dialogue describes both the house and the character is not in contradiction – maybe the character intended the likeness. </p>
           <p>The title of the short story, ‘A Clean, Well-Lighted Place'
             <FootnoteRef number={4} text={`ERNEST HEMINGWAY,\nWinner Take Nothing.`} />
             is subtext for a person's place in the world, in that it's opposite (a dirty, disorganized, dark place) refers to the larger universe. </p>
 
-          <h5>II. Contradictory</h5>
+          <h5 id="ii-contradictory">II. Contradictory</h5>
           <p>This is where the textual and subtextual meanings are contradictory and cannot be taken together; if one is true, the other must be false.</p>
           <p>For example, if a character makes a joke at a funeral, the subtext may be that they didn't actually care much for the deceased. This action is inconsistent with the character's action in attending the funeral. Therefore, either the intention to attend is genuine, or the joke-telling was – they can't both be.</p>
 
-          <h3>10.1.2 	Why Use It?</h3>
+          <h3 id="10-1-2-why-use-it">10.1.2 	Why Use It?</h3>
           <p>Subtext mirrors the duality of the real world. Nothing is what it seems. People don't always mean what they say and they hide their true intentions and feelings. To paint an authentic view of the world, you must show your insight into its duplicity.</p>
           <p>The author's job is to portray the extreme heights and drops of human experience. However, it's those extremes that people are least likely to expose to one another in the open. In a practical sense, people don't normally go up to each other and say, ‘I hate you,' or ‘I love you.' Subtext is a compromise for this inherent contradiction – having your characters say what they mean without having to confess it.  </p>
           <p>Also, readers don't want to be told the story; they want to find it out for themselves. If your story has no subtext, the reader will feel like they have no brain. </p>
@@ -102,22 +105,22 @@ function Subtext() {
           <p>Subtext is absolutely necessary for a work pitched at anyone over the age of eight, however, symbolism is optional. Why not be simple about it: if you don't need it, why have it? Where the work is complicated or subtle or has a lot of different thematic concerns, symbolism might be useful to flag and distinguish each concern. </p>
           <p>If you do use it, make sure it's not obvious, but in the background to build mood. For instance:</p>
 
-          <h5>Good Symbolism</h5>
+          <h5 id="good-symbolism">Good Symbolism</h5>
           <p>A character is walking through a fairground. In the background, some circus attractions are described, including a tiger in a cage. The tiger in the cage symbolizes a mounting danger, or risk.</p>
 
-          <h5>Bad Symbolism</h5>
+          <h5 id="bad-symbolism">Bad Symbolism</h5>
           <p>A character is walking through a park. In the background, a circus is setting up, including a tiger in a cage, symbolizing impending danger or risk. This is clumsy because the circus and tiger in cage draws attention to itself, and risks making itself known purely as symbolism. Don't enable your reader become more of an expert on your story than you are.</p>
 
           <p>Symbolism is very easy to get wrong. There's a risk that you could rely on symbolism as a substitute for thematic development through actual writing, for instance, using the colour red to denote love rather than having characters just act and interact in ways which suggest love, and assuming the reader will pick up on it. </p>
 
-          <h3>10.2.1 	Types of Symbolism</h3>
+          <h3 id="10-2-1-types-of-symbolism">10.2.1 	Types of Symbolism</h3>
           <p>There are generally two types of symbolism:</p>
 
-          <h5>I. External Imagery:</h5>
+          <h5 id="i-external-imagery">I. External Imagery:</h5>
 
           <p>This relies on an existing connection between image (logos) and meaning (semantic), e.g. spiders = fear; applies = temptation. The risk with this is if the reader doesn't make the connection (e.g. they don't fear spiders, or dislike apples) the effect fails. </p>
 
-          <h5>II. External Imagery:</h5>
+          <h5 id="ii-external-imagery">II. External Imagery:</h5>
 
           <p>This creates a new connection between image and meaning, for instance, birds = anxiety; oranges = death. This is harder, relying more on organic writing ability, but can be memorably evocative if done right.</p>
 
@@ -126,8 +129,10 @@ function Subtext() {
           <hr /> {/* ---------------------------------------------------------*/}
           <h1 id="post-subtext-comments" className="text-base text-llBlue bg-bootstrapDark p-4">Leave a Comment</h1>
 
-          <CommentForm />
-          <CommentList />
+          <div data-pagefind-ignore className="contents">
+            <CommentForm />
+            <CommentList />
+          </div>
 
           {/* Back to Top Link */}
           <div className="mt-6 text-right">

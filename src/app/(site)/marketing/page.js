@@ -1,9 +1,12 @@
-// src/app/secondaryCharacters.js
+// src/app/(site)/marketing.js
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
 import FootnoteRef from '../../../components/FootnoteRef';
 import marketingBanner from '../../assets/marketingbanner.png';
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/marketing");
 
 function Marketing() {
   return (
@@ -55,7 +58,7 @@ function Marketing() {
 
           <p>It is a demonstration of your ability to write plot – which is a demonstration of your structuring ability. Some writers can make interesting characters, snappy, witty dialogue, heart-pounding suspense, etc, but they can't structure worth a turd. The synopsis is going to demolish that writer, which means their manuscript doesn't get a look.</p>
 
-          <h3>25.2.1 What Is Structure?</h3>
+          <h3 id="25-2-1-what-is-structure">25.2.1 What Is Structure?</h3>
           <p>There is no separate section of ‘Structure' above, so it's worth defining here. It should have its own section because, in my opinion, it's the most important aspect of storytelling. </p>
           <p>The importance of structure is reflected in this comment on Dante's Inferno by translator John Ciardi: it's <i>"power is structural: everything relates to everything else."</i>
             <FootnoteRef number={1} text={`DANTE ALIGHIERI,\nDante's Inferno. Translated by JOHN CIARDI.`} />
@@ -76,13 +79,13 @@ function Marketing() {
           <p>If you're familiar with my E Chain method you will already start to have an intuitive sense of good structure. Note, I originally invented the E Chain as a method for writing synopses; at the ‘back end' of story-writing. I later realised it could be – and should be – pulled in for use at the ‘front end' to create the plot itself, rather than recap it in summary later.  </p>
           <p>If you have written your story (without using E Chain) and plan to use E Chain to write a synopsis, be aware your E Chain synopsis will make a structureless story collapse like a house of cards, worse, avert you to the plot you should have written instead.</p>
 
-          <h5>Structure Is Fractal</h5>
+          <h5 id="structure-is-fractal">Structure Is Fractal</h5>
           <p>Structure is in arrangement. You have all the ideas, now how do you put them together? Alternatively, you have a single idea, now which ideas go together with that idea, and which don't? Also, structure is like fractals: infinite and goes both ways. You can start really small and each time you zoom out there's a new structural issue.</p>
 
-          <h6>I. Big Structure:</h6>
+          <h6 id="i-big-structure">I. Big Structure:</h6>
           <p>This is the general plot structure, i.e. 3 or 5 Acts or otherwise.</p>
 
-          <h6>II. Small Structure:</h6>
+          <h6 id="ii-small-structure">II. Small Structure:</h6>
           <p>This is on the level of paragraphs and sentences. Every single sentence has an ideal structure. Pedantic, maybe, but you'll agree it's necessary if you've ever had to reread a sentence for clarity.</p>
           <p>These are part of a structural spectrum:</p>
 
@@ -128,17 +131,17 @@ function Marketing() {
             </p>
           </div>
 
-          <h3>21.4.1 Basic Rules</h3>
-          <h4 className="text-xs">(1) Obey Your Publisher's Style Guide</h4>
+          <h3 id="21-4-1-basic-rules">21.4.1 Basic Rules</h3>
+          <h4 id="1-obey-your-publisher-s-style-guide" className="text-xs">(1) Obey Your Publisher's Style Guide</h4>
           <p>Read their submission requirements regarding font, margins, file format, and do what they say. It goes without saying.</p>
 
-          <h4 className="text-xs">(2) Fight the temptation to ‘sex' up (i.e. dress up) your manuscript </h4>
+          <h4 id="2-fight-the-temptation-to-sex-up-i-e-dress-up-your-manuscript" className="text-xs">(2) Fight the temptation to ‘sex' up (i.e. dress up) your manuscript </h4>
           <p>I mean, crazy fonts, colours, designs, proposed book cover art, tying it up with a red bow, etc. To you, it may look like you love your story so much you want to put the extra effort in to make it look ‘pretty'. But to a publisher it says you're desperate for some pretty veneer to apologise for typos, a boring plot, dull characters, weak writing, etc. Also, it will seriously backfire when the publisher comes across a typo or other error, because it'll look like you've misapplied your time and effort to selecting a stylish font, when you could've been subjecting your work to another proofread. </p>
 
-          <h4 className="text-xs">(3) Write your synopsis in present tense</h4>
+          <h4 id="3-write-your-synopsis-in-present-tense" className="text-xs">(3) Write your synopsis in present tense</h4>
           <p>For example, '... Bill goes to investigate the noise and finds his girlfriend's maimed, lifeless body...' Present tense will make your story sound like it's happening and it's now, and you need all the help you can get in making your story sound punchy and action-packed. Past tense sounds like you're telling an informal anecdote (and waters down action by suggesting everyone lived to tell the tale in the future). Future tense sounds too gimmicky, e.g. '...Bill goes to investigate the noise, not realising that he is about to have his world destroyed...' Rather than say 'Bill is about to XYZ', why not just say what he actually sees?</p>
 
-          <h4 className="text-xs">(4) Avoid Redundancy</h4>
+          <h4 id="4-avoid-redundancy" className="text-xs">(4) Avoid Redundancy</h4>
           <p>Considering how short your synopsis should be, that last thing you want to do is waste precious words repeating yourself. Here's an example: </p>
           <div className="custom-box">
             <p><i>When Sally's mother dies unexpectedly, Sally is left reeling and barely able to cope. At the funeral, Sally drops to the ground and screams until her relatives take her out. </i></p>
@@ -147,7 +150,7 @@ function Marketing() {
           <div className="custom-box">
             <p><i>Sally's mother dies unexpectedly. At the funeral, Sally drops to the ground and screams until her relatives take her out. </i></p>
           </div>
-          <h3>21.4.2 The 3-Step Method</h3>
+          <h3 id="21-4-2-the-3-step-method">21.4.2 The 3-Step Method</h3>
           <p>When writing a synopsis you might be tempted to set out your plot in detail and then cut it down to the size requirement (e.g. 2 pages). The difficulty there is you might struggle to grasp which plot points in your story are integral, compared to details which you can leave out. </p>
           <p>Another way of doing it, however, is to go the opposite route – start tiny and expand:</p>
           <p>Step 1: three sentences:</p>
@@ -175,34 +178,34 @@ function Marketing() {
 
           <p>Explanation of the steps:</p>
 
-          <h5>(1) The Set-Up</h5>
+          <h5 id="1-the-set-up">(1) The Set-Up</h5>
 
           <p>This does two things:</p>
 
-          <h6>I. Establishes Baseline Normal</h6>
+          <h6 id="i-establishes-baseline-normal">I. Establishes Baseline Normal</h6>
           <p>It gives an incredibly succinct point of focus on the most important ‘items' in your story; your main character and your main plot feature: ‘who' are we looking at, and ‘what' are we looking at?</p>
-          <h6>II. Sets Up the 'Switch'</h6>
+          <h6 id="ii-sets-up-the-switch">II. Sets Up the 'Switch'</h6>
           <p>It creates a position in order for the ‘switch' to occur. This means the set-up is not just ‘status quo,' but one step removed. You must be able to get from set-up to switch – there is no set up in normality, rather, the set up rises up out of normality. The set up it's not the very start of the novel,  i.e. it's not, ‘L lives at Ludlow with his wife and 2 kids', rather it's the first plot-related event, the event which kicks off the central plot;</p>
 
           <p>Another example, a set-up is not ‘Once upon a time a girl moved to a new house,' it's ‘Once upon a time, a girl moved to a new house where a closet led to another world.' You can't get from ‘New House' to ‘Narnia' in one step, but you can get from ‘New Closet' to ‘Narnia.' Just note this, as it's very easy to mistake the ‘set-up' for the ‘switch.'</p>
           <p>Notice how in my 3-step Pet Sematary example, the magic burial ground is in step 1. This sounds counterintuitive because a magic burial ground isn't ‘normal', but in the ‘Pet Sematary' world, it is normal; it exists; it's real, the characters better believe it. The burial ground doesn't belong in step 2 because it hasn't yet ‘changed' anything; it's always existed.</p>
 
-          <h5> (2) The Switch </h5>
+          <h5 id="2-the-switch"> (2) The Switch </h5>
           <p>You outline the most important thing that first changes from baseline ‘normal'. This is that switch that shifts the rails and re-routes the train. From the story's outset, the plot train was forecast as heading from A to B, after the switch, it's heading to C. Maybe there are a lot of switches, but you need to offer the first one, or sum them up generally.</p>
           <p>In Pet Sematary, the switch isn't the cat's death or resurrection, or even the kid's death, even though they change the characters, it doesn't change the trajectory of the plot. From the set-up (moving house) the kid was fated to die. The switch is the resurrection of the kid, because that's what re-routes the plot's ‘train' – protagonist didn't have to resurrect him, but now he has, it changes everything.  </p>
 
-          <h5>(3) The Settlement</h5>
+          <h5 id="3-the-settlement">(3) The Settlement</h5>
           <p>This is where you establish a new normal for your characters. You never take them back around to where they began in the ‘set-up', because they should have changed (otherwise your step 2 is pointless) – unless in the exceptional case your novel is a Sisyphean tale about the ironic futility of your character's actions; but even this involves a change from your protagonist's belief that their action will take them from position A to B, to the new, disillusioned belief that their action will take them from A to A. </p>
           <p>Maybe you give the characters back what they had previously, but they've still changed because they now appreciate what they have even more. The new normal might be good, bad or comparable but it should be somehow different, or at least (particularly in the Sisyphean example), it looks the same but the reader views it differently.</p>
 
           <p>It looks easy to write up your 3 steps when you already know the plot, but it's much harder when you have, say, 10 different plot elements. That's why I'm trying to break this down as much as possible.</p>
           <p>Here's a closer look at the 3-step example:</p>
 
-          <h4>I. The Set-Up</h4>
+          <h4 id="i-the-set-up">I. The Set-Up</h4>
           <p>L moves near an ancient burial ground which has the power to resurrect the dead (Set-up).</p>
-          <h4>II. The Switch</h4>
+          <h4 id="ii-the-switch">II. The Switch</h4>
           <p>When L's son dies (switch), he buries him in the burial ground, resurrecting him (Settlement).</p>
-          <h4>III. The Settlement</h4>
+          <h4 id="iii-the-settlement">III. The Settlement</h4>
           <p>After L's possessed son kills L's wife (switch), L goes insane and resurrects her body at the burial ground (Settlement).</p>
 
           <p>The Set-up creates a 'promise' that someone will die die and be buried at the spot and be resurrected. This narrows and focuses your options for the remaining two steps;</p>
@@ -211,11 +214,11 @@ function Marketing() {
 
           <p>You can see above that each step partway determines the succeeding step, that is, a good 3 step structure will follow a logical and natural course. You don't need to throw a bizarre, left-field spanner in at every turn, or even at any turn. Let the story write itself as much as possible.</p>
 
-          <h5>Next: Expanding:</h5>
+          <h5 id="next-expanding">Next: Expanding:</h5>
           <p>Now you want to expand your summary to 5-6 sentences. Then you can expand to 8, 9 or 10 sentences, and you can keep expanding and refining until you hit your word requirement. </p>
           <p>See below for my method of expanding:</p>
 
-          <h5>The Event/Effect Method: Building an 'E Chain'</h5>
+          <h5 id="the-event-effect-method-building-an-e-chain">The Event/Effect Method: Building an 'E Chain'</h5>
           <p>You can use this method in addition to the 3 step method (above), alternatively, you can exclusively rely on this method to build a synopsis. </p>
           <p>Start thinking in terms of the language of ‘events' and ‘effects'. An event is something that happens; an effect is the character's response to the event, which tends to drive them towards the next event, which creates the next effect, and so on. If you do this properly you give your plot trajectory a natural, plausible momentum, and if you're lucky, your plot writes itself.</p>
           <p>Events don't have to be strictly sequential; e.g. you can introduce events without prior causes, but there has to be a subsisting thread throughout the entire plot. </p>
@@ -294,15 +297,15 @@ function Marketing() {
             <FootnoteRef number={7} text={`BLAKE SNYDER,\nSave The Cat! Strikes Back: More Trouble For Screenwriters To Get Into...And Out Of.`} />
           </p>
 
-          <h3>24.3.1 	Irony</h3>
+          <h3 id="24-3-1-irony">24.3.1 	Irony</h3>
           <p>A good logline uses irony to grab the reader's interest – irony, not merely coincidence. I defined irony above; remember the difference between irony (opposite) and coincidence (similarity).</p>
           <p>Using a logline for Harry Potter and the Philosopher's Stone as an example:</p>
 
-          <h4>(1) Coincidental Logline:</h4>
+          <h4 id="1-coincidental-logline">(1) Coincidental Logline:</h4>
           <div className="quote-box">
             <p>A young boy who lives with his magical relatives, discovers he is also a wizard.</p>
           </div>
-          <h4>(2) Ironic Logline:</h4>
+          <h4 id="2-ironic-logline">(2) Ironic Logline:</h4>
           <div className="quote-box">
             <p>A young boy who lives with his non-magical relatives, discovers he is also a wizard.</p>
           </div>
@@ -316,35 +319,35 @@ function Marketing() {
           <p className="indent-8 mb-2">A businessman falls in love with a hooker he hires to be his date for the weekend.
             <FootnoteRef number={9} text={<><em>Pretty Woman</em>, Touchstone Pictures, (1990).</>} /> </p>
 </div>
-          <h3>24.3.2 	Entire Story</h3>
+          <h3 id="24-3-2-entire-story">24.3.2 	Entire Story</h3>
           <p>A good logline will comprise a compelling mental picture. It will ignite the promise of your whole story, i.e. you know where it's going to go. You may not know down to precise detail, but you'll get the gist of the overall structure; the protagonist, their goal, their obstacle, and the possible outcome/s.</p>
 
-          <h3>24.3.2 	Killer Title</h3>
+          <h3 id="24-3-2-killer-title">24.3.2 	Killer Title</h3>
           <p>I dealt with this already, but a good logline is completed with a good title. If pressed for time, the two bits of information a person will want about your story is the logline, and the title. A publisher might not care so much about the title, but the general public do.</p>
           <p>A good title says what it is; like the logline, what you read is what you get. </p>
 
-          <h3>24.3.3 	Logline Template</h3>
+          <h3 id="24-3-3-logline-template">24.3.3 	Logline Template</h3>
           <p>Blake Snyder  has a ready template to construct a logline around a straightforward ‘A Story':</p>
 
           <div className="quote-box">
             <p className="indent-8 mb-2"><span className="bg-hYellow">[On the verge]</span> of a <span className="bg-hYellow">[Stasis = Death moment]</span>, a flawed protagonist <span className="bg-hYellow">[Breaks into Two]</span>; but when the <span className="bg-hYellow">[Midpoint]</span> happens, he/she must learn the <span className="bg-hYellow">[Theme Stated]</span>, before <span className="bg-hYellow">[All Is Lost]</span>.</p>
           </div>
-          <h4>"On the verge of"</h4>
+          <h4 id="on-the-verge-of">"On the verge of"</h4>
           <p> Where the protagonist is when we start the story, before the plot veers them in a different direction</p>
 
-          <h4>"Stasis = Death"  </h4>
+          <h4 id="stasis-death">"Stasis = Death"  </h4>
           <p>The moment the hero realises their life is deficient, an emotional starting point implying needed change. This also explains why the protagonist needs to be 'flawed'</p>
 
-          <h4>"Breaks into Two"   </h4>
+          <h4 id="breaks-into-two">"Breaks into Two"   </h4>
           <p>What sets this story into motion.</p>
 
-          <h4>"Midpoint"   </h4>
+          <h4 id="midpoint">"Midpoint"   </h4>
           <p>The 'no-turning-back' point of the story.</p>
 
-          <h4>"All is Lost"   </h4>
+          <h4 id="all-is-lost">"All is Lost"   </h4>
           <p>The moment the protagonist is worse off than when the story started</p>
 
-          <h4>"Theme Stated" </h4>
+          <h4 id="theme-stated">"Theme Stated" </h4>
           <p>what the story is about</p>
 
           <p>He provides some example loglines for famous films:</p>
@@ -362,11 +365,11 @@ function Marketing() {
           <div className="quote-box">
             <p className="indent-8 mb-2"><span className="bg-hYellow"> [On the verge]</span> of a <span className="bg-hYellow"> [Stasis = Death]</span> moment, a <span className="bg-hGreen"> [flawed protagonist]</span> has a <span className="bg-hYellow"> [Catalyst]</span> and <span className="bg-hYellow">[Breaks into Two]</span> with the <span className="bg-hGreen">[B Story]</span>; but when the <span className="bg-hYellow">[Midpoint]</span> happens, he/she must learn the <span className="bg-hYellow">[Theme Stated]</span>, before <span className="bg-hYellow">[All Is Lost]</span>, to defeat (or stop) the <span className="bg-hGreen">[flawed antagonist]</span> (from getting away with his/her plan).</p>
           </div>
-          <h4>"The B Story"</h4>
+          <h4 id="the-b-story">"The B Story"</h4>
           <p>The love interest, mentor, or group that helps the hero learn the lesson.</p>
-          <h4>"Catalyst"</h4>
+          <h4 id="catalyst">"Catalyst"</h4>
           <p>The event that sets the story into motion.</p>
-          <h4>"The Flawed Antagonist"</h4>
+          <h4 id="the-flawed-antagonist">"The Flawed Antagonist"</h4>
           <p>The hero's nemesis or obstacle, and subject to his own flaw.</p>
 
           <div className="quote-box">
@@ -445,12 +448,12 @@ function Marketing() {
             <FootnoteRef number={14} text={`JEFFREY EUGENIDES,\nThe Virgin Suicides.`} />
           </p>
 
-          <h4>Logline #1</h4>
+          <h4 id="logline-1">Logline #1</h4>
           <div className="custom-box">
             <p>Some girls inexplicably commit suicide.</p>
           </div>
 
-          <h4>Logline #2</h4>
+          <h4 id="logline-2">Logline #2</h4>
           <div className="custom-box">
             <ol>
               <li>A girl inexplicably commits suicide; </li>
@@ -540,8 +543,10 @@ function Marketing() {
           <hr id="post-marketing-comments" className="my-6 border-t border-gray-400" />
           <h1 className="text-base text-llBlue bg-bootstrapDark p-4">Leave a Comment</h1>
 
-          <CommentForm />
-          <CommentList />
+          <div data-pagefind-ignore className="contents">
+            <CommentForm />
+            <CommentList />
+          </div>
 
           {/* Back to Top Link */}
           <div className="mt-6 text-right">

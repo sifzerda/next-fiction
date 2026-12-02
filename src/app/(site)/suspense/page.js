@@ -1,9 +1,12 @@
-// src/app/suspense.js
+// src/app/(site)/suspense/page.js
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
 import FootnoteRef from '../../../components/FootnoteRef';
 import suspenseBanner from '../../assets/suspensebanner.png'; // Adjust the path as necessary
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/suspense");
 
 function Suspense() {
   return (
@@ -70,7 +73,7 @@ function Suspense() {
 
           <h2 id="post-tension">13.3 Tension</h2>
 
-          <h3>13.3.1 What Is Tension?</h3>
+          <h3 id="13-3-1-what-is-tension">13.3.1 What Is Tension?</h3>
           <p>Sol Stein defines this as a separate concept from suspense. I tend to think of it as an offshoot of suspense, or suspense in miniature. Generally, suspense refers to the protraction of the main plotline. Tension refers to the little obstacles which are auxiliary to the main plotline, but still delay the main plotline's resolution.</p>
           <p>Here's what suspense is not:
             <FootnoteRef number={3} text={`STEPHEN KING,\nThe Dead Zone.`} />
@@ -81,7 +84,7 @@ function Suspense() {
           </div>
           <p>As with most writing effects, you cannot generate tension merely by telling your reader it's there. You have to create it.</p>
 
-          <h3>13.3.2 How to Create Tension</h3>
+          <h3 id="13-3-2-how-to-create-tension">13.3.2 How to Create Tension</h3>
           <p>A basic way of increasing tension is to take your protagonist's plan and shoot little holes in it. They have to fire a gun; they miss. They have to make a delivery, or pick someone up; they're late. This not only adds tension, it makes your story sound more realistic because life events rarely turn out exactly as planned.</p>
           <p>You can increase tension merely by rearranging sentences and how information is delivered – this affects pacing, i.e. protracting or delaying how quickly narrative points are resolved. </p>
           <p>Generally, to increase tension, make the pacing frustrate the protagonist's intention. If your protagonist needs time, speed the pacing up. If your protagonist needs to be fast, slow the pacing down.</p>
@@ -96,7 +99,7 @@ function Suspense() {
 
           <h2 id="post-pacing">13.4 Pacing</h2>
 
-          <h3>13.4.1 	What Is Pacing</h3>
+          <h3 id="13-4-1-what-is-pacing">13.4.1 	What Is Pacing</h3>
 
           <p>Pacing describes several things:</p>
 
@@ -115,7 +118,7 @@ function Suspense() {
             </ol>
           </ol>
 
-          <h3>13.4.2 	Why is it important?</h3>
+          <h3 id="13-4-2-why-is-it-important">13.4.2 	Why is it important?</h3>
 
           <p>Roy Clark
             <FootnoteRef number={5} text={`ROY PETER CLARK,\nWriting Tools: 50 Essential Strategies for Every Writer.`} />
@@ -133,13 +136,13 @@ function Suspense() {
           <p>Pacing also influences how fast the reader determines events are happening. Events may be physical, or mental (e.g. the speed the protagonist makes mental connections or the speed they take in mental stimuli). Because many physical events occur to your protagonist as mental stimuli, there is overlap.</p>
           <p>By example, two Stephen King stories: </p>
 
-          <h5>I. Fast Pacing:</h5>
+          <h5 id="i-fast-pacing">I. Fast Pacing:</h5>
           <p>In Children of the Corn, the events happen within a day or so. This largely because the circumstance of the plot; a bunch of townspeople have been murdered and the protagonists are captives of the remaining children. The plot events must play out very quickly after this point to manage the likelihood of the protagonists running away or calling authorities – on that logic, there is no sense drawing the events out longer.</p>
-          <h5>II. Slow Pacing</h5>
+          <h5 id="ii-slow-pacing">II. Slow Pacing</h5>
           <p> In The Dead Zone, the events happen across many years. While the protagonist is in a coma, events aren't skipped over until he wakes up, but continue to be described to convey the long passage of time and sense of change while he is comatose.</p>
           <p>After he has awoken, the rest of the story plays out across a few years between the protagonist making a psychic prediction, and it coming true. This is to convey how far into the future he can see, and the sense of uncertainty or dread in the meantime.</p>
 
-          <h3>13.4.3	No-Clock Pacing</h3>
+          <h3 id="13-4-3-no-clock-pacing">13.4.3	No-Clock Pacing</h3>
           <p>It's tempting to reduce pacing to literal references of the passage of time, e.g.</p>
           <div className="custom-box">
             <p><i>We left two hours later.</i></p>
@@ -165,8 +168,10 @@ function Suspense() {
           <hr /> {/* ---------------------------------------------------------*/}
           <h1 id="post-suspense-comments" className="text-base text-llBlue bg-bootstrapDark p-4">Leave a Comment</h1>
 
-          <CommentForm />
-          <CommentList />
+          <div data-pagefind-ignore className="contents">
+            <CommentForm />
+            <CommentList />
+          </div>
 
           {/* Back to Top Link */}
           <div className="mt-6 text-right">

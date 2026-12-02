@@ -1,9 +1,11 @@
-// src/app/secondaryCharacters.js
+// src/app/(site)/secondaryCharacters/page.js
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
-//import FootnoteRef from '../../../components/FootnoteRef';
 import secoBanner from '../../assets/secobanner.png';
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/secondaryCharacters");
 
 function SecondaryCharacters() {
   return (
@@ -62,15 +64,17 @@ function SecondaryCharacters() {
           <hr /> {/* ---------------------------------------------------------*/}
 
           <h2 id="post-idiosyncratic-characters">8.5: Idiosyncratic Characters</h2>
-          <h4 className="text-xs">(1) TYPE </h4>
+          <h4 id="1-type" className="text-xs">(1) TYPE </h4>
           <p>.... </p>
           <p>.... </p>
 
           <hr /> {/* ---------------------------------------------------------*/}
           <h1 id="post-secoChar-comments" className="text-base text-llBlue bg-bootstrapDark p-4">Leave a Comment</h1>
 
-          <CommentForm />
-          <CommentList />
+          <div data-pagefind-ignore className="contents">
+            <CommentForm />
+            <CommentList />
+          </div>
 
           {/* Back to Top Link */}
           <div className="mt-6 text-right">

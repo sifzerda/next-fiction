@@ -1,4 +1,4 @@
-// src/app/description.js
+// src/app/(site)/description.js
 import Link from 'next/link';
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
@@ -6,6 +6,9 @@ import FootnoteRef from '../../../components/FootnoteRef';
 import Tooltip from '../../../components/Tooltip';
 import descBanner from '../../assets/descbanner.jpg'; // Adjust the path as necessary
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/description");
 
 function Description() {
   return (
@@ -54,11 +57,11 @@ function Description() {
             <FootnoteRef number={1} text={`JACK HART,\nStorycraft: Complete Guide to Writing Narrative Nonfiction.`} />
           </p>
 
-          <h4>I. Telling:</h4>
+          <h4 id="i-telling">I. Telling:</h4>
           <div className="quote-box">
             <p><i>But Michelle's elation evaporated when she saw him in the intensive care unit. She came out moments later, distraught. Frank was suffering a seizure.</i></p>
           </div>
-          <h4>II. Showing:</h4>
+          <h4 id="ii-showing">II. Showing:</h4>
           <div className="quote-box">
             <p><i>Michelle's elation evaporated in the intensive care unit when Frank suffered a seizure. She left moments later, tears streaming down her face.</i></p>
           </div>
@@ -66,25 +69,25 @@ function Description() {
           <p>To make sure that you're showing as well as telling, Sol Stein advises to “[ensure] there is something visual [described] on each page.”
             <FootnoteRef number={2} text={`SOL STEIN,\nHow To Grow A Novel.`} /></p>
 
-          <h3>11.1.1 	Pace Exposition</h3>
+          <h3 id="11-1-1-pace-exposition">11.1.1 	Pace Exposition</h3>
           <p>Like the rest of the story, exposition must have a sense of meaningful progression. You can't drop big facts at random.</p>
           <p>Generally, throughout the story, the least important facts should come first, followed by more important, and the most important revealed last. The most important facts are those which are secrets and hidden and painful truths characters' don't want known.</p>
 
-          <h3>11.1.2 	The ‘California Scene'</h3>
+          <h3 id="11-1-2-the-california-scene">11.1.2 	The ‘California Scene'</h3>
           <p>Do not write a ‘California Scene.' This is a scene where two characters who only just met start revealing deep painful truths about each other.
             It may also be that the characters know each other very well, but one character announces truths too readily and in a public setting.
           </p>
           <p>So named, apparently because ‘only in California' do people unguardedly reveal such things at parties and so on. Apparently there is such a fear that West Coasters are disconnected from reality they must arm themselves with heartfelt anecdotes to prove they are ‘in touch' with themselves.</p>
           <p>In all other parts of the world, characters only reveal these things with much painful coercion because they are placed in a difficult situation and revealing the truth is the lesser of two evils.</p>
 
-          <h3>11.1.3 	Support Statements with Facts</h3>
+          <h3 id="11-1-3-support-statements-with-facts">11.1.3 	Support Statements with Facts</h3>
           <p>A formulation of the ‘show don't tell rule.' If you want to make a statement about something, provide ‘evidence' to support it.  A really good writer will even remove the statement itself, leaving just the evidence for the reader to make up their own mind.</p>
           <p>Another example: you want to suggest something to the reader, or the reader to respond in a particular way. For instance, your character is told the same unbelievable thing twice. The first time, they don't believe it. The second time, they aren't sure and decide to investigate it. A lazy writer will just say ‘This was the second time he/she'd heard this now, so he decided to go investigate…' etc. It's better to use evidence to insinuate the change of mind: the information teller is a trustworthy, reasonable person. So now you have a prior scene to set up showing this second person is trustworthy and reasonable. Even better if you can make that scene itself interesting and unusual (you don't want the reader to see right through the scene and think ‘oh, this is setting up XYZ'). You want them to mistake it for a natural part of the plot, an interesting feature in its own right.</p>
           <p>Always ask yourself: how does the reader know [statement]? Don't expect the reader to just believe everything you say – they wouldn't do this in person. </p>
           <p>Put yourself in the reader's position. What would make you believe the statement, if someone told you? With character traits, you tend to need an example of that trait in action (if someone is ‘funny', you need to hear a joke. If a place is dangerous, you need to see the danger or hear a statistic, etc).</p>
           <p>You will find if you ask yourself regularly with all statements in your story, you will naturally build up lots of ‘prior scenes' to set things up, and your story scenes will write themselves.</p>
 
-          <h3>11.1.4 	Don't Describe Sunsets</h3>
+          <h3 id="11-1-4-don-t-describe-sunsets">11.1.4 	Don't Describe Sunsets</h3>
           <p>Jack Bickham says: “Don't describe sunsets.”
             <FootnoteRef number={3} text={`JACK BICKHAM,\nThe 38 Most Common Fiction Writing Mistakes (And How To Avoid Them).`} /> Meaning, don't provide an aesthetic description for its own sake, as if aesthetic prose is an end in itself.</p>
           <p>Every time you describe something (object, character, place, character's thoughts or feelings, etc) the story stops. You want to minimize this by weaving description in as infrequently as possible, making it clear and concise, and basically smuggling it in, loading description with plot-relevant association.</p>
@@ -95,20 +98,20 @@ function Description() {
 
           <h2 id="post-a-common-pitfall">11.2: A Common Pitfall</h2>
           <p>Some writers ‘make it up' as they go along. Sometimes a scene flashes into your head and you just want to drop everything and write it before it disappears. However, writing description before planning out any of the critical story-building elements – the above – is like going to the store and buying a bunch of ingredients without first knowing what kind of food you're going to cook – i.e. it's a disaster waiting to happen, and you risk having to chuck out the ingredients you decide you don't really want, and wasting time jettisoning back and forth to pick up the ones you actually do want. </p>
-          <h5>Features of Good Description</h5>
-          <h4>I. Theme</h4>
+          <h5 id="features-of-good-description">Features of Good Description</h5>
+          <h4 id="i-theme">I. Theme</h4>
           <p>Description shouldn't be discordant and ‘jar' a person out of the story or theme; </p>
 
-          <h4>II. Sincerity</h4>
+          <h4 id="ii-sincerity">II. Sincerity</h4>
           <p>Description shouldn't be unpleasant or silly or mind-boggling – if you're twisting a metaphor into something more complicated than simply describing the actual thing, you're doing something wrong;</p>
 
-          <h4>III. Clarity</h4>
+          <h4 id="iii-clarity">III. Clarity</h4>
           <p>It should aim to take a complex phenomenon and render it simple and instantaneously imaginable. It should not take a complex phenomenon and render it even more complex, or bizarre; </p>
 
-          <h4>IV. Voice</h4>
+          <h4 id="iv-voice">IV. Voice</h4>
           <p>It should sound as if it's coming out of the mouth of someone whose worldview is framed by the thematic concerns. Metaphors and analogies should be the lyrics of the thematic song, as well as a guide for which details are focused on;</p>
           <p>For instance, if your theme refers to death, things described and focused on could include the way things warp or become discolored in time, things that are broken or decrepit, that a person has more wrinkles than the last time they were seen, the stillness or quietness of a location, or the opposite of any of these things if you want to be ironic. </p>
-          <h4>V. Context</h4>
+          <h4 id="v-context">V. Context</h4>
           <p>Description should also take into consideration the voice of the person so describing. For instance a 40 year old gun toting alcoholic park ranger is unlikely to know or care what sub-sub-genre of music is playing out of the radio, however description of what kind of plant is growing out of the pot hanging from the ceiling might be more appropriate.</p>
 
           <hr /> {/* ---------------------------------------------------------*/}
@@ -118,7 +121,7 @@ function Description() {
           <p>For the trade to be feasible, your words must have value. Your words attain value according to the laws of supply and demand: when you limit supply, you raise demand. The more information you provide, the less value it will have. Writers who spill their guts immediately convey that their words have such little value they can be spilled without consequence (as the saying goes, ‘empty vessels make the most noise'). So ensure you don't ramble or meander or flood the story with detail. This makes it seem you have the time to do so, implying your time is of little value. </p>
           <p>This requirement creates a paradox: your story must be packed with content, but withhold critical information, however, all the information you disclose must be important, whilst you can't give away all the important information.</p>
           <p>The rule of Information Economy, simply is: </p>
-          <h4 className="text-center">Withhold all the information your reader wants.</h4>
+          <h4 id="withhold-all-the-information-your-reader-wants" className="text-center">Withhold all the information your reader wants.</h4>
 
           <p>You raise and sustain an informational economy by:</p>
           <ul className="bullets">
@@ -134,7 +137,7 @@ function Description() {
           <p>Above all, you should only describe things which are unusual, unexpected or striking. It goes without saying that if it's expected, the reader has already made the assumption and saved you the necessity of describing the thing. For instance, don't say ‘the blue pond' as blue is the default imagined colour of a pond, however you should say ‘the green pond' if that's the case. If a character enters a house, only describe those things which immediately draw the attention or are unexpected. People already expect that a living room will contain generic furniture, so only describe the odd or unusual aspects of furniture. </p>
           <p>Writing classes churn out a raft of amateur writers who write description based on exercises where they have had to look around the place they're in and describe the details, and with no guidance, they do so either personally (describe in detail only the things which mean something to the writer) or indiscriminately (describe everything). Neither of these will result in compelling, insightful writing.</p>
 
-          <h3>11.3.2 	Le Mot Juste</h3>
+          <h3 id="11-3-2-le-mot-juste">11.3.2 	Le Mot Juste</h3>
           <p>Good description makes use of word poverty; getting the most mileage out of the least words. Here's an exercise to help you develop a sense of economic word selectivity, as well as prioritization of information. What is the smallest amount of description you can provide, such that if someone actually looked about where you are, they wouldn't get a surprise? Good description makes use of word poverty; getting the most mileage out of the least words. Here's an exercise to help you develop a sense of economic word selectivity, as well as prioritization of information. What is the smallest amount of description you can provide, such that if someone actually looked about where you are, they wouldn't get a surprise? </p>
           <p>Here's an example:  </p>
           <div className='p-3 mb-3 rounded bg-llllBlue border border-gray-300 font-rubik shadow-md'>
@@ -180,7 +183,7 @@ function Description() {
             <p><i>Weirdly, the tommy gun fit into a violin case, making a gangster look like he was going to a music recital.</i></p>
           </div>
           <p>Note, there's an argument that the word ‘weirdly' didn't need to be in the sentence at all; after all, it's implied that a gun in a violin case is weird.</p>
-          <h3>11.3.3 	Implication by Imagery</h3>
+          <h3 id="11-3-3-implication-by-imagery">11.3.3 	Implication by Imagery</h3>
           <p>Here's an example of the above rule:</p>
           <div className='p-3 mb-3 rounded bg-llllBlue border border-gray-300 font-rubik shadow-md'>
             <p><i>The main street of Starbuck is deserted, save four men in hunting camo outside Archie's Meats and Groceries, loading paper bundles of bloody meat into the back of a pickup truck. Only the store and hotel restaurant appear to be open.</i>
@@ -191,7 +194,7 @@ function Description() {
           <p>Hopefully you have a picture of the scene in your mind. Consider this image for a moment. If you're like me, you would have pictured a regional street (as opposed to a CBD) maybe even rural or remote, sparsely built up. Yet nothing in the paragraph explicitly says that. </p>
           <p>It's coming from inference: the detail about the place being deserted, only the store and restaurant are open (even though, alternatively, it could be night time) which inclines against a heavily commercial area, and the ‘men in hunting camo' and ‘pickup truck' suggests a more countrified region. All of these details ‘show' not ‘tell'; this is someone literally looking around and just telling you what they see, what stands out, and yet it also communicates a whole lot of information that another author might simply ‘tell' you.</p>
 
-          <h3>11.3.3 	Outside Before Inside</h3>
+          <h3 id="11-3-3-outside-before-inside">11.3.3 	Outside Before Inside</h3>
           <p>Don't detail the protagonists personal life (inside scene) until its been 'earned'; by a surrounding 'action' or 'conflict' scene, (outside scene). More specifically, don't start deep inside a character's head until their environment/context has been established.</p>
 
           <hr /> {/* ---------------------------------------------------------*/}
@@ -232,13 +235,13 @@ function Description() {
           <h2 id="post-metaphors-and-similies">11.5: Metaphors and Similies</h2>
           <p>Metaphors and similes are figures of speech, but are not interchangeable literary devices:</p>
 
-          <h4>A simile</h4>
+          <h4 id="a-simile">A simile</h4>
           <p>Is a description which compares one thing to another thing;</p>
           <ul className="bullets">
             <li>What passing-bells for these who die as cattle?</li>
             <li>Leaf-strewing gales utter low wails like violins.</li>
           </ul>
-          <h4>A metaphor</h4>
+          <h4 id="a-metaphor">A metaphor</h4>
           <p>Is a description which substitutes one thing for another thing;</p>
           <ul className="bullets">
             <li>The detective listened with a wooden face;</li>
@@ -266,7 +269,7 @@ function Description() {
           <p>This provides a vivid picture of the room and the lighting and is more dynamic than saying the room is a dim, intrusive, murky, heavy, oppressive, yellowy-green.</p>
           <p>If you do decide to use figures of speech, here are some general rules for using them properly and effectively. </p>
 
-          <h3>11.5.1 	Metaphors alter, Similies add to</h3>
+          <h3 id="11-5-1-metaphors-alter-similies-add-to">11.5.1 	Metaphors alter, Similies add to</h3>
           <p>Generally, a metaphor does not need to be ‘like' the thing you describe (it could even be starkly different), as long as it puts the right picture in your reader's mind. A metaphor can significantly change the way your reader might have otherwise imagined something. Similes, however, generally do need to be like the thing you describe, aiming to clarify it and add greater detail – </p>
           <div className="quote-box">
             <p><i>Isobel. It was the name of someone you wouldn't want to mess with. It even sounded ominous, like the tolling of a bell. </i>
@@ -274,7 +277,7 @@ function Description() {
           </div>
           <p>Here, the thing (the name ‘Isobel') is not like the simile (the tolling of a bell). Even if you argue that the phoneme ‘bel' onomatopoeically sounds like the clang of a bell, you have to selectively ignore the other two syllables ‘Is' and ‘o'. </p>
 
-          <h3>11.5.2 	High-fidelity</h3>
+          <h3 id="11-5-2-high-fidelity">11.5.2 	High-fidelity</h3>
           <p>The similarity has to be crystal clear to the reader, not strained or contorted. By using a figure of speech instead of a plain description, you are implying that it is a higher fidelity description of the thing even than describing the thing itself directly. ‘Good enough' is not good enough – </p>
           <div className="quote-box">
             <p><i>Rory's teeth were clattering so loudly it sounded like coins falling onto a wooden floor.  </i>
@@ -282,7 +285,7 @@ function Description() {
           </div>
           <p>The sound of teeth clattering does not have enough fidelity to coins falling on a wooden floor to justify this simile. Coins falling on a wooden floor is a racket; teeth chattering is not. It's a simile that has to be contorted in the mind to work.</p>
 
-          <h3>11.5.3 	Tone consistency</h3>
+          <h3 id="11-5-3-tone-consistency">11.5.3 	Tone consistency</h3>
           <p>A figure of speech should keep in tone with the thing being described:</p>
           <div className="quote-box">
             <p><i>"And like the fingering of some Beethoven piece long left unrehearsed, my body remembered it for me..." </i>
@@ -292,7 +295,7 @@ function Description() {
           <p>A tonally dissonant figure of speech may convey satirical/ironic/humourous purpose – this is called ‘Bathos'. Here's an intentional example: </p>
           <p>The ballerina rose gracefully en pointe and extended one slender leg behind her, like a dog at a fire hydrant.  </p>
 
-          <h3>11.5.4 	Relatable</h3>
+          <h3 id="11-5-4-relatable">11.5.4 	Relatable</h3>
           <p>A figure of speech will fail if the reader doesn't know what you're talking about. Figures of speech should not contain exclusive, unusual things that only few people have experienced (least of all the writer): </p>
           <div className="quote-box">
             <p><i>I felt like I was wading into uncharted waters without a life raft.</i>
@@ -307,28 +310,28 @@ function Description() {
           <p>In what form should your description take? Obviously, the most effective – but what's that? If you have some piece of information you'd like to communicate in your story, you should aim for getting it across via the highest form in the hierarchy. </p>
           <p>In order of best to less favourable – </p>
 
-          <h3>11.6.1 	Behaviour:</h3>
+          <h3 id="11-6-1-behaviour">11.6.1 	Behaviour:</h3>
 
           <div className='custom-box'><p><i>He lifted the book and cradled it in one hand like it was an infant. His other hand he raised to the crowd seated before him, and cupped his fingers. He did this in silence for a full two minutes. His eyes penetrated the throng of people, and then gazed beyond them, at something no one else could see. He remained still as they went silent, then opened his mouth.   </i></p>
           </div>
           <p>This is description of characters doing things. Action without explanation is very compelling and effective; it drops you right into a scene, amidst the action. It doesn't presume your audience is dumb, because they are forced to work out the character's mental state based on what is happening – rather than simply being told. It's more realistic because in real life this is all the info you get: you aren't told what people are thinking, you have to make judgments.</p>
           <p>Look at the above example – you know what it's about without being explicitly told. This is what behavioural description should aim to do, but you don't have to be so obvious, either. Really good behavioural description can be fun and cerebral to read, like a puzzle or a mystery; you are trying to work out what is happening and what people are thinking, and stay on the same page, even as the scene is constantly changing and developing.</p>
 
-          <h3>11.6.2. 	Stuff: </h3>
+          <h3 id="11-6-2-stuff">11.6.2. 	Stuff: </h3>
           <div className='custom-box'>
             <p><i>He towered over the pulpit. A fresh coat of paint mostly almost covered up the chipping pine underneath. Panes of golden dusty light fell onto the floor, broken up by the cracks in the windows. The carpet was scuffed, but not kinked. Never kinked. So many elderly parishioners that it would invite a lawsuit.    </i></p>
           </div>
           <p>This is description of things: a setting, a person's appearance, etc.</p>
 
-          <h3>11.6.3. 	Dialogue: </h3>
+          <h3 id="11-6-3-dialogue">11.6.3. 	Dialogue: </h3>
           <div className='custom-box'>
             <p><i>Looking at them all, he said: “If you live according to the Word as set out in Scripture, you have done better than to win the lottery, because your prize is eternal life in Heaven. And Heaven is a beautiful place decorated with gold and silver and forever the resting place of beautiful people. A life of luxury on Earth is only a small taste of what Heaven has to offer the devout.”    </i></p>
           </div>
-          <h3>11.6.4. 	Introspection: </h3>
+          <h3 id="11-6-4-introspection">11.6.4. 	Introspection: </h3>
           <div className='custom-box'>
             <p><i>Father X knew just by looking, who was saying their prayers, and who wasn't. If they prayed, they would glow. That's how he knew faith worked, because it made the members congregation look better each time they attended. How many times now had he suppressed a cringe, when he'd seen yet another new congregation member shuffle through the double doors, looking like the dregs of the Earth? How many times now had he felt the thrill of pride, seeing them, a few weeks later, unrecognisably radiant with the inner peace that only true faith could bring?    </i></p>
           </div>
-          <h3>11.6.5.	Narration: </h3>
+          <h3 id="11-6-5-narration">11.6.5.	Narration: </h3>
           <p><i>........    </i></p>
           <p>All of these forms of description are about the Father, his religion, and his church, however, the subtext in all of these paragraphs points to a preoccupation with exteriority and the appearance of things: beauty, gold and silver, ‘glow', etc. This suggests this church is superficial. Each form of description attempts to convey that implication in a different way. </p>
           <p>Sol Stein says to convert narrative summary into dialogue where possible. This turns the retelling of an offstage event into a visible scene – dialogue is always an immediate scene.
@@ -358,7 +361,7 @@ function Description() {
           <h2 id="post-make-the-abstract-concrete">11.9: Make the Abstract Concrete</h2>
           <p>If you're a stickler for the 'show don't tell' rule (ideally, all writers should be), you may hate writing scenes with one character feeling emotions and feel resigned to writing those emotions.</p>
           <p>Consider the emotion you want the character to be feeling and try to evoke it by a separate incident.</p>
-          <h4>Example</h4>
+          <h4 id="example">Example</h4>
           <p>A character is going somewhere and feels anxious/nervous about getting to the destination (e.g. an exam). Rather than say 'Protagonist felt anxious...' maybe it has been raining and the soil path has turned mushy (providing a tiny physical obstacle). If by car, their preferred road is blocked or slowed by construction works, and they opt for a road that has potholes. This will make the reader groan with empathy.</p>
           <p>Make it a bit unusual so the reader doesn't immediately catch on. Making it rain because the protagonist is sad, or thunder when angry, is too obvious.</p>
           <p>Here is an example:</p>
@@ -377,7 +380,7 @@ function Description() {
           <p>Another example: Let's say you're writing a horror story in which a protagonist journeys into a forest and eventually reaches the monster's lair. If the forest isn't itself unusual, a surface level description may be boring and pure 'sightseeing' before something actually happens. </p>
           <p>Alternatively, you can describe the forest as if it were something else, e.g. here the forest is literally described as if it were a home, suggesting something lives there long before you actually see anything (thereby raising tension and the sense of the protagonist's unwelcome, uninvited 'intrusion').</p>
 
-          <h4>Example</h4>
+          <h4 id="example-2">Example</h4>
           <p>Following a path by a 'fence' of trees to an 'open gate' of tree stumps, under the 'roof' of a jungle canopy, bordered by ferns that draped down like 'curtains', where a chink of light suggests an open door.</p>
           <p>The more strange the connections, the better; a frightening looking, baying possum may suggest a guard dog; an arcane etching scratched into the ground may suggest an ominous welcome mat; a dead animal carcass may suggest a living room rug, etc.</p>
           <p>This can be used to evoke 2 different effects:</p>
@@ -400,11 +403,11 @@ function Description() {
           <h2 id="post-chain-link-paragraphs">11.12: Chain Link Paragraphs</h2>
           <p>Note 13.2.3 Paragraphs says every paragraph should cover a single idea or thought. However, in some circumstances you may find multiple sentences borrow the same ideas, or carry ideas over throughout a scene. In such a case, you can link sentences together using key words or motifs, i.e. a ‘nexus'. This creates flow. Here is an example:
             <FootnoteRef number={18} text={`JOHN HOWARD GRIFFEN,\nBlack Like Me.`} /></p>
-          <h4>Paragraph 1:</h4>
+          <h4 id="paragraph-1">Paragraph 1:</h4>
           <div className="quote-box">
             <p><i>I flicked the negatives, as he must have done, toward the comer, heard them scratch dryly against the wall and flap to the floor. One struck the dead globe, causing it to sing its strange filamental music of the spheres, fragile and high-pitched above the outside noises.   </i></p>
           </div>
-          <h4>Paragraph 2:</h4>
+          <h4 id="paragraph-2">Paragraph 2:</h4>
           <div className="quote-box">
             <p><i>Music from the juke box, a grinding rhythm, ricocheted down the street.   </i></p>
           </div>
@@ -480,14 +483,14 @@ function Description() {
 
           <hr /> {/* ---------------------------------------------------------*/}
 
-          <h3>11.12.1 	When should you interlink paragraphs?</h3>
+          <h3 id="11-12-1-when-should-you-interlink-paragraphs">11.12.1 	When should you interlink paragraphs?</h3>
           <p>Some notes on the Companion (above): not every paragraph in this short story was interlinked. Some were entirely separate. Don't strive to link every paragraph in your story. Like anything in your story, interlinking creates a specific effect, and you don't want to overdo it. Reasons why you might interlink paragraphs:</p>
 
-          <h4>To effect causation: </h4>
+          <h4 id="to-effect-causation">To effect causation: </h4>
           <p>Interlinking paragraphs flow, creating a sense of one thing causally, logically or temporally (or otherwise) happening after another. By contrast, you might prevent any interlinkage to effect dissonance, illogic, conflict, irregularity, or isolation;</p>
-          <h4>To effect perception: </h4>
+          <h4 id="to-effect-perception">To effect perception: </h4>
           <p>Interlinkage can put the reader inside the protagonist's head by showing what the protagonist is focusing on, or looking at, in sequence; by contrast, you can also use separate paragraph breaks to jump back and forth between perspectives;</p>
-          <h4>To create a dialogue: </h4>
+          <h4 id="to-create-a-dialogue">To create a dialogue: </h4>
           <p>One paragraph may raise a question and the subsequent paragraph may provide an answer;</p>
 
           <hr /> {/* ---------------------------------------------------------*/}
@@ -503,11 +506,11 @@ function Description() {
             explains that storytelling at different distances requires two different kinds of narrative, each of them essentially a different language. When the distance is great, when you step way back from the action, you write in summary narrative, collapsing time and space into a dispassionate account, viewed from above. When you shrink the distance, you shift into scenic narrative, going inside the scene as it unfolds, as if it was happening to you. </p>
 
           <p>He provides examples of each:</p>
-          <h4>Summary narrative:</h4>
+          <h4 id="summary-narrative">Summary narrative:</h4>
           <div className="quote-box">
             <p><i>After navigating the first ten miles and splashing through thirty-four rapids, McDougal's group pulled over at Klondike Creek to set up camp.</i></p>
           </div>
-          <h4>Scenic narrative: </h4>
+          <h4 id="scenic-narrative">Scenic narrative: </h4>
           <div className="quote-box">
             <p><i>McDougal and Byars pushed off. They negotiated the fifteen-foot behemoth but were swinging sideways when they hit the next set of waves. The raft capsized, catapulting Byars into the water. McDougal stayed in his seat, virtually upside down. As the raft rose with the next wave, McDougal yanked hard on an oar and righted his boat, a miraculous maneuver.</i></p>
           </div>
@@ -597,7 +600,7 @@ function Description() {
 
           <h2 id="post-time-markers">11.17: Time Markers</h2>
           <p>These are descriptions which mark what time it is and/or how much time has passed between events. A lack of time markers will cause confusion as to chronology, but they should be subtle; noted subconsciously by the reader. The specificity and frequency of time markers depends on the story's subject matter and degree of action.</p>
-          <h4>Examples:</h4>
+          <h4 id="examples">Examples:</h4>
 
           <ul className="bullets">
             <li>A story about a natural disaster may mark time by the encroachment of the disaster (area burned in a fire, height of water in a flood, degree of devastation in a hurricane, etc)</li>
@@ -611,14 +614,14 @@ function Description() {
           <h2 id="post-gravity">11.18: Gravity</h2>
           <p>Adding 'gravity,' -- emotional weight, solemnity, pathos, etc -- to your story can make it sound more interesting and important. But it's not a case that you can just keep heaping it on. Like a celestial body, your story can shudder and collapse under the weight of its own gravity. It's similar to the 'strange sandwich' rule -- don't pile on double servings.</p>
           <p>Consider of these two examples, which is the most moving:</p>
-          <h4>Bad Example: </h4>
+          <h4 id="bad-example">Bad Example: </h4>
           <div className="custom-box">
             <p>
               <i>"I will forever regret that day and would gladly give up my life if it meant all those little children could be alive again, but it is folly to believe that life could ever be fair." </i></p>
           </div>
           <p>The gravity in the <strong>content</strong> (dead children) is enough to support the sentence; it doesn't need the added formality of <strong>style.</strong></p>
 
-          <h4>Corrected Example: </h4>
+          <h4 id="corrected-example">Corrected Example: </h4>
           <div className="custom-box">
             <p>
               <i>"I still regret that day. I would give up my life for the children to still be alive. But life isn't fair." </i></p>
@@ -629,7 +632,7 @@ function Description() {
           <p>Description should strive to effect ‘action' as much as possible, occurring <strong>presently</strong> rather than in the past. Even a simple, trivial, innocuous gesture (see below example) will sound more dynamic and interesting if presented as if happening, rather than having happened. A sense of change, movement, and activity is preferred than a static, unchanging, unmoving scene.
             Even a small inconsequential action or gesture is preferable in present tense than something that has already happened. See below example: </p>
 
-          <h4>Example:</h4>
+          <h4 id="example-3">Example:</h4>
           <div className="quote-box">
             <p><i>Her legs were crossed, one expensive leather heel aloft.</i>
               <FootnoteRef number={22} text={`paraphrased from MICHAEL CRICHTON,\nDisclosure.`} />
@@ -660,7 +663,7 @@ function Description() {
           <p>Here’s an example of pedantic ‘detail-inventorying’ which not only derogates from the reading
             experience but confuses the narrative, complicating rather than clarifying:</p>
 
-          <h4>Example:</h4>
+          <h4 id="example-4">Example:</h4>
           <div className="quote-box">
             <p><i>She’d gifted her three remaining fish to a nine-year-old boy who lived in the unit below hers. He’d promised to keep them alive.
               Vera didn’t give the fish great odds, but that wasn’t her business anymore.
@@ -673,7 +676,7 @@ function Description() {
           <p>‘He’d promised to keep them alive’ suggests the protagonist doesn’t really trust him. This is confirmed a sentence later ‘Vera didn’t give the fish great odds’. This expresses what was already effectively implied, removing the suggestive power and making the former sentence ‘he’d promised…’ redundant. ‘…that wasn’t her business anymore’ makes no sense. If Vera didn’t believe the boy could look after the fish, why did she give them to him? It actually makes her sound lazy and indifferent. If she didn’t care for her fish, why have them (let alone three or more)? </p>
 
           <p>The narrative is harmed by this extra detail. Removing it, you could have:</p>
-          <h4>Fixed example:</h4>
+          <h4 id="fixed-example">Fixed example:</h4>
           <div className="custom-box">
             <p><i>She gave three fish to her neighbour, a nine-year old boy. He promised to keep them alive.
             </i></p>
@@ -685,8 +688,10 @@ function Description() {
           <hr /> {/* ---------------------------------------------------------*/}
           <h1 id="post-description-comments" className="text-base text-llBlue bg-bootstrapDark p-4">Leave a Comment</h1>
 
-          <CommentForm />
-          <CommentList />
+          <div data-pagefind-ignore className="contents">
+            <CommentForm />
+            <CommentList />
+          </div>
 
           {/* Back to Top Link */}
           <div className="mt-6 text-right">

@@ -1,9 +1,4 @@
-// src/app/references.js
-//import CommentForm from '../../../components/CommentForm';
-//import CommentList from '../../../components/CommentList';
-//import FootnoteRef from '../../../components/FootnoteRef';
-//import subtextBanner from '../../assets/subtextbanner.jpg';
-//import Image from "next/image";
+// src/app/(site)/references.js
 
 function Subtext() {
   return (

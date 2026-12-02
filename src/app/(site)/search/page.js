@@ -1,4 +1,4 @@
-// /app/search/page.js
+// src/app/(site)/search/page.js
 import { Suspense } from 'react';
 import SearchResults from './results';
 

@@ -1,9 +1,12 @@
-// src/app/themes.js
+// src/app/(site)/themes/page.js
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
 import FootnoteRef from '../../../components/FootnoteRef';
 import themesBanner from '../../assets/themesbanner.jpg';
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/themes");
 
 function Themes() {
   return (
@@ -129,11 +132,11 @@ function Themes() {
 
           <h2 id="post-how-to-create-a-theme">4.4: How to Create a Theme</h2>
           <p>There are different methods for developing a theme:</p>
-          <h3>4.3.1 	Synecdoche</h3>
+          <h3 id="4-3-1-synecdoche">4.3.1 	Synecdoche</h3>
           <p>Synecdoche is where a part of a thing represents the whole thing, or the whole represents a part.</p>
           <p>Normally the former is used to convey theme, such as where the relationship of two characters will make a comment on love (the theme) at large. The characters themselves may each constitute a synecdoche; the male character may represent men, the female character represent women, etc.</p>
 
-          <h3>4.4.2 	Symbolism</h3>
+          <h3 id="4-4-2-symbolism">4.4.2 	Symbolism</h3>
           <p>Your theme can also be represented by dissimilar things.</p>
           <p>For instance, if your theme related to the passage of time, you can't show time literally passing, second by second, in the story, so you may use visual imagery to suggest its passing.</p>
 
@@ -169,8 +172,10 @@ function Themes() {
           <hr /> {/* ---------------------------------------------------------*/}
           <h1 id="post-themes-comments" className="text-base text-llBlue bg-bootstrapDark p-4">Leave a Comment</h1>
 
-          <CommentForm />
-          <CommentList />
+          <div data-pagefind-ignore className="contents">
+            <CommentForm />
+            <CommentList />
+          </div>
 
           {/* ------------------------------------------------- end --------------------------------------------- */}
 

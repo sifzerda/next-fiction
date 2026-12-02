@@ -1,4 +1,4 @@
-// src/app/theNextWords.js
+// src/app/(site)/theNextWords/page.js
 import Link from "next/link";
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
@@ -7,6 +7,9 @@ import nextWordsBanner from '../../assets/nextwordsbanner.png'; // Adjust the pa
 import itComesAtNight from '../../assets/itcomesatnight.jpg';
 import deimos from '../../assets/Deimos.jpg';
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/theNextWords");
 
 function TheNextWords() {
   return (
@@ -43,13 +46,13 @@ function TheNextWords() {
 
           <p>Before detailing what to do, here's a general list of things not to do:</p>
 
-          <h3>18.1.1 	Don't Be a ‘Said' Dodger</h3>
+          <h3 id="18-1-1-don-t-be-a-said-dodger">18.1.1 	Don't Be a ‘Said' Dodger</h3>
           <p>Using a plethora of synonyms for ‘said' (exclaimed, cackled, ejaculated, yelled, responded, asked, answered, etc) instead of just using ‘said'
             and making the dialogue, conduct and circumstances convey tone.</p>
 
           <p>Related: following up ‘said' with gratuitous adverbs, e.g. said nervously, said shyly, said angrily, said happily, etc;</p>
 
-          <h3>18.1.2 	Desperate Descriptive Detailing of Dialogic Discourse Does Disservice </h3>
+          <h3 id="18-1-2-desperate-descriptive-detailing-of-dialogic-discourse-does-disservice">18.1.2 	Desperate Descriptive Detailing of Dialogic Discourse Does Disservice </h3>
           <p>Gratuitous descriptions of characters' actions while they're talking.
             Where this exists it's painfully obvious the author is self-conscious about filling in gaps between dialogue with any bit of verbiage they could think up:</p>
           <p>E.g. “I don't know how,” he said, <i>licking his lips;</i></p>
@@ -77,10 +80,10 @@ function TheNextWords() {
 
           <p>See 13.2.7 Dialogue descriptions' for the correct way to go about this.</p>
 
-          <h3>18.1.3 	Too Many Words </h3>
+          <h3 id="18-1-3-too-many-words">18.1.3 	Too Many Words </h3>
           <p>Description which doesn't do any work, e.g.</p>
 
-          <h5>[1] Announcing Your Writing</h5>
+          <h5 id="1-announcing-your-writing">[1] Announcing Your Writing</h5>
           <p>Pointing out that you're introducing information,
             e.g. ‘Also, I forgot to mention…' ‘by the way…' – just say what you what to say like a normal person.</p>
           <ol>
@@ -89,7 +92,7 @@ function TheNextWords() {
               If you had truly ‘forgotten' you wouldn't have mentioned it at all.</li>
           </ol>
 
-          <h5>[2] Describing Downtime</h5>
+          <h5 id="2-describing-downtime">[2] Describing Downtime</h5>
           <p>Describing periods of time in which nothing notable happens; </p>
 
           <ul className="bullets">
@@ -101,7 +104,7 @@ function TheNextWords() {
               ‘Wednesday' and ‘Thursday' didn't mysteriously disappear off the calendar.</li>
           </ul>
 
-          <h5>[3] Describing the Nondescript</h5>
+          <h5 id="3-describing-the-nondescript">[3] Describing the Nondescript</h5>
           <p>Generic descriptions or terms in breach of the ‘only describe the unusual' rule;</p>
 
           <ul className="bullets">
@@ -110,7 +113,7 @@ function TheNextWords() {
               ‘blue jeans' and ‘a plain shirt,'</li>
           </ul>
 
-          <h5>[4] The ‘Transport Scene'</h5>
+          <h5 id="4-the-transport-scene">[4] The ‘Transport Scene'</h5>
           <p>Where “characters are shown travelling to the place where something of interest finally occurs.”
             <FootnoteRef number={2} text={`HOWARD MITTELMARK and SANDRA NEWMAN,\nHow NOT to Write a Novel.`} />
           </p>
@@ -118,7 +121,7 @@ function TheNextWords() {
             <li>Transport or travelling scenes should only be included if something interesting and plot-relevant actually happens during the travel. </li>
           </ul>
 
-          <h5>[5] The ‘Dream Sequence'</h5>
+          <h5 id="5-the-dream-sequence">[5] The ‘Dream Sequence'</h5>
           <p>Where the protagonist has a dream to no effect;</p>
 
           <ul className="bullets">
@@ -132,7 +135,7 @@ function TheNextWords() {
             </li>
           </ul>
 
-          <h5>[6] The 'Mirror Scene'</h5>
+          <h5 id="6-the-mirror-scene">[6] The 'Mirror Scene'</h5>
           <p>Where you introduce your protagonist's appearance through them observing their reflection in the mirror;</p>
 
           <ul className="bullets">
@@ -141,7 +144,7 @@ function TheNextWords() {
               (e.g. physical activity causes their hairstyle to fall out of place), and only describe those features relevant to the plot events; </li>
           </ul>
 
-          <h5>[7] The ‘Photograph Scene'</h5>
+          <h5 id="7-the-photograph-scene">[7] The ‘Photograph Scene'</h5>
           <p>Where you introduce your protagonist's appearance through them observing a photo of themselves;</p>
 
           <ul className="bullets">
@@ -150,7 +153,7 @@ function TheNextWords() {
               anything about who the character is. </li>
           </ul>
 
-          <h5>[8] The Fashion Catalogue</h5>
+          <h5 id="8-the-fashion-catalogue">[8] The Fashion Catalogue</h5>
           <p>Cataloguing every single item of clothing characters' are wearing; </p>
           <ul className="bullets">
             <li>A single, well-chosen item of clothing (that says something essential about your character) is preferable to an entire wardrobe of description.</li>
@@ -158,13 +161,13 @@ function TheNextWords() {
               (or some other waterproof shoe), if a character is wearing a scarf, we assume a long sleeve shirt or jumper. </li>
           </ul>
 
-          <h5>[9] Look For The Bare Necessities</h5>
+          <h5 id="9-look-for-the-bare-necessities">[9] Look For The Bare Necessities</h5>
           <p>Describing characters' going about ordinary daily rituals: including washing, sleeping, eating, going to the toilet, etc; </p>
           <ul className="bullets">
             <li>Again, describe these only if something of plot-relevant interest happens during these events.</li>
           </ul>
 
-          <h5>[10] The Roads Not Travelled</h5>
+          <h5 id="10-the-roads-not-travelled">[10] The Roads Not Travelled</h5>
           <p>Listing or rationalising the options available to the protagonist which they did not take. </p>
           <ul className="bullets">
             <li>You would not note untaken options to fill space, but to say something about the character, by their denial of the choice.</li>
@@ -173,12 +176,12 @@ function TheNextWords() {
             </ul>
           </ul>
 
-          <h5>[11] Me Write Pretty One Day</h5>
+          <h5 id="11-me-write-pretty-one-day">[11] Me Write Pretty One Day</h5>
           <p>Stay away from everything that is fancy or pretty or grandiloquent: "Illumination is required to be extinguished in this premises at the conclusion of business."
             When you really mean: "Storelights must be put out at the end of the day."
             <FootnoteRef number={4} text={`WILLIAM SLOANE,\nThe Craft of Writing.`} /></p>
 
-          <h3>18.1.4 	Never use Hyperbole</h3>
+          <h3 id="18-1-4-never-use-hyperbole">18.1.4 	Never use Hyperbole</h3>
 
           <p>Examples: ‘only', ‘always', ‘eternally'; ‘forever'; words ending in ‘-iest' like ‘funniest'.</p>
           <p>Here's my tip: Avoid it...most of the time. </p>
@@ -186,20 +189,20 @@ function TheNextWords() {
             In other words, you can use hyperbole to convey something other than the factual truth of the statement. Some examples: You can use hyperbole if it reflects the
             character's heightened mental state. Some general examples:</p>
 
-          <h4>Fear:</h4>
+          <h4 id="fear">Fear:</h4>
           <ul className="bullets">
             <li><span className="bg-hGreen">YES:</span> There was a gunshot. I looked down. There was blood everywhere.  </li>
             <li><span className="bg-hRed">NO:</span> There was a gunshot. I looked down. There was a small mark on my leg, running a thin, but steady trail of blood.  </li>
           </ul>
 
-          <h4>Love:</h4>
+          <h4 id="love">Love:</h4>
           <ul className="bullets">
             <li><span className="bg-hGreen">YES:</span> I asked if she'd be there. He nodded. That's when I realised getting an invitation to that party was everything.   </li>
             <li><span className="bg-hRed">NO:</span> I asked if she'd be there. He nodded. That's when I realised getting an invitation to that party was very important,
               but if I didn't it wouldn't be the end of the world, either.    </li>
           </ul>
 
-          <h3>18.1.5 	Bombastic Behaviours and Grandiloquent Gesticulations</h3>
+          <h3 id="18-1-5-bombastic-behaviours-and-grandiloquent-gesticulations">18.1.5 	Bombastic Behaviours and Grandiloquent Gesticulations</h3>
           <p>Over the top (not to mention cliché) descriptions that fly right past reality and fall into pantomime:</p>
           <p>Examples:</p>
           <div className="custom-box">
@@ -235,7 +238,7 @@ function TheNextWords() {
           <p>Many of the above rules (such as preferring ‘said') should only be broken in exceptional circumstances, i.e. you need a really compelling reason.
             And maybe not even then.</p>
 
-          <h3>18.1.6 	Starve the Ego, Feed the Soul</h3>
+          <h3 id="18-1-6-starve-the-ego-feed-the-soul">18.1.6 	Starve the Ego, Feed the Soul</h3>
           <div className="quote-box">
             <p>
               <i>“Did I feel a twinge in my little toe, or didn't I?” </i> 
@@ -254,26 +257,26 @@ function TheNextWords() {
             If you avoid it, you immediately set your writing skills apart. </p>
           <p>Contrast introspection with concrete description: </p>
 
-          <h4>Introspection: </h4>
+          <h4 id="introspection">Introspection: </h4>
           <p>Introspection is inward-looking and concerned with thoughts and feelings. </p>
 
-          <h4>Concrete Description: </h4>
+          <h4 id="concrete-description">Concrete Description: </h4>
           <p>Concrete description is outward-looking and concerned with facts and things.  </p>
           <p>When concrete description happens, the plot/action keeps moving. When introspection happens, the plot/action pauses (to allow the character to stop and think).
             Concrete description is also referred to as ‘showing', whereas introspection is never ‘showing' – it is always ‘telling'.  For these reasons,
             introspection should not be a dominant form of conveying information. </p>
 
-          <h5>Introspection has two forms:</h5>
+          <h5 id="introspection-has-two-forms">Introspection has two forms:</h5>
 
-          <h6>(1) Pure:</h6>
+          <h6 id="1-pure">(1) Pure:</h6>
           <p>This is the worst form, also sometimes referred to as ‘inner monologue', where the narrative predominantly conveys the main character's thoughts and
             feelings through self-reflection, over all other ways of conveying that information (e.g. behaviour, events, dialogue, etc). Sadly, a lot of contemporary
             popular writing (‘airport literature') has just become long paragraphs of inner monologue. </p>
           
-          <h6>(2) Diluted:</h6>
+          <h6 id="2-diluted">(2) Diluted:</h6>
           <p>The narrative is not necessarily trapped in the main character's head, but has a disproportionate fixation with the main character.</p>
 
-          <h4>POV isn't determinative: </h4>
+          <h4 id="pov-isn-t-determinative">POV isn't determinative: </h4>
           <p>Introspection is not a curse exclusive to ‘1st person POV'; it can happen with any POV. You can write a 1st person POV
             story clean of most traces of introspection. Likewise, you can write a 3rd person POV story filled with it. It's not about what camera you use, it's
             about what your camera looks at.</p>
@@ -386,22 +389,22 @@ function TheNextWords() {
           <p>Obviously you don't have to write your autopsy scene exactly like that, but it's an example of what information is important
             and should be foregrounded.</p>
 
-          <h5>I.	Objects, Others and Outsides</h5>
+          <h5 id="i-objects-others-and-outsides">I.	Objects, Others and Outsides</h5>
           <p>This is a mantra you can use to combat the temptation to write introspectively: ‘objects, others and outsides,' meaning:</p>
 
-          <h4>(1) Objects:</h4>
+          <h4 id="1-objects">(1) Objects:</h4>
           <p>What physical things are in the scene? What do they look like or what are they doing? Try describing inanimate objects and things as if they had
             intention and agency, e.g. “The sun slept behind the hills,” “the river dashed forward and embraced the sea,” “the wind crashed into him,”
             “a leaf let go and parachuted to the ground.”  This will make it seem less like your protag is the only living, thinking entity in a dead world.</p>
 
-          <h4>(2) Others:</h4>
+          <h4 id="2-others">(2) Others:</h4>
           <p>
             What are other characters doing? Who can be seen from where the protagonist is standing? What narratives can you create from their behaviour?
             Try making those other characters active (cause), and making your protagonist reactive (effect) as opposed to your protag acting in an isolated
             self-referential bubble of activity;
           </p>
 
-          <h4>(3) Outsides:</h4>
+          <h4 id="3-outsides">(3) Outsides:</h4>
           <p>What sensory stimuli is your protagonist aware of? What is coming into your protagonist's world from ‘outside' and how is it
             shaping or changing your protagonist's behaviour or thoughts, or upsetting his/her plans?   </p>
 
@@ -409,7 +412,7 @@ function TheNextWords() {
             “There was a greenhouse on the hill…”). This allows your reader to be the ‘first person' experiencing, for themselves, the story, as if
             they were a character. Don't self-refer to your protag unless strictly necessary – i.e. the sentence wouldn't make sense otherwise.</p>
 
-          <h5>II.	Place the Reader</h5>
+          <h5 id="ii-place-the-reader">II.	Place the Reader</h5>
           <p>Another method to combat interior writing is to imagine the reader is a character in the story. Sometimes you hear this referred to as
             giving the reader/viewer an ‘access point.' </p>
           <div className="quote-box">
@@ -435,7 +438,7 @@ function TheNextWords() {
             <p><i>I will be the first.</i></p>
           </div>
 
-          <h4>Analysis:</h4>
+          <h4 id="analysis">Analysis:</h4>
           <ul className="bullets">
             <li>In the first sentence we are placed outside the swamp, maybe even above it (as in a plane), given a view of its size –
               which wouldn't be apparent to us if we were placed inside the swamp. This positions us as an outsider;</li>
@@ -446,7 +449,7 @@ function TheNextWords() {
             <li>In the final sentence, we get our first personal pronoun, yet even up to this point we have learned a lot about the character by relative placement.</li>
           </ul>
 
-          <h5>III. 	Book Cover Placement</h5>
+          <h5 id="iii-book-cover-placement">III. 	Book Cover Placement</h5>
           <p>You can see the placement effect in action on book covers and movie posters. This is not relevant for most writers as the publisher chooses
             the book cover artist and cover. But it's still worth knowing.</p>
           <p>As a general rule, there should be a person on the book cover. That's the reader's first access point into the story. Even a suggestion
@@ -469,7 +472,7 @@ function TheNextWords() {
             alt="Deimos Painting"
             className="img-fluid" />
 
-          <h3>18.1.7 	Negative Description</h3>
+          <h3 id="18-1-7-negative-description">18.1.7 	Negative Description</h3>
           <p>Description should be <u>positive</u>: it tells you what something is like, or how it is, or what happened, i.e. it describes what is actually there.
             David Carroll
             <FootnoteRef number={12} text={`DAVID CARROLL,\nA Manual of Writer's Tricks.`} /> says, <i>"our psyches prefer affirmation to disaffirmation.
@@ -480,7 +483,7 @@ function TheNextWords() {
           <p>In almost every case, you want to use ‘pos' description: just come out and say what something is, is like, or what happened.
             Use negative description only for necessary effect; i.e. it adds something essential which positive description does not provide. </p>
 
-          <h4>Example:</h4>
+          <h4 id="example">Example:</h4>
           <div className="quote-box">
             <p className='italic'>This is the way the world ends. Not with a bang but a whimper.
               <FootnoteRef number={13} text={`T. S. ELLIOT,\nThe Hollow.`} />
@@ -491,7 +494,7 @@ function TheNextWords() {
             and does not carry the same weight. The neg description also suggests the commonly held belief, which is overturned with the positive description.
             This conveys the sense that, while odd, the whimper did, in fact, happen. </p>
 
-          <h4>Example:</h4>
+          <h4 id="example-2">Example:</h4>
           <div className="quote-box">
             <p className='italic'>I must confess I hadn't done any fitness training, I was playing shit and we were 3–0 down and playing third from bottom–we are bottom.
               There was no singing from the crowd, just a bark from a random stray dog.
@@ -501,7 +504,7 @@ function TheNextWords() {
           <p>The negative description here (‘There was no singing…') works to add humour. </p>
           <p>For comparison, here are some bad examples of negative description:</p>
 
-          <h4>Example of Bad Negative Description #1: </h4>
+          <h4 id="example-of-bad-negative-description-1">Example of Bad Negative Description #1: </h4>
           <div className="quote-box">
             <p className='italic'>For a minute he thought it was an optical illusion, because <i>instead of being thrown back onto the street </i>
               the woman melted into the wooden curlicues...
@@ -513,7 +516,7 @@ function TheNextWords() {
             normally expect in this situation, and there aren't enough details to specify anyway (speed and size of organ?). Therefore, being no more or less likely,
             the neg description does no work at all. </p>
 
-          <h4>Example of Bad Negative Description #2: </h4>
+          <h4 id="example-of-bad-negative-description-2">Example of Bad Negative Description #2: </h4>
           <div className="quote-box">
             <p className='italic'>Although there wasn't a bump to be heard or a trickle of blood to be seen when Katherine was struck...
               <FootnoteRef number={16} text={`THOMAS OLDE HEUVELT,\nHEX.`} /> </p>
@@ -545,7 +548,7 @@ function TheNextWords() {
               <span className='bg-hGreen'>POSITIVE PHRASING:</span> &quot;Rover was bad.&quot;</li>
           </ol>
 
-          <h3>18.1.8 	There are no Coincidences</h3>
+          <h3 id="18-1-8-there-are-no-coincidences">18.1.8 	There are no Coincidences</h3>
           <p>Coincidence is a hallmark of bad fiction. Think of the car that breaks down in front of the haunted house, necessitating a night's stay.
             Compare to the protagonist in Stephen King's ‘1408,' who voluntarily (insistently) stays in the haunted hotel for personal, character-driven gain.
             There is no coincidence in the latter story, and better for it.</p>
@@ -559,7 +562,7 @@ function TheNextWords() {
             </p>
           </div>
 
-          <h3>18.1.9 	Writing In Writing</h3>
+          <h3 id="18-1-9-writing-in-writing">18.1.9 	Writing In Writing</h3>
           <p>Avoid ‘recursive text' -- transcriptions of forms of writing within your story, such as: diary entries, letters, emails, etc, unless absolutely necessary.</p>
           <p>Why?</p>
           <p>Firstly, you're already planning writing a story. Worry about your main writing before getting into writings in writings.
@@ -609,7 +612,7 @@ function TheNextWords() {
           <p>The only reason the diary entry format is excused above is to allow the suggestion that protagonist has died since we learn of his story
             (as if we have found his diary). Otherwise, he would have to be ‘alive' to tell us directly.</p>
 
-          <h3>18.1.10 	Clichés</h3>
+          <h3 id="18-1-10-cliches">18.1.10 	Clichés</h3>
           <p>Avoid ALL clichés. Avoid them even in dialogue, even if you think the character would say it in real life. Your story is not real life, and your
             character is not a real person.
             <FootnoteRef number={20} text={`WILLIAM SLOANE,\nThe Craft of Writing.`} /></p>
@@ -673,7 +676,7 @@ function TheNextWords() {
             <li>Get off my lawn!  </li>
           </ul>
 
-          <h5>Dying Metaphors:</h5>
+          <h5 id="dying-metaphors">Dying Metaphors:</h5>
           <p>Metaphors overused to the point of losing evocative imagery, i.e. cliches:</p>
 
           <ul className="bullets">
@@ -739,12 +742,12 @@ function TheNextWords() {
             <li>Never use a foreign phrase, a scientific word, or a jargon word if you can think of an everyday English equivalent.</li>
           </ul>
 
-          <h3>18.1.11 	Prologues and Epilogues</h3>
+          <h3 id="18-1-11-prologues-and-epilogues">18.1.11 	Prologues and Epilogues</h3>
           <p>Don't write prologues or epilogues. Prologues infringe the ‘start as late as possible' rule and are too often abused as means of setting up your story.
             Similarly, Epilogues are abused as a way to cram a bunch of last-minute shit in after the story has ended – just end your story and keep the reader wondering.
             <FootnoteRef number={22} text={`LES EDGERTON,\nHooked: Write Fiction That Grabs Readers at Page One & Never Lets Them Go.`} /></p>
 
-          <h3>18.1.12 	Expletives</h3>
+          <h3 id="18-1-12-expletives">18.1.12 	Expletives</h3>
           <p>Hart
             <FootnoteRef number={23} text={`JACK HART,\nStorycraft: Complete Guide to Writing Narrative Nonfiction.`} />
             advises to avoid 'expletives' where possible. This doesn't refer to swear words (which also should be avoided) but refer to words which don't
@@ -758,7 +761,7 @@ function TheNextWords() {
           <p><u>With Expletives: </u>The plane began to circle.
             <br></br><u>Without Expletives: </u>The plane circled.</p>
 
-          <h3>18.1.13 	Double Words</h3>
+          <h3 id="18-1-13-double-words">18.1.13 	Double Words</h3>
           <p>What is wrong with this paragraph?</p>
           <div className="custom-box">
             <p><i>I went over to her place to see how she was getting on on my way home one evening. Once I got there, the patient
@@ -781,24 +784,24 @@ function TheNextWords() {
           <h2 id="post-do-this">18.2: Do This!</h2>
           <p>Now for something completely different: It's a collection of tips for writing in general.</p>
 
-          <h3>18.2.1 	Most Important Elements of Fiction Writing</h3>
-          <h5>(I) Substance</h5>
+          <h3 id="18-2-1-most-important-elements-of-fiction-writing">18.2.1 	Most Important Elements of Fiction Writing</h3>
+          <h5 id="i-substance">(I) Substance</h5>
           <p>Your writing is actually about something meaningful and significant. There is a good story, which is not overshadowed by a loud,
             grandiose self-important style.</p>
 
-          <h5>(II) Objectivity</h5>
+          <h5 id="ii-objectivity">(II) Objectivity</h5>
           <p>Your writing gets to the nature of things as they are, not as they are not, or could be or should be, or you would wish them to be.
             Like a historicist, you should prioritize description according to reliability; concrete facts, present-time factual observations,
             then recollections, and feelings and inferences last.</p>
 
-          <h5> (III) Originality</h5>
+          <h5 id="iii-originality"> (III) Originality</h5>
           <p>Your story is new. You do not plagiarise, or rely on parody, homage and reference as a substitute for originality.</p>
           <p>Bob Mayer says: <i>“Try to make something new from proven strategies and techniques.”</i></p>
 
-          <h5> (IV) Economy</h5>
+          <h5 id="iv-economy"> (IV) Economy</h5>
           <p>Your writing uses the least words for the most effect.</p>
 
-          <h3>18.2.2 	Punctuation: </h3>
+          <h3 id="18-2-2-punctuation">18.2.2 	Punctuation: </h3>
           <p>What's the point of punctuation?</p>
 
           <div className="quote-box">
@@ -865,7 +868,7 @@ function TheNextWords() {
           <p>No writer actually stringently adheres to the rules of punctuation. However, average and bad writers break the rules at the wrong times,
             whereas good and great writers break the rules at the right times. Which rules you break identifies your writing ‘voice'.</p>
 
-          <h4>Punctuation:</h4>
+          <h4 id="punctuation">Punctuation:</h4>
           <p>It isn't just for neatness in fiction writing; it affects pacing. A comma will provide a short break in speech or events,
             a full stop will effect a longer break. Think about how fast things are happening (or how fast your POV – point of view – character is noticing events)
             and in what order they're happening, and whether the events are causatively linked.</p>
@@ -879,7 +882,7 @@ function TheNextWords() {
             <p><i>Suddenly he ran from the room, making Mary jump.</i></p>
           </div>
 
-          <h3>18.2.2 	Sentences: </h3>
+          <h3 id="18-2-2-sentences">18.2.2 	Sentences: </h3>
           <p>Some basic tips from Burnett and Burnett:
             <FootnoteRef number={27} text={`HALLIE BURNETT and WHIT BURNETT,\nFiction Writer's Handbook.`} />
             “Use shorter sentences for action; longer sentences for reflection or, sometimes, the development of an emotion with sensuous undertones.
@@ -921,17 +924,17 @@ function TheNextWords() {
           <p>Now the sentence structure reflects the events. As soon as the first domino falls, the rest of them are compelled to go down.
             The sentence matches the causal reality. Similarly, as soon as you start reading the sentence, you are compelled to finish reading the sentence.</p>
 
-          <h3>18.2.3 	Paragraphs</h3>
+          <h3 id="18-2-3-paragraphs">18.2.3 	Paragraphs</h3>
           <p>Each paragraph introduces a new thought and concludes it.</p>
 
-          <h3>18.2.4 	If it's not right, re-write:</h3>
+          <h3 id="18-2-4-if-it-s-not-right-re-write">18.2.4 	If it's not right, re-write:</h3>
           <p>Another general rule: avoid over-thinking your writing, and avoid cluttering your writing with intention. Go with a style and stick
             with it – don't make a sentence try to achieve four different effects all at once. If, for whatever reason, it doesn't sound/read right,
             even if that's the way you wanted/needed it to sound, change it. I haven't heard of many writers being condemned because
             their writing is ‘too dumb' or ‘too simple', but an inordinate number of writers fall upon the sword of over-description
             because they are overly anxious to sound clever and ‘writerly' or ‘lit'ry' (as Joe Hill would say).</p>
 
-          <h3>18.2.5 	The rule of invisibility: </h3>
+          <h3 id="18-2-5-the-rule-of-invisibility">18.2.5 	The rule of invisibility: </h3>
           <p>As I stated about writing voice/style, good writing is invisible. Think of your writing like a window to some parallel universe,
             the world of your story. People look through a window – they don't look at it. If your writing is so anxious and
             self-congratulatory that it makes people notice the words themselves, something is wrong
@@ -939,18 +942,18 @@ function TheNextWords() {
             Unless your writing is clear and transparent, in every other case – dirt-stained or a stained-glass masterpiece –
             your writing is only a distraction from the world beyond it.</p>
 
-          <h3>18.2.6 	Use the Active Voice </h3>
+          <h3 id="18-2-6-use-the-active-voice">18.2.6 	Use the Active Voice </h3>
           <p>Always use the active voice where possible. George Orwell says:
             <FootnoteRef number={29} text={`GEORGE ORWELL,\nPolitics and The English Language.`} />
             <i>“Never use the passive where you can use the active.”</i>  The active voice will give your writing a sense of immediacy and flow,
             facilitating the reader's engagement and interest. </p>
 
-          <h4>Passive Voice:</h4>
+          <h4 id="passive-voice">Passive Voice:</h4>
           <div className="custom-box">
             <p><i>The tents were taken by Jeff. The sleeping bags were taken by Mary.</i></p>
           </div>
 
-          <h4>Active Voice:</h4>
+          <h4 id="active-voice">Active Voice:</h4>
           <div className="custom-box">
             <p><i>Jeff took the tents. Mary took the sleeping bags. </i></p>
           </div>
@@ -966,12 +969,12 @@ function TheNextWords() {
 
           <p>You would not write “Omens loaded the night,” because though the night is the subject, the omens are the active force.</p>
 
-          <h3>18.2.7 	Dialogue Descriptions</h3>
+          <h3 id="18-2-7-dialogue-descriptions">18.2.7 	Dialogue Descriptions</h3>
           <p>I said previously to avoid gratuitous descriptions of characters while they're talking (see: 14.1.2 Desperate descriptive detailing of dialogic
             discourse does disservice).</p>
           <p>So when is description within exchanges of dialogue advised? In the following cases:</p>
 
-          <h5>I.	Passages of Time between Utterances</h5>
+          <h5 id="i-passages-of-time-between-utterances">I.	Passages of Time between Utterances</h5>
           <p>To create breaks in the rhythm of speech. You can use descriptions of a scene or characters' behaviour to break up the metronymic flow of a
             conversation, for example:</p>
           <ul className="bullets">
@@ -981,7 +984,7 @@ function TheNextWords() {
               discomfort, urgency, or prophetic understanding, or intimate empathy, or something else; </li>
           </ul>
 
-          <h5>II.	How Characters are Feeling</h5>
+          <h5 id="ii-how-characters-are-feeling">II.	How Characters are Feeling</h5>
           <p>To suggest something about how the character/s are feeling about the conversation. Such description can provide subtext of two kinds:</p>
 
           <ul className="bullets">
@@ -1020,7 +1023,7 @@ function TheNextWords() {
           <p>I preface this by saying writing involves a lot of work, including reading, researching, redoing, and practising, and accepting criticism,
             and learning. But it cannot be said there aren't shortcuts or insights which require less effort but create more effect.</p>
 
-          <h3>18.3.1 	Adding frustration by taking away grammar</h3>
+          <h3 id="18-3-1-adding-frustration-by-taking-away-grammar">18.3.1 	Adding frustration by taking away grammar</h3>
           <p>When people get really riled up, their articulation suffers, their grammar suffers, and they are more likely to use the wrong word.
             You can therefore, suggest frustration by making fairly small grammatical, and forgivable, almost unnoticeable grammatical errors.
             It's more effective if the character normally speaks in an average or educated way.</p>
@@ -1054,11 +1057,11 @@ function TheNextWords() {
             paeodophiles evidently just don't happen in her home town.</p>
           <p>Don't overdo it – these techniques shouldn't hit the reader in the face and cause them to read the sentence twice.</p>
 
-          <h3>18.3.2 	When to ‘tell' rather than ‘show'</h3>
+          <h3 id="18-3-2-when-to-tell-rather-than-show">18.3.2 	When to ‘tell' rather than ‘show'</h3>
           <p>You hear the rule about ‘show don't tell'. You know when to ‘show' (always). But this raises a good question: when should you
             ‘tell'? I don't have an exhaustive rulebook for when telling is better. But I have some examples:</p>
 
-          <h5>I. Jump in Time </h5>
+          <h5 id="i-jump-in-time">I. Jump in Time </h5>
           <p>The characters in this example (Phineas – “Finny” – and main character, Gene) are school kids at a party “in a kind of sun porch” with
             teacher ‘Mr Patch-Withers':
             <FootnoteRef number={34} text={`JOHN KNOWLES,\nA Separate Peace.`} /></p>
@@ -1125,14 +1128,14 @@ function TheNextWords() {
           <p>Therefore, you can ‘tell' information rather than show it if you want to suggest a character has stood around not really doing anything, just thinking.
             This is effective for breaking up or differentiating important ‘showing' scenes.</p>
 
-          <h5>II. Cut the reader off from ‘other' characters </h5>
+          <h5 id="ii-cut-the-reader-off-from-other-characters">II. Cut the reader off from ‘other' characters </h5>
 
           <p>In the short story, ‘The Way of the Cross,' by Daphne Du Maurier, a number of misfortunes happen to various characters while visiting Jerusalem.
             Meanwhile, the grandson of one of them, gets extended introspection as he imagines what Jesus's life was like, conveying how oblivious he is to the others' trouble.
             Rather than ‘show' the kid pretending to be Jesus and quoting Jesus, the narrative instead restricts itself to the kid's thoughts,
             this interiority cuts us off from the other characters and prevents us from knowing how much time is passing relative to the other characters'
             thereby creating suspense for when the kid finds out.</p>
-          <h5>III. Deny reader alternate interpretations </h5>
+          <h5 id="iii-deny-reader-alternate-interpretations">III. Deny reader alternate interpretations </h5>
           <p>Telling is more appropriate where you want to convey how unavoidably obvious an observation is, e.g.</p>
 
           <div className="quote-box">
@@ -1147,12 +1150,12 @@ function TheNextWords() {
             description but its tied to the 'shattered' 'telling' description -- merely elaborating what being shattered looks like for Sanita, rather than allowing
             us to interpret her expression for ourselves. </p>
 
-          <h3>18.3.3 	The ‘Triangle'</h3>
+          <h3 id="18-3-3-the-triangle">18.3.3 	The ‘Triangle'</h3>
           <p>Where a character gets in an argument (particularly involving a conflict of values/beliefs), it's more dynamic to subsequently bounce the character
             over to a ‘support person' in a ‘debrief' scene to ‘make sense' of the argument that's just occurred, to allow a different opinion. </p>
           <p>An outside third person, who doesn't easily side with either character can prevent the argument being interpreted as an ‘either/or' thing.</p>
 
-          <h4>Example: </h4>
+          <h4 id="example-3">Example: </h4>
 
           <div className="custom-box">
             <p>X believes in abortion, Y does not. They argue. Subsequently, X hangs out with Z, who holds a more mediate position on abortion (sometimes okay,
@@ -1162,11 +1165,11 @@ function TheNextWords() {
           <p>In real life, some people withdraw following an argument, but that's not dynamic or interesting in a story, which should limit ‘narrative downtime'.
             You can compromise by having X retreat somewhere and happen to bump into someone.</p>
 
-          <h3>18.3.4 	Deliberately awkward sentences: </h3>
+          <h3 id="18-3-4-deliberately-awkward-sentences">18.3.4 	Deliberately awkward sentences: </h3>
           <p>Sometimes you can break the above rule of invisibility (see: 13.2.5) and deliberately flout good English for a particular effect. See this example
             (Hemingway – who else?) the context for this is that the characters are driving in a car which struggles to get up a hill:</p>
 
-          <h5>Example #1: Bad Grammar: </h5>
+          <h5 id="example-1-bad-grammar">Example #1: Bad Grammar: </h5>
           <div className="quote-box">
             <p> <i>The woods were gone; the road had left the river to climb; the radiator was boiling; the young man looked annoyedly
               and suspiciously at the steam and rusty water; the engine was grinding, with both Guy's feet on the first-speed pedal, up and up, back and forth and up,
@@ -1180,7 +1183,7 @@ function TheNextWords() {
             Similarly, there is a sense of relief once the prose returns to the usual straightforward style afterwards.</p>
           <p>Here's another example, not breaking good grammar, but deliberately reading awkwardly:</p>
 
-          <h5>Example #2: Awkward prose: </h5>
+          <h5 id="example-2-awkward-prose">Example #2: Awkward prose: </h5>
           <div className="quote-box">
             <p> <i>She didn't say anything. He was wearing blue jeans, a black leather jacket zipped to his throat,
               a long red wool scarf around his neck, and a Dodgers baseball cap. It was too hot a day for the leather jacket and scarf. She didn't
@@ -1193,7 +1196,7 @@ function TheNextWords() {
             being trailed by an odd and overly enthusiastic man, and the sentence ‘intrudes' into the paragraph the way the man ‘intrudes' into the woman's space,
             evoking the sense of awkwardness and disquiet the woman feels.</p>
 
-          <h5>Example #3: Irony </h5>
+          <h5 id="example-3-irony">Example #3: Irony </h5>
           <p>Bad grammar can be used to communicate humour or facetiousness, teasing, or otherwise that the speaker is not being serious, e.g.</p>
           <div className="custom-box">
             <p> <i>“You're actually kind of beautiful/smart [etc].”    </i></p>
@@ -1202,26 +1205,26 @@ function TheNextWords() {
           <p>The above phrasing could communicate sarcasm, because the qualifier (‘kind of') mitigates the compliment.
             This is also less obnoxious than the usual, tired technique of expressing sarcasm by italics.</p>
 
-          <h3>18.3.5 	Projection  </h3>
+          <h3 id="18-3-5-projection">18.3.5 	Projection  </h3>
           <p>People tend to interpret the traits onto others which they fear most in themselves; this is a psychological phenomenon called 'projection.'
             This can direct what details your protagonist notices and/or minimises (i.e. which ones you describe and in what way). </p>
 
-          <h3>18.3.6 	Protestation</h3>
+          <h3 id="18-3-6-protestation">18.3.6 	Protestation</h3>
           <p>People also tend to overstate the opposite of what they think if the truth makes them uncomfortable -- the Shakespearean 'Doth protest too much' syndrome.</p>
 
-          <h3>18.3.7 	Take my Word for It</h3>
+          <h3 id="18-3-7-take-my-word-for-it">18.3.7 	Take my Word for It</h3>
           <p>If you want to create a sense of alienation from a character, have them describe something without showing it, or, even more blatantly,
             omit description at the time the thing allegedly occurred, and then have the character assert that it occurred at the time. </p>
           <p>For example, in the Haunting of Hill House, the protagonist asserts that she saw some figurines move in her peripheral vision.
             However, at the time this allegedly occurred, it was not described, or 'shown' to us. This effects distance between us and the protagonist's POV,
             suggesting she may be going crazy.</p>
 
-          <h3>18.3.8 	The Periodic Sentence  </h3>
+          <h3 id="18-3-8-the-periodic-sentence">18.3.8 	The Periodic Sentence  </h3>
           <p>The Periodic Sentence is a type of sentence structure where the main point of the sentence comes right at the end, so the sentence doesn't
             read as complete/meaningful until you reach the final word. It's a stylistic device for building suspense. You normally hear dramatic
             revelations delivered through periodic sentences. </p>
 
-          <h5>Examples:</h5>
+          <h5 id="examples">Examples:</h5>
 
           <div className="custom-box">
             <p><i>That morning, after the thunder died and the hail stopped, and the bus made it along the rain-slicked roads, we finally got to school.</i></p>
@@ -1232,7 +1235,7 @@ function TheNextWords() {
             <p><i>The reason I acted the way I did, was because I was in love.</i></p>
           </div>
 
-          <h3>18.3.11 	Long Sentences</h3>
+          <h3 id="18-3-11-long-sentences">18.3.11 	Long Sentences</h3>
           <p>Shorter sentences are generally better. And brevity is increasingly desirable as the internet makes people's attention spans shorter.
             But sometimes length may convey something a short sentence cannot. </p>
           <p>Clark provides a guide for using long sentences:</p>
@@ -1245,7 +1248,7 @@ function TheNextWords() {
             <li>Long sentences need more editing than short ones; every word should count.</li>
           </ul>
 
-          <h3>18.3.9 	Superimposition</h3>
+          <h3 id="18-3-9-superimposition">18.3.9 	Superimposition</h3>
           <p>This is a technique for making dialogue, scenes, and more broadly, entire plots, more dynamic, creative, unpredictable and interesting.</p>
           <p>Fiction writing is, obviously, writing about pretend things. Superimposition goes one step further; you're writing pretend things about those pretend things.
             Basically, you're writing one thing as if it were something else (without actually referring to that other thing).</p>
@@ -1269,7 +1272,7 @@ function TheNextWords() {
             The point of the comparison is to make the reader feel like your haunted house is different from all the others they've read.
             Aside from horror, this technique can be used in any genre. You might superimpose a love interest is royalty to get inside the protagonist's adoration of them.</p>
 
-          <h3>18.3.10 	Purposeful Repetition</h3>
+          <h3 id="18-3-10-purposeful-repetition">18.3.10 	Purposeful Repetition</h3>
           <p>9 times out of 10 you don't want your writing to repeat itself. Repetition devalues your writing by oversupply (
                         <Link href="/description#post-11-3" className="text-yellow-400 underline hover:text-yellow-300">
               see 11.3 Information Economy
@@ -1291,7 +1294,7 @@ function TheNextWords() {
           <p>Most commonly, repetition conveys thematic significance. In <i>In ‘The Haunting of Hill House'</i> House' by Shirley Jackson,
             the Shakespearian quote <i>'Journeys end in lovers meeting'</i> is repeated, and at various lengths throughout the story.</p>
 
-          <h3>18.3.11 	Long Sentences</h3>
+          <h3 id="18-3-11-long-sentences-2">18.3.11 	Long Sentences</h3>
           <p>Shorter sentences are generally better. And brevity is increasingly desirable as the internet makes people's attention spans shorter.
             But sometimes length may convey something a short sentence cannot. </p>
           <p>Clark provides a guide for using long sentences:</p>
@@ -1304,7 +1307,7 @@ function TheNextWords() {
             <li>Long sentences need more editing than short ones; every word should count.</li>
           </ul>
 
-          <h3>18.3.12 	Punctuating a Moment</h3>
+          <h3 id="18-3-12-punctuating-a-moment">18.3.12 	Punctuating a Moment</h3>
           <p>This tip comes from David Carroll:
             <FootnoteRef number={38} text={`DAVID CARROLL,\nA Manual of Writer's Tricks.`} />
           </p>
@@ -1313,26 +1316,26 @@ function TheNextWords() {
           </div>
           <p>The ‘moment' may only last a sentence.</p>
 
-          <h3>18.3.14 	Literalize Metaphors</h3>
+          <h3 id="18-3-14-literalize-metaphors">18.3.14 	Literalize Metaphors</h3>
           <p>You can build scenes and events from making literal metaphors; here's a really obvious example that you shouldn't actually use:</p>
 
-          <h4>Metaphor:</h4>
+          <h4 id="metaphor">Metaphor:</h4>
           <div className="custom-box">
             <p><i>My mother and father fought all the time, leaving me to pick up the pieces afterwards.</i></p>
           </div>
 
-          <h4>Literal:</h4>
+          <h4 id="literal">Literal:</h4>
           <div className="custom-box">
             <p><i>My mother picked up the figurine on the mantel and threw it at my father. It missed and crashed against the wall.
               I got down and began sweeping up the pieces.</i></p>
           </div>
 
-          <h3>18.3.13 	Breaking Grammar</h3>
+          <h3 id="18-3-13-breaking-grammar">18.3.13 	Breaking Grammar</h3>
           <p>As to writing proscriptions: generally, never say never. Breaking a writing rule is always a choice at the discretion of the writer.
             There are reasons for, reasons against. You have to be smart enough to know the difference. Dreyer  provides exceptions to a list of common writing rules:
             <FootnoteRef number={39} text={`BENJAMIN DREYER,\nDreyer's English.`} /></p>
 
-          <h5>1. Never Begin a Sentence with 'And' or 'But' </h5>
+          <h5 id="1-never-begin-a-sentence-with-and-or-but">1. Never Begin a Sentence with 'And' or 'But' </h5>
           <p>Words like 'and' and 'but' are called 'conjunctions,' and the reason for this rule is because these words are designed to connect
             sentences or ideas from a previous sentence. If you start with a conjunction, it doesn't connect to anything.</p>
           <p>But, start with a conjunction and you may give a sentence a slightly different feeling; maybe humourous, like a punchline, or solemnity;
@@ -1340,20 +1343,20 @@ function TheNextWords() {
             expectations, or convey a reversal of structure, or fortune. Generally you may want to split up connected ideas to convey the ideas, while similar,
             are different, or the things should be together -- should be expected to be together -- but are not. </p>
 
-          <h5>2. Never Split an Infinitive </h5>
+          <h5 id="2-never-split-an-infinitive">2. Never Split an Infinitive </h5>
           <p>A split infinitive is where an adverb is placed between the 'to' and the verb, e.g. 'To boldly go' (instead of 'to go boldly') or
             'to casually walk' (instead of 'to walk casually') or 'to gently push' (instead of 'to push gently').</p>
           <p>Sometimes a split infinitive reads better. If it does, go confidently with it.</p>
 
-          <h5>3. Never End a Sentence with a Preposition </h5>
+          <h5 id="3-never-end-a-sentence-with-a-preposition">3. Never End a Sentence with a Preposition </h5>
           <p>Prepositions are words which create a relationship with a noun, like: as, at, by, for, from, of.</p>
           <p>Generally, ending on a preposition will make your sentence weaker, or sound less literate, but may sound better in exceptional cases,
             such as to convey bluntness, forwardness, or casualness, e.g. "So where are you from?"</p>
 
-          <h5>4. Contractions aren't allowed in formal writing </h5>
+          <h5 id="4-contractions-aren-t-allowed-in-formal-writing">4. Contractions aren't allowed in formal writing </h5>
           <p>Maybe this was the case in William Strunk's time, but this rule is becoming more obselete by the day. </p>
 
-          <h5>5. The Passive Voice Is to Be Avoided </h5>
+          <h5 id="5-the-passive-voice-is-to-be-avoided">5. The Passive Voice Is to Be Avoided </h5>
           <div className="custom-box">
             <p><i>"The floors were swept, the beds made, the rooms aired out."</i></p>
           </div>
@@ -1367,7 +1370,7 @@ function TheNextWords() {
           <p>However, passive voice is fine if <i>"the point of interest is the cleanness of the house and not the identity of the cleaner."</i>
             <FootnoteRef number={40} text={`BENJAMIN DREYER,\nDreyer's English.`} /></p>
 
-          <h5>6. Sentence Fragments. They're Bad </h5>
+          <h5 id="6-sentence-fragments-they-re-bad">6. Sentence Fragments. They're Bad </h5>
           <p>Sometimes sentence fragments convey something -- abrupt, paramount, solemn, busy -- that would be lost in a properly formed sentence.
             Here's an example:</p>
 
@@ -1382,7 +1385,7 @@ function TheNextWords() {
               <FootnoteRef number={41} text={`CHARLES DICKENS,\nBleak House.`} /></p>
           </div>
 
-          <h5>7. A Person Must Be a 'Who' </h5>
+          <h5 id="7-a-person-must-be-a-who">7. A Person Must Be a 'Who' </h5>
           <p>When you place a ‘that' after a noun, you objectify it, alternatively, a ‘who' after a noun personifies it.</p>
           <ul className="bullets">
             <li>‘The tree that was chopped down yesterday,' not ‘The tree who was chopped down yesterday,'
@@ -1398,22 +1401,22 @@ function TheNextWords() {
           </p>
           <p>Use of 'that' here could imply:</p>
 
-            <h4>(1) Dislike:</h4> <p>The speaker doesn't like representatives  of the tax department;</p>
-            <h4>(2) Importance:</h4> <p>The man's status in tax is more important to the story than his status as a person;</p>
-            <h4>(3) Anonymity:</h4> <p>the man's status as a person is unconfirmed, i.e. the speaker is mistaken that there was actually a person</p>
+            <h4 id="1-dislike">(1) Dislike:</h4> <p>The speaker doesn't like representatives  of the tax department;</p>
+            <h4 id="2-importance">(2) Importance:</h4> <p>The man's status in tax is more important to the story than his status as a person;</p>
+            <h4 id="3-anonymity">(3) Anonymity:</h4> <p>the man's status as a person is unconfirmed, i.e. the speaker is mistaken that there was actually a person</p>
 
-          <h5>8. 'None' is Singular </h5>
+          <h5 id="8-none-is-singular">8. 'None' is Singular </h5>
           <p>You should refer to individuals as ‘none' not the groups they belong to. For instance, a single member of a single group says,
             ‘None of us is going to let you pass,' not ‘None of us are going to let you pass,' as they are referring to the group as a single entity, i.e.
             ‘no one in this group...'</p>
           <p>But if there are multiple groups, of which your individual is a member of one group, they would say ‘None of us are going to let you pass'
             not ‘none of us is going to let you pass,' as they are referring to the groups in plural, i.e. ‘no one from any of these groups…'</p>
 
-          <h5>9. ‘Whether' mustn't be accompanied by ‘Or Not' </h5>
+          <h5 id="9-whether-mustn-t-be-accompanied-by-or-not">9. ‘Whether' mustn't be accompanied by ‘Or Not' </h5>
           <p>This is a pedantic rule which ignores the fact that many sentences require the added ‘or not' to work.
             But if you delete the ‘or not' and your sentence still makes sense, that's fine.</p>
 
-          <h5>10. Never Introduce a List with ‘Like' </h5>
+          <h5 id="10-never-introduce-a-list-with-like">10. Never Introduce a List with ‘Like' </h5>
           <p>Form dictates you replace the ‘like' with ‘such as.' But this is a pedantic departure from how people use language in real life.</p>
 
           <hr /> {/* ---------------------------------------------------------*/}
@@ -1449,8 +1452,10 @@ function TheNextWords() {
           <hr /> {/* ---------------------------------------------------------*/}
           <h1 id="post-next-comments" className="text-base text-llBlue bg-bootstrapDark p-4">Leave a Comment</h1>
 
-          <CommentForm />
-          <CommentList />
+          <div data-pagefind-ignore className="contents">
+            <CommentForm />
+            <CommentList />
+          </div>
 
           {/* Back to Top Link */}
           <div className="mt-6 text-right">

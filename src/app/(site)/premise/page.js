@@ -1,9 +1,12 @@
-// src/app/premise.js
+// src/app/(site)/premise.js
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
 import FootnoteRef from '../../../components/FootnoteRef';
 import premiseBanner from '../../assets/premisebanner.jpg';
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/premise");
 
 function Premise() {
   return (
@@ -35,7 +38,7 @@ function Premise() {
 
           <p>The premise is the essence of your plot. You should be able to sum up your story in one sentence. If you can't, you will be unable to pitch your story in an intention-grabbing way.</p>
 
-          <h3>2.1.1 	Difference between Premise and Plot</h3>
+          <h3 id="2-1-1-difference-between-premise-and-plot">2.1.1 	Difference between Premise and Plot</h3>
           <p>By contrast, your plot is a little more detailed; it suggests a beginning, middle and end. Unlike premises, plots contain <u>goals</u> (forces of progression) and <u>obstacles</u> (forces of regression).</p>
           <p>Consider which of the following premises constitute a plot:</p>
 
@@ -67,7 +70,7 @@ function Premise() {
 
           <p>The above give the main characters a direction, a goal. You suggest, of the infinite possibilities which spring from the idea (time travel, wizardry, alien invasion, etc) which angle you are going for, which tells your reader what your story is actually about. </p>
 
-          <h3>2.1.2 X in Y</h3>
+          <h3 id="2-1-2-x-in-y">2.1.2 X in Y</h3>
           <p>A quick formula for generating a basic plot is putting X character in Y situation — this has the bonus of creating a protagonist as well. The situation (or location) should act as a foil for the character, emphasizing the character's traits and increasing conflict. This is a great starter for short stories.</p>
           <p>Examples:</p>
 
@@ -88,7 +91,7 @@ function Premise() {
           <p>Note this method doesn't work if your protagonist is an 'everyman' or ordinary person in an abnormal situation — in that case, the plot is the abnormal situation. But here, like Yin and Yang, the plot is a combination of the protagonist and the situation — you can't subtract or replace either. For instance, you can't switch Carrie in Carrie with any of the other kids, because her timid, agreeable, repressive nature builds the conflict, however you could switch Harry Potter with another kid in Harry Potter, because his personality doesn't build the conflict (outside events do).</p>
           <p>Compare with a story which is not 'X in Y' — Jurassic Park by Michael Crichton. You can put any characters in a living Dinosaur Park and it'll be interesting seeing them try to survive. Also goes for any story with a survival element (e.g. Lord of the Flies by William Golding, Arena by Matthew Reilly, The Hunger Games by Suzanne Collins).</p>
 
-          <h3>2.1.3 A Bridge Too Far</h3>
+          <h3 id="2-1-3-a-bridge-too-far">2.1.3 A Bridge Too Far</h3>
           <p>An idea related to X in Y is to give your protagonist special capability, knowledge or experience, and put them in a situation which requires them to use that capability, knowledge or experience, but seems to be a little above their abilities.</p>
 
           <hr /> {/* ---------------------------------------------------------*/}
@@ -208,7 +211,7 @@ function Premise() {
           <p>This is where the challenges and obstacles (above) come in: You want to continually ask 'what if' to generate the most interesting scenarios. For instance, what if the alien prince/princess realised the protag retained feelings for the ex, jealously abducted the ex to be put to death? What if the protag loved the alien planet and the alien prince/princess better than Earth and the ex, but every visit to its toxic atmosphere harmed the protag. What if the alien prince/princess impregnated protag? What if it looked like protag had a chance with ex again, but ex was killed? What if protag had to choose between ex and the alien planet/princess/prince? What if the alien prince/princess had protag turned into an alien? What if Earth waged war on the aliens, and protag had to choose a side?</p>
           <p>Notice the above questions centre on the relationships. In this plot, that's where the interest lies because it's the encouragement — the thing pushing the protagonist on. If you want to run a different kind of 'what if' like 'what if the aliens threaten to blow up the planet' you need to tie it into the protag's incentives, for instance, this makes protag comply with aliens' demands because if planet blew up, ex would die. But if protag doesn't like ex anymore, it's not a good plot point because saving the world at large gives no direct connection for the reader to relate to, particularly if protag has a surrogate home — the alien planet — to remain on. So you can see how important former encouragement is for subsequent events.</p>
 
-          <h3>2.3.1 Start Big</h3>
+          <h3 id="2-3-1-start-big">2.3.1 Start Big</h3>
           <p>When using an E Chain, once you have brainstormed multiple possible stories and you're figuring out which brainstormed scenes to pursue (and which to abandon), prioritize your biggest scenes, or most interesting scenes.</p>
 
           <hr /> {/* ---------------------------------------------------------*/}
@@ -217,7 +220,7 @@ function Premise() {
           <p>In basic form, a novel is where you tell the reader 'stick around for the next 200 pages and something excellent will happen.' Why not save the reader time and condense your story into a short story, 3000 words ending with something excellent? Or, why not just tell the reader the 'excellent' thing immediately? Why go to the bother?</p>
           <p>The novel must be something more: generally every 3000 words something good is happening (a 'live issue'), and by the end, something excellent has happened (the climax).</p>
 
-          <h3>2.4.1 	What is a 'Live issue'?</h3>
+          <h3 id="2-4-1-what-is-a-live-issue">2.4.1 	What is a 'Live issue'?</h3>
           <p>What is the aforementioned 'something good' that litters the story? Answer: a 'live issue'.</p>
           <p>A live issue is a plot element which raises an issue that demands resolution. It's a plot detail that causes the reader to ask questions and demand answers (who, what, when, where, why, how).</p>
 
@@ -247,7 +250,7 @@ function Premise() {
           <p>Sphere by Michael Crichton,
             <FootnoteRef number={6} text={<><em>Sphere</em>, Universal Pictures, (1998). Based on the novel by <span className="uppercase font-bold text-yellow-400">MICHAEL CRICHTON</span>.</>} />
             is a good example of a plot structured with live issues. The main plot issue is: What is the Sphere? Wisely, the novel does not limit itself that question. Each chapter raises a new question/s to continue to feed the reader's interest and reward their continued reading. Examples of live issues raised throughout:</p>
-          <h3>2.4.2 	Examples of live issues</h3>
+          <h3 id="2-4-2-examples-of-live-issues">2.4.2 	Examples of live issues</h3>
 
           <div className="custom-box">
             <ol>
@@ -292,7 +295,7 @@ function Premise() {
 
           <p>Levin is also great at resolving his issues; or <i>not</i> resolving them. His thriller The Stepford Wives is a lesson in the economy of suspense; he only gives you the threadbare information to get the gist of what's going on, without outright telling you, and like Crichton, leaves specific details unexplained at the end.</p>
 
-          <h3>2.4.3 	...And Foreclosure</h3>
+          <h3 id="2-4-3-and-foreclosure">2.4.3 	...And Foreclosure</h3>
           <p>If you raise issues, you must give them satisfying closure. Generally, this means, if you raised questions, you must provide answers, and if you make promises you must deliver.</p>
           <p>Exceptions: Note, in the 'Sphere' example above, I mentioned some issues were raised and left unanswered. For instance, one of these issues was, at any one time, precisely who is acting under the influence of the Sphere — by the end of the story, as long as it's revealed how the Sphere works on the characters generally, we don't need to know who was specifically affected at all times — it would be interesting to know, but not necessary.</p>
           <p>This was acceptable, as certain exceptions applied, e.g.</p>
@@ -304,7 +307,7 @@ function Premise() {
             <li>No answer would have been more effective than leaving the reader to wonder (i.e. the 'closed door' rule)  </li>
           </ol>
 
-          <h3>2.4.4 	Turning Dead Issues Into Live Issues</h3>
+          <h3 id="2-4-4-turning-dead-issues-into-live-issues">2.4.4 	Turning Dead Issues Into Live Issues</h3>
           <p>INSERT STUFF HERE</p>
 
           <hr /> {/* ---------------------------------------------------------*/}
@@ -340,8 +343,10 @@ function Premise() {
           <hr /> {/* ---------------------------------------------------------*/}
           <h1 id="post-premise-comments" className="text-base text-llBlue bg-bootstrapDark p-4">Leave a Comment</h1>
 
-          <CommentForm />
-          <CommentList />
+          <div data-pagefind-ignore className="contents">
+            <CommentForm />
+            <CommentList />
+          </div>
 
           {/* ------------------------------------------------- end --------------------------------------------- */}
 

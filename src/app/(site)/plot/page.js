@@ -1,4 +1,4 @@
-// src/app/plot.js
+// src/app/(site)/plot.js
 import Link from "next/link";
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
@@ -8,6 +8,9 @@ import Image from "next/image";
 import threeRt from '../../assets/3rt.jpg';
 import crossArrow from '../../assets/crossarrow.jpg';
 import chiasticStructure from '../../assets/chiasticStructure1.png';
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/plot");
 
 function Plot() {
   return (
@@ -81,7 +84,7 @@ function Plot() {
 
           <p>McKee strongly advises writers not to start writing plots (2) — (4) until they've mastered the Archplot. This is because the other plots are subversions of the Archplot; they take its elements and alter or challenge or remove them. You can't do that effectively unless you're highly familiar and confident with use of those elements in the first place. In other words, you must pass the foundation course (the Archplot) before you can move on to the advanced course (Miniplot, Antiplot and Nonplot).</p>
 
-          <h3>3.2.1 	Archplot</h3>
+          <h3 id="3-2-1-archplot">3.2.1 	Archplot</h3>
           <p>Your standard kind of story.</p>
           <p>Typified by:</p>
 
@@ -99,7 +102,7 @@ function Plot() {
             <FootnoteRef number={3} text={<><em>Star Wars</em>, Lucasfilm Ltd., (1977).</>} />
           </p>
 
-          <h3>3.2.2 	Miniplot</h3>
+          <h3 id="3-2-2-miniplot">3.2.2 	Miniplot</h3>
           <p>Typified by:</p>
           <ul className="bullets">
             <li>Minimalism;</li>
@@ -116,7 +119,7 @@ function Plot() {
             <FootnoteRef number={4} text={<><em>Lost in Translation</em>, Focus Features, (2003).</>} />
           </p>
 
-          <h3>3.2.3 	Antiplot</h3>
+          <h3 id="3-2-3-antiplot">3.2.3 	Antiplot</h3>
 
           <p>Typified by:</p>
 
@@ -130,7 +133,7 @@ function Plot() {
             <FootnoteRef number={5} text={<><em>Seinfeld</em>, Castle Rock Entertainment, (1989–1998).</>} />
           </p>
 
-          <h3>3.2.4 	Nonplot</h3>
+          <h3 id="3-2-4-nonplot">3.2.4 	Nonplot</h3>
           <p>The Nonplot is basically is where there isn't a clear, satisfying conclusion to the events.</p>
           <p>Typified by:</p>
 
@@ -169,7 +172,7 @@ function Plot() {
 
           <p>There's another dimension to this structure, two intertwining forces: the hero's tangible goal (what he wants), and his spiritual goal (what he needs). For instance, the hero may be chased by a monster (tangible goal = to survive), realising that this means his mentor has failed to protect him from it (spiritual goal = security, trust). As the monster closes in, the hero's awful realisation crystallizes. The hero must ditch the defective belief (that mentor will protect him) to attain the spiritual goal, effecting his transformation (from dependent to self-sufficient), allowing him to ditch the monster, and gain the tangible goal.</p>
 
-          <h3>3.4.1 	Sub-Plots</h3>
+          <h3 id="3-4-1-sub-plots">3.4.1 	Sub-Plots</h3>
           <p>Sub-plots are not only conceptually plots in miniature, they also resemble them in form. They have their own Act structure, Inciting Incidents, and climaxes. However, a sub plot may comprise of a single Act, or more. You can have multiple subplots, and they can overlap. You can also retire subplots for periods at a time, only to resolve them much later. Climaxes for sub-plots and the main plot can also happen in the same scene, e.g. the protagonist defeats the villain (climax of main plot) and by doing so, wins object of affection's love (climax of subplot).</p>
           <p>McKee
             <FootnoteRef number={9} text={`ROBERT MCKEE,\nStory: Substance, Structure, Style and the Principles of Screenwriting.`} />
@@ -204,7 +207,7 @@ function Plot() {
 
           <p>To ensure the turn is diametric, each time your protagonist makes a turn, work out where your protagonist is (their current position) and where they appear to be heading (their direction, motivation, goals, objectives), and either flip it, or contrast it in some major way.</p>
 
-          <h3>3.5.1 	Doubling: 'Doppelgängers and 'Flips'</h3>
+          <h3 id="3-5-1-doubling-doppelgangers-and-flips">3.5.1 	Doubling: 'Doppelgängers and 'Flips'</h3>
           <p>For instance, a protagonist police officer may be framed for a crime, prosecuted by the police force, and get sentenced to prison, where he befriends some of the prison inmates. Previously he saw the police as good, and the prison inmates as bad, but after the right angle turn (he gets convicted for a crime) he begins to see the police as bad and prison inmates as good.</p>
           <p>A 'doppleganger' is where that character, setting, or story element remains the same, but is duplicated, and the double is contrastingly different, if not entirely the opposite (like the 'good twin, evil twin' cliché).</p>
           <p>For instance, a character finds a portal to a fantasy world, which contain vague doubles of their real world counterparts (the Wizard of Oz
@@ -213,32 +216,32 @@ function Plot() {
           <p>The double is a concept related specifically to right-angle turn plots (right angles bestow double status), compared to a foil who is not necessarily a double, nor do they require a right-angle to exist. A double's existence is predicated on their 'twin' — apart from which, they don't really have a reason to exist. Whereas, a foil isn't dependent on its partner, rather, its traits have been adjusted to maximize contrast with another character.</p>
           <p>In both cases, the effect is to give the protagonist a new perspective.</p>
 
-          <h3>3.5.2 	Examples of Three Right Angle Turns</h3>
+          <h3 id="3-5-2-examples-of-three-right-angle-turns">3.5.2 	Examples of Three Right Angle Turns</h3>
           <p>To illustrate the concept in its entirety I'll use the examples of two very different stories: Beauty and the Beast,
             <FootnoteRef number={12} text={<><em>Beauty and the Beast</em>, Walt Disney Pictures, (1991).</>} />
             and The Shawshank Redemption.
             <FootnoteRef number={13} text={<><em>The Shawshank Redemption</em>, Columbia Pictures, (1994). Based on the novella <em>Rita Hayworth and Shawshank Redemption</em> by <span className="uppercase font-bold text-yellow-400">STEPHEN KING</span>, from the collection <em>Different Seasons</em>, (1982).</>} />
           </p>
 
-          <h5>#1 Beauty and the Beast</h5>
+          <h5 id="1-beauty-and-the-beast">#1 Beauty and the Beast</h5>
 
           <div className="custom-box">
 
-            <h4>Act 1</h4>
+            <h4 id="act-1">Act 1</h4>
             <ol className="numbered">
               <li><span className="bg-yellow">[Protagonist's starting position]</span> Country village</li>
               <li><span className="bg-llllBlue">[Protagonist's direction]</span> dreams of fairytale romance in some distant location with prince.</li>
               <li><u>Act 1 right angle:</u> <span className="bg-volt">[New position]</span> Scary castle with monster.</li>
             </ol>
 
-            <h4>Act 2</h4>
+            <h4 id="act-2">Act 2</h4>
             <ol className="numbered">
               <li><span className="bg-yellow">[Position]</span> Captive of monster in scary castle</li>
               <li><span className="bg-llllBlue">[Protagonist's direction]</span> dreams of fairytale romance in some distant location with prince.</li>
               <li><u>Act 2 right angle:</u> <span className="bg-volt">[New position]</span> Falling in love with monster.</li>
             </ol>
 
-            <h4>Act 3:</h4>
+            <h4 id="act-3">Act 3:</h4>
             <ol className="numbered">
               <li><span className="bg-yellow">[Position]</span> Falling in love with monster.</li>
               <li><u>Act 3 right angle:</u> <span className="bg-volt">[New position]</span> Monster is not a monster but prince.</li>
@@ -246,22 +249,22 @@ function Plot() {
             </ol>
           </div>
 
-          <h5>#2 The Shawshank Redemption:</h5>
+          <h5 id="2-the-shawshank-redemption">#2 The Shawshank Redemption:</h5>
           <div className="custom-box">
-            <h4>Act 1</h4>
+            <h4 id="act-1-2">Act 1</h4>
             <ol className="numbered">
               <li><span className="bg-yellow">[Protagonist's starting position]</span> Protagonist's wife cheating on him </li>
               <li><span className="bg-llllBlue">[Protagonist's direction]</span> possibly leave her, try to get her back, or get revenge.</li>
               <li><u>Act 1 right angle:</u> <span className="bg-volt">[New position]</span> Scary castle with monster.</li>
             </ol>
 
-            <h4>Act 2: </h4>
+            <h4 id="act-2-2">Act 2: </h4>
             <ol className="numbered">
               <li><span className="bg-yellow">[Position]</span> protagonist in prison, lowest standing on the prison's social hierarchy, not coping  </li>
               <li><span className="underline">Act 2 right angle:</span> <span className="bg-volt">[New position]</span> protagonist makes friends and gets a better standing </li>
             </ol>
 
-            <h4>Act 3: </h4>
+            <h4 id="act-3-2">Act 3: </h4>
             <ol className="numbered">
               <li><span className="bg-yellow">[Position]</span> Protagonist coping in prison  </li>
               <li><span className="underline">Act 3 right angle:</span> <span className="bg-volt">[New position]</span> Protagonist escapes prison </li>
@@ -269,7 +272,7 @@ function Plot() {
             </ol>
           </div>
 
-          <h3>3.5.3 	Sub- Three Right Angle Turns</h3>
+          <h3 id="3-5-3-sub-three-right-angle-turns">3.5.3 	Sub- Three Right Angle Turns</h3>
           <p>Beauty and the Beast is the poster child for the right-angle turn structure, and provides yet more examples. One example is in song themes. The songs 'Belle', 'Be Our Guest' and 'Kill the Beast' are all about belonging and exclusion (the remaining song) :</p>
 
           <div className="custom-box">
@@ -319,7 +322,7 @@ function Plot() {
             className="w-full max-w-sm h-auto my-6 mx-auto"
           />
 
-          <h3>3.6.1 	Sub-Chiastic Structure</h3>
+          <h3 id="3-6-1-sub-chiastic-structure">3.6.1 	Sub-Chiastic Structure</h3>
           <p>As plots may contain sub-plots, chiastic structures may contain sub-chiastic structures. To do this, take one of the items on your list of elements, e.g. from above: 'G: Flood announced.' Then insert a minor chiastic structure after, before progressing to the next item, e.g.</p>
 
           <div className="p-3 mb-3 rounded custom-light-box bg-white text-sm font-rubik">
@@ -353,31 +356,31 @@ function Plot() {
 
           <h2 id="post-plots-with-problems">3.7: Plots with Problems</h2>
 
-          <h3>3.7.1 	P.R.O.B.L.E.M</h3>
+          <h3 id="3-7-1-p-r-o-b-l-e-m">3.7.1 	P.R.O.B.L.E.M</h3>
           <p>Bork
             <FootnoteRef number={15} text={`ERIK BORK,\nThe Idea: The Seven Elements of a Viable Story for Screen, Stage or Fiction.`} />
             says at the heart of any story is a problem, which need to have seven characteristics, (a little too conveniently) creating the acronym PROBLEM:</p>
 
           <div className="custom-box">
-            <h4>Punishing</h4>
+            <h4 id="punishing">Punishing</h4>
             <p>It's long (lasts the whole story), every scene is spent trying to solve the problem. It may be complicated or get more complicated as the story goes on.</p>
 
-            <h4>Relatable</h4>
+            <h4 id="relatable">Relatable</h4>
             <p>Easy to identify with the problem on a human level. We care about the character's struggle, we stay invested.</p>
 
-            <h4>Original</h4>
+            <h4 id="original">Original</h4>
             <p>Something about the story is fresh and new, even if fits in conventional storytelling or genre. There is a spark of uniqueness to the idea or the way it's told.</p>
 
-            <h4>Believable</h4>
+            <h4 id="believable">Believable</h4>
             <p>It easy to accept or understand the problem, and feels real, seems driven by identifiable wants, needs and behaviour.</p>
 
-            <h4>Life-Altering</h4>
+            <h4 id="life-altering">Life-Altering</h4>
             <p>The mission to resolve the problem is of huge importance to the charaters. If the problem isn't solved, life will be unthinkably worse for them. Something critical or primal is at stake. If the problem is solved, things will be much better.</p>
 
-            <h4>Entertaining</h4>
+            <h4 id="entertaining">Entertaining</h4>
             <p>The problem-solving process is fun to read and creates the desired emotional responses in the reader.</p>
 
-            <h4>Meaningful</h4>
+            <h4 id="meaningful">Meaningful</h4>
             <p>The reader comes away feeling that value has been added to their life, the story was worthwhile and resonates with them beyond the time spent reading it.</p>
           </div>
 
@@ -385,7 +388,7 @@ function Plot() {
 
           <p>Knowing the story's central problem gives you a head-start to writing the logline.</p>
 
-          <h3>3.7.2 	Bork's Story Problems</h3>
+          <h3 id="3-7-2-bork-s-story-problems">3.7.2 	Bork's Story Problems</h3>
           <p>Bork lists eight main types of story problems:</p>
 
           <div className="custom-box">
@@ -401,47 +404,47 @@ function Plot() {
             </ol>
           </div>
 
-          <h3>3.7.3 	Snyder's Story Problems</h3>
+          <h3 id="3-7-3-snyder-s-story-problems">3.7.3 	Snyder's Story Problems</h3>
           <p>Blake Snyder
             <FootnoteRef number={16} text={`BLAKE SNYDER,\nSave The Cat! Strikes Back: More Trouble For Screenwriters To Get Into...And Out Of.`} />
             says all stories centre around one of these 10 problems:</p>
 
           <div className="custom-box">
-            <h4>Monster in the House</h4>
+            <h4 id="monster-in-the-house">Monster in the House</h4>
             <p> Characters are trapped in a confined space with a 'monster' or dangerous entity out to get them.</p>
-            <h4>Golden Fleece</h4>
+            <h4 id="golden-fleece">Golden Fleece</h4>
             <p>The 'quest' myth: a hero goes on a journey in search of something, encountering interesting things or people along the way. Normally, by the end, the hero has undergone a personal transformation.</p>
-            <h4>Out of the Bottle</h4>
+            <h4 id="out-of-the-bottle">Out of the Bottle</h4>
             <p>A wish comes true for the protagonist or they get something akin to magic — for better or worse. Doesn't have to be supernatural (e.g. someone accidentally comes into a fortune). The flipside is the wish ends up being a curse.</p>
-            <h4>Dude with a Problem</h4>
+            <h4 id="dude-with-a-problem">Dude with a Problem</h4>
             <p>An ordinary guy (or girl) finds himself in extraordinary circumstances.</p>
-            <h4>Rites of Passage</h4>
+            <h4 id="rites-of-passage">Rites of Passage</h4>
             <p>Involve characters going through traditional milestone events (school, first relationship, wedding, mid-life crisis, etc)</p>
-            <h4>Buddy Love</h4>
+            <h4 id="buddy-love">Buddy Love</h4>
             <p>Two characters navigating plot problems together. Usually the buddies are opposites or in conflict, but learn to cooperate and appreciate each other.</p>
-            <h4>Whydunnit</h4>
+            <h4 id="whydunnit">Whydunnit</h4>
             <p>Normally detective stories, an exploration of human nature and the dark side of humanity.</p>
-            <h4>The Fool Triumphant</h4>
+            <h4 id="the-fool-triumphant">The Fool Triumphant</h4>
             <p>Involve an underdog, a 'little, silly, and overlooked man' as protagonist, set against a 'big establishment,'' who in the end is the one made the fool of.</p>
-            <h4>Institutionalized</h4>
+            <h4 id="institutionalized">Institutionalized</h4>
             <p>Involves a group as the protagonist (or the protagonist's being indivisibly part of a larger group). The group may be a family, or have no relation other than all being in the same circumstances, e.g. colleagues, or soldiers, or mental patients. The group dynamic is often crazy and self-destructive, the themes relate to identity and the danger of herd mentality.</p>
-            <h4>Superhero</h4>
+            <h4 id="superhero">Superhero</h4>
             <p>The opposite of 'Dude With A Problem' — here, an extraordinary guy in an ordinary world. The person might be good or bad or just different. They don't have to be supernatural.</p>
           </div>
 
-          <h3>3.7.4 	Problems with Plots</h3>
+          <h3 id="3-7-4-problems-with-plots">3.7.4 	Problems with Plots</h3>
           <p>Howard Mittelmark and Sandra Newman list common problems with plots:
             <FootnoteRef number={17} text={`HOWARD MITTELMARK AND SANDRA NEWMAN,\nHow NOT to Write a Novel.`} />
           </p>
 
           <div className="custom-box">
 
-            <h4>I. The Lost Sock</h4>
+            <h4 id="i-the-lost-sock">I. The Lost Sock</h4>
             <p>The plot is too slight or trivial.</p>
             <p>The plot of a story “should be important enough to change someone's life forever.”
               <FootnoteRef number={18} text={`HOWARD MITTELMARK AND SANDRA NEWMAN,\nHow NOT to Write a Novel.`} />
               It should also have broad interest — just because you find something fascinating, doesn't mean the broader public does.</p>
-            <h6>Solutions:</h6>
+            <h6 id="solutions">Solutions:</h6>
 
             <ol className="numbered">
               <li>Ensure your plot revolves around a dilemma involving a 'sex word' (see 6.2 Sex Words);</li>
@@ -449,10 +452,10 @@ function Plot() {
               <li>Make sure character or plot trivia is brief and in the background, not the foreground.</li>
             </ol>
 
-            <h4>II. The Waiting Room</h4>
+            <h4 id="ii-the-waiting-room">II. The Waiting Room</h4>
             <p>The substance of the plot is too long delayed.</p>
             <p>Readers don't want to 'settle into' a story; they want to start from the first sentence.</p>
-            <h6>Solutions:</h6>
+            <h6 id="solutions-2">Solutions:</h6>
 
             <ol className="numbered">
               <li>Start the story as late as possible — i.e. as close as possible to the first important scene;</li>
@@ -460,10 +463,10 @@ function Plot() {
               <li>Remove introspection; suggest thoughts and feelings through behaviour and dialogue;</li>
             </ol>
 
-            <h4>III. The Long Runway</h4>
+            <h4 id="iii-the-long-runway">III. The Long Runway</h4>
             <p>A protagonist's childhood is recounted for no purpose.</p>
             <p>Readers don't need to know everything about your protagonist; only as much necessary for the plot to make sense.</p>
-            <h6>Solutions:</h6>
+            <h6 id="solutions-3">Solutions:</h6>
 
             <ol className="numbered">
               <li>Get rid of childhood memories if the plot makes sense without them;</li>
@@ -471,9 +474,9 @@ function Plot() {
               <li>Explicate your protagonist's character through present action and conflict</li>
             </ol>
 
-            <h4>IV. The Vacation Slide Show</h4>
+            <h4 id="iv-the-vacation-slide-show">IV. The Vacation Slide Show</h4>
             <p>Author substitutes location for story.</p>
-            <h6>Solutions:</h6>
+            <h6 id="solutions-4">Solutions:</h6>
 
             <ol className="numbered">
               <li>Settings should be described only to enrichen or add dimension to the plot;</li>
@@ -482,29 +485,29 @@ function Plot() {
               <li>Ensure description of the setting is not being 'contaminated' by your personal opinion; e.g. words like 'unbelievable' and 'amazing' are suspect.</li>
             </ol>
 
-            <h4>V. The Smoking Gun</h4>
+            <h4 id="v-the-smoking-gun">V. The Smoking Gun</h4>
             <p>The reader is unintentionally mislead by details irrelevant to the plot.</p>
             <p>Readers will assume that significant or interesting elements introduced throughout a story will have a payoff later, otherwise the reader may feel cheated.</p>
-            <h6>Solutions:</h6>
+            <h6 id="solutions-5">Solutions:</h6>
 
             <ol className="numbered">
               <li>Ensure everything in your story furthers the plot.</li>
             </ol>
 
-            <h4>VI. Don't Mind Him</h4>
+            <h4 id="vi-don-t-mind-him">VI. Don't Mind Him</h4>
             <p>A character's problems remain unexplored.</p>
             <p>If characters have their own issues, these need to be resolved.</p>
-            <h6>Solutions:</h6>
+            <h6 id="solutions-6">Solutions:</h6>
 
             <ol className="numbered">
               <li>Address problems with their own plot arcs </li>
               <li>Make sure subplots don't overshadow the main plot; otherwise minimize or remove them. </li>
             </ol>
 
-            <h4>VII. The Deafening Hug</h4>
+            <h4 id="vii-the-deafening-hug">VII. The Deafening Hug</h4>
             <p>The unintended love interest.</p>
             <p>If a protagonist gives the slightest suggestion of flattering another character, the reader will run with it, inferring the protagonist is in love with the character (no matter how absurd or taboo).</p>
-            <h6>Solutions:</h6>
+            <h6 id="solutions-7">Solutions:</h6>
 
             <ol className="numbered">
               <li>Tone down flattering descriptions of characters (particularly physical attributes);</li>
@@ -517,7 +520,7 @@ function Plot() {
 
           <h2 id="post-story-planning">3.8: Story Planning</h2>
 
-          <h3>3.8.1 	Bottom-Up and Top-Down</h3>
+          <h3 id="3-8-1-bottom-up-and-top-down">3.8.1 	Bottom-Up and Top-Down</h3>
           <p>Bottom-up (BU) writing means creating the tiny details first, and organising structure and story later. Top-down (TD) writing the opposite.</p>
           <p>Think of it like building a house: BU means laying the bricks first, working out how big each room will be later. TD means sketching your measurements first, so you know how many bricks you'll need, and exactly where they'll go, before you start laying them.</p>
           <p>A writer who says 'I make it up as I go along' is a BU writer.</p>
@@ -525,21 +528,21 @@ function Plot() {
           <p>Word count Olympics such as 'NaNoWriMo' and Stephen King's method of setting word count quotas fosters bottom up writing, causing top-down writing skill to atrophy. Pretty soon BU and writing are interchangeable and TD is entirely disregarded.</p>
 
           <div className="custom-box">
-            <h4>Example of BU planning:</h4>
+            <h4 id="example-of-bu-planning">Example of BU planning:</h4>
             <p>There'll be a character called Dave Driver. He has a moustache. He wears a suit. He's a detective. He is cynical, but always first into office. A lawyer he used to hate became a barrister and then a judge. The judge slips implied insults in at the detective during court hearings. There are two prisons, one called 'The Small Wolf,' and one called 'The Big Wolf,' — ironically, the former is even worse than the latter. Someone smuggles a pet into the prison but it gets killed in a feud which kicks off a revenge sub-plot. Inmates write secret messages on playing cards and pass them to each other. An accused killer hates the sight of blood, but the prosecutor thinks this is faked. When he was a kid, the prosecutor saw someone drown, but didn't alert anyone to help...etc.</p>
           </div>
 
           <div className="custom-box">
-            <h4>Example of TD Planning:</h4>
+            <h4 id="example-of-td-planning">Example of TD Planning:</h4>
             <p>It'll be a supernatural crime story. In the first Act there'll be a really strange murder. In the second Act the perpetrator is suspected innocent by the unpopular detective, but the body goes missing. In the third Act the detective has to fight the system to prevent the innocent getting executed, and get him out of prison. At the conclusion the victim turns out to be a shapeshifter (or intelligent zombie). The detective fails to prevent execution of the innocent, but he was infected by the zombie anyway, so it's a bittersweet ending as the innocent accepts the execution, but the detective doesn't. In the epilogue, it's implied the execution failed, because the innocent is now a zombie/shapeshifter as well — maybe his body has gone missing from the morgue.</p>
           </div>
 
           <p>BU planning it takes a long time — if at all — to get an entire plot? But in TD planning you end up with a plot outline really quickly.</p>
 
-          <h3>3.8.2 	Word Generation is not Storytelling</h3>
+          <h3 id="3-8-2-word-generation-is-not-storytelling">3.8.2 	Word Generation is not Storytelling</h3>
           <p>Don't get word generation confused with story writing. When you write, making it up as you go along (or start off with BU writing), you're experimenting with idea generation, but you have no story. Remember, from '1.2.3 More than a Series of Events,'' a story is not merely a series of events or details. It has gestalt meaningfulness. The example of BU planning above, is not a story. It's a series of events or details — any one of them can be added or removed without substantive loss or gain. The example of TD planning, above, is a story. You cannot remove any single element without changing the overall meaning.</p>
 
-          <h3>3.8.3 	Plot Pressures</h3>
+          <h3 id="3-8-3-plot-pressures">3.8.3 	Plot Pressures</h3>
           <p>In a game of chess you can never play a completely free game where you can make any move you want. You're always under pressure to some extent by your opponent's moves (as your opponent is constrained by your moves).</p>
           <p>In a story, every character's actions are under narrative pressures, being setting, other characters' actions, general events, etc.</p>
           <p>You want the reader to be convinced your protagonist acted naturally the way they did. In a game of chess, if the opponent's queen is available to you, you take it, unless there is a good reason you don't want to win. This is the same in a story; if certain actions are open to the protagonist, and they don't take them -- and there is no previously established reason why -- your character will not be convincing. They will be seen as a puppet.</p>
@@ -552,44 +555,44 @@ function Plot() {
           <h2 id="post-romance-three-kinds">3.9: Romance: Three Kinds</h2>
           <p>This tip relates not only to romance genre stories but any plot with two love interests (LI) who get together by the end of the story. There are generally three kinds of romances: Pursuit; Revelation, and Conspiracy.</p>
 
-          <h5>(1) Pursuit</h5>
+          <h5 id="1-pursuit">(1) Pursuit</h5>
           <p>The protagonist is in love and spends the story actively pursuing their LI. Usually, the LI either doesn't know the protagonist exists, or doesn't know the 'true' protagonist.</p>
           <p>Plot points should work to keep the LIs as apart as possible, motivating the protagonist to re-double his/her efforts to pursuit. This means putting up obstacles in protagonist's way, and making him/her overcome them.</p>
           <p>The LIs need not be kept physically apart. The protagonist may already be very close to the LI, but have some secret true self they have not revealed to the LI (e.g. a superhero alter ego, or something more subtle). For instance, in tragicomic romance Cyrano de Bergerac, love interests Cyrano and Roxane are frequently together and interacting, but never in a relationship, because both characters hide their true desires from each other.</p>
 
-          <h4>(1.1) Types of Pursuit</h4>
-          <h6>(A) Direct Pursuit</h6>
+          <h4 id="1-1-types-of-pursuit">(1.1) Types of Pursuit</h4>
+          <h6 id="a-direct-pursuit">(A) Direct Pursuit</h6>
           <p>If the plot trajectory is a strict pursuit of the LI, the pursuit is 'direct'. The 'rescue' is the most classic form: the LI (e.g. a princess) is kidnapped, and the protagonist (e.g. a knight) goes to save her. The obstacle may be the physical distance separating the LIs, or a dangerous situation or threat. Once the obstacle has been overcome, mutual union is virtually guaranteed.</p>
 
-          <h6>(B) Pursuit by Proxy</h6>
+          <h6 id="b-pursuit-by-proxy">(B) Pursuit by Proxy</h6>
           <p>The protagonist engages in a pursuit whose reward is not the LI themselves, but a resource which will help the protagonist win the LI. This means there are actually two pursuits: the plot obstacle, and winning the LI. Failing the first does not eliminate the second, but conversely, winning the first does not guarantee the second.</p>
           <p>You have latitude to go for a 'Pixar' ending here; regardless of the obstacle outcome (won or lost) it does not represent the story's ultimate resolution. Instead, the protagonist successfully utilizes the lessons learned in the process to win the love interest in an oblique way. It may be creative, but should seem to be simpler or make more intuitive sense; avoid an oblique victory which completely invents a never before referenced method for winning the LI. The victory should not introduce new story material; it's got to conclude everything that's come before.</p>
 
-          <h4>(1.2) Potential Pitfalls of Pursuit</h4>
-          <h6>(A) The Love Interest is the Obstacle</h6>
+          <h4 id="1-2-potential-pitfalls-of-pursuit">(1.2) Potential Pitfalls of Pursuit</h4>
+          <h6 id="a-the-love-interest-is-the-obstacle">(A) The Love Interest is the Obstacle</h6>
           <p>The obstacle should not be the protagonist's refusal to accept 'no'. Thus, the obstacle should not be the LI his/herself (i.e. his/her dismissal of the protagonist). The LI should never say 'no.'' If a protagonist pursues a LI who has dismissed them, they have become deluded. The obstacles should hinder protagonist's attempts to so much as get close to the LI, or enable him to ask her out or charm her. This is probably why the cliché 'rescue' is so popular; it's a useful obstacle to keep the LIs apart without any unfortunate intimation the 'damsel' is deliberately separating herself from the protagonist.</p>
           <p>LIs may have disagreements with the protagonist (it's more interesting than a 'yes man' character), but it should be mutual rather than a 'I'm right, you're wrong' scenario. In a good resolution, both characters learn, grow and change, and admit they were wrong before reconciling.</p>
 
-          <h6>(B) The Love Interest's will is Overcome</h6>
+          <h6 id="b-the-love-interest-s-will-is-overcome">(B) The Love Interest's will is Overcome</h6>
           <p>Avoid the unfortunate implication that the LI has been overcome by sheer brute force. This is particular problem with the rescue pursuit, where the protagonist has done something so massively favourable to the LI (such as saving their life), the LI is put in an uncomfortable situation where they practically must accept the protagonist as an eligible suitor, compatibility be damned!</p>
           <p>A story may be susceptible to this where the pursuit involves intense or lengthy effort. It militates away from the LI's agency/latitude to select what they want, and characters who lack separate goals from the protagonist are generally weak and un-engaging characters.</p>
           <p>It is more meaningful if the LI has the latitude to choose, but ultimately does select the protagonist freely. You may even emphasize their free choice by putting the LI in a position where selecting the protagonist would entail risks or stakes, and the LI chooses them anyway. This may create a 'reverse pursuit' where the LI bears hardship to pursue the protagonist — much more satisfying than if it was one-sided.</p>
 
-          <h5>(2) Revelation</h5>
+          <h5 id="2-revelation">(2) Revelation</h5>
           <p>The protagonist isn't in love initially, but later in the story, comes to a revelation that they have fallen in love with someone who was there all along.</p>
           <p>In contrast to 'pursuit' the plot should work to keep the LIs as together as possible, even against their personal preferences. There may be some exterior device to justify this: the LIs are members of a team tasked with some objective, and fall in love incidentally, or even at the risk of the objective (to create conflict and suspense). Such a device is especially necessary if LIs despise or deride each other initially.</p>
           <p>An example of the Revelation is Silver Linings Playbook.
             <FootnoteRef number={19} text={<><em>Silver Linings Playbook</em>, The Weinstein Company, (2012).</>} />
             The romance type is different depending which LI is the protagonist. From the male's point of view, it's a revelation, but if the female was the protagonist, it would be a pursuit.</p>
 
-          <h4>(2.1) Potential Pitfalls of Revelation</h4>
-          <h6>(A) Unlikeable Love Interests</h6>
+          <h4 id="2-1-potential-pitfalls-of-revelation">(2.1) Potential Pitfalls of Revelation</h4>
+          <h6 id="a-unlikeable-love-interests">(A) Unlikeable Love Interests</h6>
           <p>Conflict in a revelation romance can be heightened the more LIs oppose each other. But oppositional LIs does not mean annoying, confrontational, disagreeing LIs. Sexual tension does not mean characters have to snap at each other over minor disagreements.</p>
           <p>Bad revelations read like stories where LIs sit around all day stewing on how annoying it would be to have sex with the other — incredibly uncompelling. The protagonist should want to have sex with the LI, but it's not open to them in the circumstances — this is what creates the sexual tension; the characters want, but cannot have each other, yet must stick together anyway to complete some plot task. Do not try to hide this fact from the audience, they know better.</p>
           <p>Protagonists who hide behind a resentful fantasy that the LI is annoying and obnoxious shoot themselves in the foot. Either the LI is truly obnoxious, or the protagonist is the obnoxious one for falsely claiming the LI is. Either way, one or both of your characters is obnoxious and risks audience disengagement and sympathy.</p>
           <p>The same rule for obstacles under pursuit romances apply to the obstacles for revelation: characters should be blindsided by the developing romance due to external pressures, not internal pressures. Internal pressures occur inside the characters themselves, e.g. lack of insight that one has a crush, refusal to admit they could ever fall for that type of person, not wanting to be in a relationship, etc. External pressures are forced upon the character from outside: e.g. having to choose between LI and an important assignment/task, spending time with LI ingratiates protagonist into LIs 'world' which has bad points, spending time with LI is necessary but costly, etc.</p>
 
-          <h5>(3) Conspiracy</h5>
+          <h5 id="3-conspiracy">(3) Conspiracy</h5>
           <p>It's evident the LIs love each other deeply, but the externalized obstacle is broad and sweeping, possibly global, cultural — the story's entire milieu is the antagonist. It's usually some outside force (e.g. their small-minded community) set upon keeping them apart. There is an understanding the union breaks the accepted rules and customs or infringes some social code, or risks some great harm to society. Alternatively, it may bring about a bad event. Or, maybe nothing bad would happen, rather a good thing would be foreclosed. It doesn't matter if the risk would not happen, only that the antagonist is convinced it would happen — often the conclusion involves realizing the antagonist's dire projections were proven categorically wrong.</p>
           <p>Examples of the conspiracy romance include Romeo and Juliet,
             <FootnoteRef number={20} text={`WILLIAM SHAKESPEARE,\nRomeo and Juliet.`} />
@@ -600,25 +603,25 @@ function Plot() {
           </p>
           <p>It may also be an internal obstacle: the LIs own consciences dissuading them from union. It may be mundane: one LI has a medical or mental condition which makes union more challenging. If a protagonist is gradually being destroyed by the relationship's toll or even dies, it almost definitely is a Conspiracy.</p>
 
-          <h3>3.9.1 Main Differences Between the Three Types</h3>
+          <h3 id="3-9-1-main-differences-between-the-three-types">3.9.1 Main Differences Between the Three Types</h3>
           <p>These romances may overlap, the main distinction where the LIs begin the story, in terms of how they feel towards each other.</p>
 
-          <h5>I. Pursuit</h5>
+          <h5 id="i-pursuit">I. Pursuit</h5>
           <p>The affection is initially unilateral, which is what drives the pursuit. The end goal is the pursuit becoming mutual (the LI reciprocating the affection);</p>
-          <h5>II. Revelation</h5>
+          <h5 id="ii-revelation">II. Revelation</h5>
           <p>The affection is non-existent initially, although not necessarily mutually so — the LI may like the protagonist, but cannot be the converse. The main plot goal drives the story, and the inevitable emergence  of affection creates a kind of obstacle (more accurately, the plot goal is the obstacle of the affection);</p>
-          <h5>III. Conspiracy</h5>
+          <h5 id="iii-conspiracy">III. Conspiracy</h5>
           <p>The affection is present initially. The goal is not for the relationship to begin or develop, but to endure. If anything, the relationship may slowly risk eroding or destructing as the story progresses.</p>
 
           <p>Different types of romance work for different genres: pursuits work well for almost anything, particularly adventure and action, but not horror. Revelation works better in horror. Conspiracy works well for time-period altered stories (set in the future or past) or anything with background lore, but not so well for action or adventure. </p>
 
-          <h3>3.9.2 Other Types</h3>
+          <h3 id="3-9-2-other-types">3.9.2 Other Types</h3>
           <p>There might conceivably be other types of romances, such as romantic tragedies such as 'unrequited romances' or the traditional 'comic' romance where several characters are wrongly paired due to misunderstanding and switch to the correct partners at the conclusion. However, Chris Booker
             <FootnoteRef number={23} text={`CHRIS BOOKER,\nThe Seven Basic Plots.`} />
             would probably argue these are merely 'dark' versions of the established types, e.g: </p>
           <p>The unrequited romance is merely a 'dark' pursuit; the protagonist never actually gets the LI.</p>
 
-          <h3>3.9.3 Final Note: Mixing It Up:</h3>
+          <h3 id="3-9-3-final-note-mixing-it-up">3.9.3 Final Note: Mixing It Up:</h3>
           <p>Making these delineations is not to say a romance must follow them on rails. You might have a romance which fuses different elements of all three.</p>
           <p>For instance, a protagonist starts with a pursuit in the first act. By the end of the first act protagonist has successfully 'won' the LI, but now realizes he/she is different than first appeared (e.g. by deceit or misunderstanding). In the second act, the protagonist is stuck with the LI to the completion of a task, and in the meantime, gives them a second chance, getting to know them better (and accurately). In the third act, the protagonist has a revelation he/she has fallen in love with the accurate LI, but some larger force now conspires to keep them apart (bonus points if it was something the protagonist earlier set off after being insulted by the LIs deceit).</p>
           <p>Beauty and the Beast
@@ -630,8 +633,10 @@ function Plot() {
           <hr /> {/* ---------------------------------------------------------*/}
           <h1 id="post-plot-comments" className="text-base text-llBlue bg-bootstrapDark p-4">Leave a Comment</h1>
 
-          <CommentForm />
-          <CommentList />
+          <div data-pagefind-ignore className="contents">
+            <CommentForm />
+            <CommentList />
+          </div>
 
           {/* Back to Top Link */}
           <div className="mt-6 text-right">

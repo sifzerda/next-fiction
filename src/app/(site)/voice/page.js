@@ -1,9 +1,12 @@
-// src/app/voice.js
+// src/app/(site)/voice/page.js
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
 import FootnoteRef from '../../../components/FootnoteRef';
 import voiceBanner from '../../assets/voicebanner.png'; // Adjust the path as necessary
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/voice");
 
 function Voice() {
   return (
@@ -98,12 +101,12 @@ function Voice() {
 
           <p>You create your own writing voice/style in two ways:</p>
 
-          <h5>(1) Writing</h5>
+          <h5 id="1-writing">(1) Writing</h5>
 
           <p>The only way you can critique and develop your own writing is by actually writing and read and critically appraise what you've written, sometimes months or years after writing it. By doing so, you will attune yourself to your existing style and be able to decide what you like and dislike about it. This will inform the styles which you subsequently are inspired by.</p>
           <p>For instance, if you are concerned your writing waffles too much, you might take special notice of concise writing styles, and make effort to emulate them.</p>
 
-          <h5>(2) Reading</h5>
+          <h5 id="2-reading">(2) Reading</h5>
 
           <p>Read and expose yourself to different writing styles. The styles you incorporate will include writers you naturally write like, and writers you wish you wish to emulate. Somewhere in between you'll find a happy medium. If you read a lot, you will also pick up lots of writing tricks and techniques from different authors - who, you won't particularly wish to write like - but which you will minutely be inspired by in very select ways. You will also critically learn the styles you don't want to emulate, and you should take note what those styles did which made you dislike them.</p>
 
@@ -151,8 +154,10 @@ function Voice() {
           <hr /> {/* ---------------------------------------------------------*/}
           <h1 id="post-voice-comments" className="text-base text-llBlue bg-bootstrapDark p-4">Leave a Comment</h1>
 
-          <CommentForm />
-          <CommentList />
+          <div data-pagefind-ignore className="contents">
+            <CommentForm />
+            <CommentList />
+          </div>
 
           {/* Back to Top Link */}
           <div className="mt-6 text-right">

@@ -1,9 +1,12 @@
-// src/app/secondaryCharacters.js
+// src/app/(site)/setting/page.js
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
 import FootnoteRef from '../../../components/FootnoteRef';
 import settingBanner from '../../assets/settingbanner.jpg';
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/setting");
 
 function Setting() {
   return (
@@ -128,8 +131,10 @@ function Setting() {
           <hr /> {/* ---------------------------------------------------------*/}
           <h1 id="post-setting-comments" className="text-base text-llBlue bg-bootstrapDark p-4">Leave a Comment</h1>
 
-          <CommentForm />
-          <CommentList />
+          <div data-pagefind-ignore className="contents">
+            <CommentForm />
+            <CommentList />
+          </div>
 
           {/* Back to Top Link */}
           <div className="mt-6 text-right">

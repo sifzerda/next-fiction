@@ -1,9 +1,12 @@
-// src/app/editing.js
+// src/app/(site)/editing.js
 import CommentForm from '../../../components/CommentForm';
 import CommentList from '../../../components/CommentList';
 import FootnoteRef from '../../../components/FootnoteRef';
 import editingBanner from '../../assets/editingBanner.jpg'; // Adjust the path as necessary
 import Image from "next/image";
+
+import { articleMetadata } from "../../../utils/articleMetadata.mjs";
+export const metadata = articleMetadata("/editing");
 
 function Editing() {
   return (
@@ -43,7 +46,7 @@ function Editing() {
 
           <h2 id="post-general-deadweights" className="mb-2 font-semibold">22.1: General Deadweights</h2>
 
-          <h5>22.1.1. Adverbs</h5>
+          <h5 id="22-1-1-adverbs">22.1.1. Adverbs</h5>
           <p>Adverbs are words which add to a verb, e.g. ‘Thoroughly', ‘Laughingly', ‘Harshly', etc;</p>
           <p>Try to replace adverbs with word/s which imply your adverb, e.g.</p>
 
@@ -53,7 +56,7 @@ function Editing() {
             <li>Replace ‘I'm not playing tennis with Casey – she's horrible' she said harshly, with ‘Casey? Tennis? Useless!'  </li>
           </ul>
 
-          <h5>22.1.2. Adjectives:</h5>
+          <h5 id="22-1-2-adjectives">22.1.2. Adjectives:</h5>
           <p>Adjectives are words which add to a noun, e.g. ‘tall', ‘sinewy', rhythmic';</p>
 
           <ul className="bullets">
@@ -65,7 +68,7 @@ function Editing() {
 
           <p>This is a tip from Sol Stein. The ‘strongest' adjective is the one which most immediately gets across the gist of what you want to show. Which adjective, alone, puts the most striking image in your reader's mind? Anything implied needs to go; i.e. trees are assumed to be ‘big,' ‘graceful,' etc. ‘Tiny tree,' rotting tree,' ‘red tree,' and ‘ugly tree', however, are evocative in their own right.</p>
 
-          <h5>22.1.3. 'Had' as past tense:</h5>
+          <h5 id="22-1-3-had-as-past-tense">22.1.3. 'Had' as past tense:</h5>
           <p>Sol Stein suggests removing all past tense ‘hads'.
             <FootnoteRef number={1} text={`SOL STEIN,\nOn Writing.`} />
             Note there are three uses of ‘had': </p>
@@ -78,42 +81,42 @@ function Editing() {
 
           <p>It's the first kind (past tense) you need to remove and make present tense, for instance ‘He had turned on the oven' would become ‘He turned on the oven.'</p>
 
-          <h5>22.1.4. Verb-laden sentences which start with present tense verbs:</h5>
+          <h5 id="22-1-4-verb-laden-sentences-which-start-with-present-tense-verbs">22.1.4. Verb-laden sentences which start with present tense verbs:</h5>
           <p>These sound awkward and ungrammatical and cluttered with too many verbs. Try to split each verb into a separate sentence. E.g.</p>
           <ul className="bullets">
             <li>Change ‘Running to the house, he began screaming,' to ‘He ran until the house came into view. Then he screamed.'</li>
             <li>Change ‘Reaching for the phone, her hands shaking,' to ‘She reached for the phone. Her hands were shaking.'</li>
           </ul>
 
-          <h5>22.1.5. Speech Breaks:</h5>
+          <h5 id="22-1-5-speech-breaks">22.1.5. Speech Breaks:</h5>
           <p>These are sounds people make during speech which give them pause – without actually pausing, e.g. ‘Uh,' ‘Um,' ‘Er,' ‘Ah',</p>
           <ul className="bullets">
             <li>Remove all of these. Even if you want them to make your character sound nervous or uncertain, instead describe their behaviour which achieves this effect.</li>
           </ul>
 
-          <h5>22.1.6. Filler Words:</h5>
+          <h5 id="22-1-6-filler-words">22.1.6. Filler Words:</h5>
           <p>Like speech breaks, but are actual words. They are gratuitously inserted to join together sentences. E.g. ‘So', ‘Yeah', ‘Like', ‘Okay, ‘Right,' ‘You know.'</p>
           <ul className="bullets">
             <li>Remove all of these. They communicate nothing. Read page 12 'Dodgem dialogue' for tips on how to correct this.</li>
           </ul>
 
-          <h5>22.1.7. Qualifying Terms:</h5>
+          <h5 id="22-1-7-qualifying-terms">22.1.7. Qualifying Terms:</h5>
           <p>These are words which describe the extent of something, e.g. ‘Very', ‘Actually,' ‘Really', ‘Somewhat', ‘Mostly.' Replace with a single, more appropriate word. Go for exaggeration rather than moderation:</p>
           <ul className="bullets">
             <li>Rather than saying ‘very tall' say ‘towering' or ‘titanic' or ‘giant' </li>
             <li>Rather than saying ‘really very beautiful' (two qualifiers – doubly bad) say ‘stunning' or ‘ravishing' </li>
           </ul>
 
-          <h5>22.1.8. Echoing:</h5>
+          <h5 id="22-1-8-echoing">22.1.8. Echoing:</h5>
           <p>When information is repeated, mostly in dialogue, but sometimes seen in narration as well, e.g.</p>
-          <h4>Dialogue:</h4>
+          <h4 id="dialogue">Dialogue:</h4>
           <li> A: "Where does Joe go at night?"</li>
           <li> B: "I don't know where Joe goes at night." </li>
-          <h4>Narration:</h4>
+          <h4 id="narration">Narration:</h4>
           <li><i>He wondered where Joe might be, and realized he didn't actually know where Joe might be.</i></li>
           <p>It goes without saying, remove all redundancy.</p>
 
-          <h5>22.1.9. Formal Language:</h5>
+          <h5 id="22-1-9-formal-language">22.1.9. Formal Language:</h5>
           <p>Words and phrases that are overly formal or complex. E.g.</p>
           <ul className="bullets">
             <li>‘Notwithstanding,' ‘thereof,' ‘Nonetheless,' ‘wherewithal', ‘therein'.</li>
@@ -127,7 +130,7 @@ function Editing() {
             <li>‘Therein' becomes ‘In it.'</li>
           </ul>
 
-          <h5>22.1.10. Poetic Language:</h5> 
+          <h5 id="22-1-10-poetic-language">22.1.10. Poetic Language:</h5> 
           <p>Words and phrases used to ‘poeticise' banal things, and which no one actually uses in real life. Swap with simpler, more standard language, e.g.</p>
           <ul className="bullets">
             <li>Instead of ‘All was silent,' say ‘It was silent.'</li>
@@ -135,7 +138,7 @@ function Editing() {
             <li>Instead of ‘As powerful as a thousand winds' say ‘A powerful wind.'</li>
           </ul>
 
-          <h5>22.1.11. Bridges:</h5> 
+          <h5 id="22-1-11-bridges">22.1.11. Bridges:</h5> 
           <p>Includes compound prepositions and conjunctions – these are sentences which transition from one idea to the next, e.g. ‘…and, for that matter,' ‘More to the point…' ‘In the nature of' ‘For the most part.' Either split into separate sentences, or replace:</p>
           <p>Robert Flesch lists these along with their replacements:
             <FootnoteRef number={2} text={`ROBERT FLESCH,\nThe Art of Plain Talk.`} /></p>
@@ -162,7 +165,7 @@ function Editing() {
             <li>With the result that = so that;</li>
           </ul>
 
-          <h5>22.1.12. Connectives:</h5> 
+          <h5 id="22-1-12-connectives">22.1.12. Connectives:</h5> 
           <p>Connectives are words that tie clauses and sentences together. Robert Flesch also lists these and their replacements:</p>
           <ul className="bullets">
             <li>Likewise = and;</li>
@@ -203,12 +206,12 @@ function Editing() {
           <h2 id="post-pronouns">22.3: Pronouns</h2>
           <p>Amateur writers often start sentences with pronouns (e.g. the main character), and the description that follows orbit around the pronouns, i.e. character-focused writing. So it sounds like every sentence starts ‘I.' This is partly due to the interiority of modern writing (see 13.1.6 Starve the Ego, Feed the Soul). It gets grating fast, and you risk your character boring the reader (really bad, because they're stuck with the character the entire story). By removing pronouns you push yourself to describe more interesting things; your setting, events, other characters, etc. Your story stops sounding like a page from your main character's diary and starts being about the actual experiences and events happening. This facilitates your reader to pretend they are the main character, and wonder ‘what if this was me; what would I do in this situation?' Your reader will thank you for that experience. Taking the focus off your protagonist also makes them more mysterious and interesting, too.</p>
           <p>See these examples and consider which you prefer:</p>
-          <h4>(1) Personal Pronouns: </h4>
+          <h4 id="1-personal-pronouns">(1) Personal Pronouns: </h4>
           <div className="custom-box">
             <p className="italic"><span className="bg-hGreen">I </span> opened the front door and walked straight into a fog of black. <span className='bg-hGreen'> I </span> felt up one wall for a light switch, then the other wall, but there was none. <span className="bg-hGreen">I </span> froze. <span className="bg-hGreen">I </span> could hear a dragging sound coming from another room, but as soon as <span className="bg-hGreen">I </span> caught it, it stopped. <span className="bg-hGreen">I </span> remembered the funny thing my friend, Damien, had said about this house. <span className="bg-hGreen">I </span> could hear the scraping sound again, but now it sounded like it was coming from a different room. <span className="bg-hGreen">I </span> didn't want to take another step in the dark, but the front door had no inside knob. <span className="bg-hGreen">I </span> couldn't open it.</p>
           </div>
 
-          <h4>(1) Removal of Pronouns: </h4>
+          <h4 id="1-removal-of-pronouns">(1) Removal of Pronouns: </h4>
           <div className="custom-box">
             <p className="italic">The front door had a hole instead of a knob., but opened with a nudge. Dim inside. Then the iron weight door slammed shut, and it was a fog of black. One step forward scuffed carpet, the next scraped concrete. Further steps were muffled again by carpet. The light switch wasn't on the left wall, or the right. There was a dragging sound between footsteps. Then silence. It was funny, what Damien said about this house. The dragging sound came again, but from a different room. It took a moment to find the door again. There was no knob on the inside, either. The door felt like a rock wall. It only opened from the outside.</p>
           </div>
@@ -259,8 +262,10 @@ function Editing() {
           <hr id="post-editing-comments" className="my-6 border-t border-gray-400" />
           <h1 className="text-base text-llBlue bg-bootstrapDark p-4">Leave a Comment</h1>
 
-          <CommentForm />
-          <CommentList />
+          <div data-pagefind-ignore className="contents">
+            <CommentForm />
+            <CommentList />
+          </div>
 
           {/* Back to Top Link */}
           <div className="mt-6 text-right">
