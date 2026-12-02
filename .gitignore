@@ -42,3 +42,8 @@ next-env.d.ts
 
 # Generated Prisma client (regenerate with npm run db:generate)
 /src/generated/prisma/
+
+# Playwright
+/playwright-report/
+/test-results/
+/playwright/.cache/
