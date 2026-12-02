@@ -1,52 +1,47 @@
-// app/layout.js
+// src/app/layout.js
 
-import {
-  Rubik,
-  Source_Code_Pro,
-  Edu_AU_VIC_WA_NT_Guides,
-  Rock_Salt,
-} from "next/font/google";
+import localFont from "next/font/local";
 import "../../styles/globals.css";
 
-const rubik = Rubik({
-  subsets: ['latin'],
-  weight: ['400', '500'],
-  variable: '--font-rubik',
+const rubik = localFont({
+  src: "../fonts/rubik.woff2",
+  weight: "300 900",
+  variable: "--font-rubik",
+  display: "swap"
 });
 
-const sourceCodePro = Source_Code_Pro({
-  subsets: ['latin'],
-  weight: ['400', '500'],
-  variable: '--font-source-code-pro',
+const sourceCodePro = localFont({
+  src: "../fonts/source-code-pro.woff2",
+  weight: "200 900",
+  variable: "--font-source-code-pro",
+  display: "swap"
 });
 
-const eduFont = Edu_AU_VIC_WA_NT_Guides({
-  subsets: ['latin'],
-  weight: ['400'],
-  variable: '--font-edu-au',
+const eduFont = localFont({
+  src: "../fonts/edu-au-vic-wa-nt-guides.woff2",
+  weight: "400 700",
+  variable: "--font-edu-au",
+  display: "swap",
+  preload: false
 });
 
-const rockSalt = Rock_Salt({
-  subsets: ["latin"],
+const rockSalt = localFont({
+  src: "../fonts/rock-salt.woff2",
   weight: "400",
   variable: "--font-rock-salt",
+  display: "swap",
+  preload: false
 });
 
 export const metadata = {
   title: "Fiction Map",
-  description: "Tips and Techniques for Fiction Writing",
+  description: "Tips and Techniques for Fiction Writing"
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body
-        className={`
-        ${rubik.variable} 
-        ${sourceCodePro.variable} 
-        ${eduFont.variable}
-        ${rockSalt.variable}
-        antialiased`}>
+      <body className={`${rubik.variable} ${sourceCodePro.variable} ${eduFont.variable} ${rockSalt.variable} antialiased`}>
         {children}
       </body>
     </html>

@@ -6,7 +6,7 @@
     "db:generate": "prisma generate",
     "predev": "npm run db:generate",
     "dev": "next dev --turbopack",
-    "build": "npm run db:generate && next build && npm run search:index",
+    "build": "npm run db:generate && next build --webpack && npm run search:index",
     "start": "next start",
     "lint": "next lint",
     "test": "playwright test",
