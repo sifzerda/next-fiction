@@ -5,6 +5,11 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 
 let pagefindPromise;
+const searchCache = new Map();
+const resultCache = new WeakMap();
+const CACHE_LIMIT = 20;
+const INITIAL_SECTIONS = 3;
+const resultsPerPage = 10;
 
 function loadPagefind() {
   if (!pagefindPromise) {
@@ -27,13 +32,67 @@ function loadPagefind() {
   return pagefindPromise;
 }
 
+function searchArticles(query) {
+  const term = query.trim();
+  const searchTerm = /^\p{L}+$/u.test(term) ? `"${term}"` : term;
+  if (searchCache.has(searchTerm)) {
+    const cached = searchCache.get(searchTerm);
+    searchCache.delete(searchTerm);
+    searchCache.set(searchTerm, cached);
+    return cached;
+  }
+  const pending = loadPagefind().then(pagefind => pagefind.search(searchTerm)).then(({ results }) => results).catch(error => {
+    if (searchCache.get(searchTerm) === pending) searchCache.delete(searchTerm);
+    throw error;
+  });
+  searchCache.set(searchTerm, pending);
+  if (searchCache.size > CACHE_LIMIT) searchCache.delete(searchCache.keys().next().value);
+  return pending;
+}
+
+function loadResult(result) {
+  if (!resultCache.has(result)) {
+    resultCache.set(result, Promise.resolve().then(() => result.data()).catch(error => {
+      resultCache.delete(result);
+      throw error;
+    }));
+  }
+  return resultCache.get(result);
+}
+
+function MatchingSections({ match }) {
+  const [expanded, setExpanded] = useState(false);
+  const sections = match.sub_results?.length ? match.sub_results : [{ url: match.url, excerpt: match.excerpt }];
+  const hiddenCount = Math.max(0, sections.length - INITIAL_SECTIONS);
+  const visible = expanded ? sections : sections.slice(0, INITIAL_SECTIONS);
+  return (
+    <>
+      <ul aria-label="Matching sections" className="mt-2 space-y-3">
+        {visible.map((section, index) => (
+          <li key={`${section.url}-${index}`} className="border-l-2 border-gray-200 pl-3 text-sm text-gray-800">
+            <Link href={section.url} prefetch={false} className="block hover:underline">
+              <strong className="text-blue-600">{section.anchor ? section.title : "Article overview"}</strong>
+              {section.excerpt && <span className="block [&_mark]:bg-hYellow [&_mark]:text-black" dangerouslySetInnerHTML={{ __html: section.excerpt }} />}
+            </Link>
+          </li>
+        ))}
+      </ul>
+      {hiddenCount > 0 && (
+        <button type="button" aria-expanded={expanded} onClick={() => setExpanded(value => !value)} className="mt-3 text-sm text-blue-600 hover:underline">
+          {expanded ? "Show fewer sections" : `Show ${hiddenCount} more sections`}
+        </button>
+      )}
+    </>
+  );
+}
+
 export default function SearchResultsPage() {
   const searchParams = useSearchParams();
   const router = useRouter();
   const query = searchParams.get("q") || "";
   const pageParam = parseInt(searchParams.get("page") || "1", 10);
   const [search, setSearch] = useState(null);
-  const resultsPerPage = 10;
+  const [attempt, setAttempt] = useState(0);
   const [details, setDetails] = useState(null);
   const validQuery = query.trim().length >= 2;
   const currentSearch = search?.query === query ? search : null;
@@ -43,18 +102,16 @@ export default function SearchResultsPage() {
     if (!validQuery) return;
     let active = true;
     async function runSearch() {
-      const pagefind = await loadPagefind();
-      const term = query.trim();
-      const searchTerm = /^\p{L}+$/u.test(term) ? `"${term}"` : term;
-      const { results } = await pagefind.search(searchTerm);
+      const results = await searchArticles(query);
       if (active) setSearch({ query, results });
     }
 
-    runSearch().catch(() => {
+    runSearch().catch(error => {
+      console.error("Pagefind search failed:", error);
       if (active) setSearch({ query, error: true, results: [] });
     });
     return () => { active = false; };
-  }, [query, validQuery]);
+  }, [query, validQuery, attempt]);
 
   const totalResults = allResults.length;
   const totalPages = Math.ceil(totalResults / resultsPerPage);
@@ -66,13 +123,20 @@ export default function SearchResultsPage() {
     if (!currentSearch || currentSearch.error || !totalResults) return;
     let active = true;
     const start = (currentPage - 1) * resultsPerPage;
-    Promise.all(currentSearch.results.slice(start, start + resultsPerPage).map(result => result.data())).then(results => {
+    Promise.all(currentSearch.results.slice(start, start + resultsPerPage).map(loadResult)).then(results => {
       if (active) setDetails({ search: currentSearch, page: currentPage, results });
-    }).catch(() => {
+    }).catch(error => {
+      console.error("Pagefind result loading failed:", error);
       if (active) setDetails({ search: currentSearch, page: currentPage, error: true });
     });
     return () => { active = false; };
-  }, [currentSearch, currentPage, totalResults, resultsPerPage]);
+  }, [currentSearch, currentPage, totalResults]);
+
+  function retrySearch() {
+    setSearch(null);
+    setDetails(null);
+    setAttempt(value => value + 1);
+  }
 
   function goToPage(newPage) {
     const params = new URLSearchParams(searchParams);
@@ -90,9 +154,12 @@ export default function SearchResultsPage() {
         {query.trim().length < 2 ? (
           <p className="text-sm italic text-center">Please enter a longer search query.</p>
         ) : !currentSearch || (totalResults > 0 && !visibleDetails) ? (
-          <p className="text-sm italic text-center">Searching...</p>
+          <p role="status" className="text-sm italic text-center">Searching...</p>
         ) : currentSearch.error || visibleDetails?.error ? (
-          <p className="text-sm italic text-center">Unable to load search results. Please refresh and try again.</p>
+          <div className="text-sm text-center" role="alert">
+            <p>Unable to load search results.</p>
+            <button type="button" className="mt-2 underline" onClick={retrySearch}>Try again</button>
+          </div>
         ) : totalResults === 0 ? (
           <p className="text-sm italic text-center">No results found for "{query}".</p>
         ) : (
@@ -130,8 +197,6 @@ export default function SearchResultsPage() {
 
       <section className="w-full max-w-screen-xl mx-auto px-6 text-black flex flex-col gap-2">
         {paginatedResults.map((match, i) => {
-          const sections = match.sub_results?.length ? match.sub_results : [{ url: match.url, excerpt: match.excerpt }];
-
           return (
             <article key={match.url} className="relative bg-white border border-gray-300 rounded-xl shadow p-4">
               <div className="absolute top-2 right-2 bg-hYellow text-black text-xs font-semibold px-2 py-0.5 rounded-sm shadow">
@@ -139,22 +204,11 @@ export default function SearchResultsPage() {
               </div>
               <h2 className="text-base font-semibold mb-1">
                 Page:{" "}
-                <Link href={match.url} className="text-blue-600 hover:underline break-words">
+                <Link href={match.url} prefetch={false} className="text-blue-600 hover:underline break-words">
                   {match.meta?.title || match.url}
                 </Link>
               </h2>
-              <ul aria-label="Matching sections" className="mt-2 space-y-3">
-                {sections.map(section => (
-                  <li key={section.url} className="border-l-2 border-gray-200 pl-3 text-sm text-gray-800">
-                    <Link href={section.url} className="block hover:underline">
-                      <strong className="text-blue-600">{section.anchor ? section.title : "Article overview"}</strong>
-                      {section.excerpt && (
-                        <span className="block [&_mark]:bg-hYellow [&_mark]:text-black" dangerouslySetInnerHTML={{ __html: section.excerpt }} />
-                      )}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
+              <MatchingSections key={JSON.stringify([query, match.url])} match={match} />
             </article>
           );
         })}
