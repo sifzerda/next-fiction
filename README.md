@@ -19,13 +19,13 @@
 
 # Description <a name="description"></a>
 
-This is a creative writing blog which provides an in-depth guide on fiction and narrative writing. There are 25+ pages each covering a separate topic on writing, including plot, dialogue, characters, conflict, theme, settings, etc. 
+This is a creative writing blog which provides an in-depth guide on fiction and narrative writing. There are 25+ pages each covering a separate topic on writing, including plot, dialogue, characters, conflict, theme, and setting. 
 
-The aim was to create a comprehensive guide for fiction-writing, compiling the most useful advice I've found in various how-to-write guides all in one single place. It cites professional advice, techniques, and examples. The guide assumes the user knows nothing about fiction-writing and explains concepts in depth. 
+The aim was to create a comprehensive guide for fiction-writing, compiling the most useful advice I've found in various how-to-write guides all in one single place. It cites professional advice from various authors and sources, outlines techniques, and provides examples. The guide assumes the user knows nothing about writing and storycraft, and explains concepts in depth. 
 
 # Badges <a name="badges"></a>
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)  ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)  ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![NPM](https://img.shields.io/badge/npm-CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B32C3.svg?style=for-the-badge&logo=ESLint&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Playwright](https://img.shields.io/badge/Playwright-white.svg?style=for-the-badge&logo=Playwright&logoColor=black) ![Chromium](https://img.shields.io/badge/Chromium-white.svg?style=for-the-badge&logo=Chromium&logoColor=black)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![NPM](https://img.shields.io/badge/npm-CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B32C3.svg?style=for-the-badge&logo=ESLint&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Playwright](https://img.shields.io/badge/Playwright-white.svg?style=for-the-badge&logo=Playwright&logoColor=black) ![Chromium](https://img.shields.io/badge/Chromium-white.svg?style=for-the-badge&logo=Chromium&logoColor=black)
 
 # Visuals <a name="visuals"></a>
 
@@ -53,16 +53,14 @@ User authentication with JWTs allow users to create an account, which stores use
 
 # Tech <a name="tech"></a>
 
-- Next.js Framework: SPA with app router
-- Tailwind CSS 4
-- Prisma 7.5 ORM 
-- Postgres DB
+- Framework: Next.js
+- CSS: Tailwind
+- ORM: Prisma 7.5 
+- DB: Postgres
 - Authentication: JWT, JOSE and bcrypt
-- Fuse: index site content to enable sitewide keyword search
-- Pagefind: scrapes text content for indexing, index generation
+- Content Indexing: Pagefind and Fuse
 - Native CSS: customized sidebar scrollbar
-- Open Library Covers API (for book reviews page)
-- Playwright: in-browsertesting
+- Testing: Playwright and Chromium Browser 
 
 ## Footnotes and Tooltips
 
@@ -99,8 +97,6 @@ Distributed under the MIT License. See LICENSE.txt for more information.
 
 This project is substantially complete, with minor formalization and addition of content that still needs to be done throughout site.
 
-- Pagefind for fast full-text search
-
 # Testing <a name="testing"></a>
 
 ```bash
@@ -124,23 +120,7 @@ npx playwright test --debug
 
 # To Do <a name="to-do"></a>
 
-- [x] Basic formatting
-- [x] Basic components (header, footer, nav, etc) 
-- [x] template page elements (title, quote, banner, text sections)
-- [x] combine title, logline, and synopsis into one chapter ('marketing')
-- [x] link comments to chapter in prisma schema
-- [x] add footnote system (component and utils footnotestore)
-- [ ] Grab all footnotes and list on reference page
-- [x] Give each subject page a banner image
-- [x] Add quotes for each chapter:
-- [x] change the <link rel="icon" type="image/svg+xml" href="/vite.svg" /> inside index.html 
-
 - [ ] there's a roy peter clark reference under conflict chapter -- look in original word doc to see what it is
-- add IDs to pages to find page section chunks via search (optional)
-
-- [ ] once page content all finished, reIndex with extract-text.js
-
-//============================================================//
 
 intertext links:
 
@@ -152,27 +132,20 @@ SEARCH:
 
  - 13.2.7 Dialogue descriptions (the next words)
 - above rule of invisibility (see: 13.2.5) (the next words)
-- I also address this under ‘Cowardly or Courageous' under the Horror Section. (main charactetrs)
+- I also address this under ‘Cowardly or Courageous' under the Horror Section. (main characters)
 - (remember Blake Snyder's ‘Stasis = Death' concept) (main characters)
 - footnotes are not resetting on page switch (they're accumulating)
 - reason for existence, possibly through a ‘Microcosmic' scene (main characters)
 - the ‘People avoid Jinxing' rule. (main characters)
-- the strange sandwich Remember this rule under Part 2? It also applies to characters (actually, it applies to everything). (main hcaraterts)
+- the strange sandwich Remember this rule under Part 2? It also applies to characters (actually, it applies to everything). (main characters)
 
  - <p>Note 13.2.3 Paragraphs says every paragraph should cover a single idea (description)
 - similar to the 'strange sandwich' rule -- don't pile on double servings (description)
 - I noted under (XXXXX section) (description )
 
-
-
     Some content missing in chapter scenes:
-
 
     B.	Different Thing, Same Place: (part A is missing)
     Also where it says 'CONTENT'
 
-
     there's an example missing in the next words, about tax department see "However, this rule is not always followed in real life. For instance, "
-
- 
-
